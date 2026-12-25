@@ -1,0 +1,1 @@
+2026-12-04 21:14:12 | INFO | run.resumed_4ep | Epoch 001/004 | tr_loss=2.3340 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.29s

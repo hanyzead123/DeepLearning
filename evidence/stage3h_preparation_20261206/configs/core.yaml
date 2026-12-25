@@ -1,0 +1,25 @@
+experiment:
+  stage: core
+  is_smoke_test: false
+  manifest_out: results/aggregated/core_manifest.json
+
+training:
+  epochs: 100
+  batch_size: 128
+  checkpoint_freq: 10
+  diag_freq: 10
+  diag_sample_steps: 5
+
+matrix:
+  datasets:
+    # Full balanced control + size-matched balanced controls + long-tailed splits + permuted rank control
+    - {name: cifar10, imbalance_ratio: 1.0, data_seed: 42}
+    - {name: cifar10, imbalance_ratio: 1.0, data_seed: 42, balanced_total_size: 18388}
+    - {name: cifar10, imbalance_ratio: 1.0, data_seed: 42, balanced_total_size: 11165}
+    - {name: cifar10, imbalance_ratio: 10.0, data_seed: 42}
+    - {name: cifar10, imbalance_ratio: 100.0, data_seed: 42}
+    - {name: cifar10, imbalance_ratio: 100.0, data_seed: 42, permute_classes: true, permute_seed: 101}
+  models: [resnet20]
+  methods: [dense, topk, randomk_unscaled, randomk_ef, topk_ef, msgc, weighted_ce, weighted_topk_ef]
+  retention_ratios: [0.1, 0.01]
+  seeds: [42, 123, 2026]

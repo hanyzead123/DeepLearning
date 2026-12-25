@@ -1,0 +1,16 @@
+experiment:
+  stage: stage3a_smoke
+  is_smoke_test: true
+evaluation:
+  validation_only: true
+dataset:
+  subset_train_size: 256
+  subset_eval_size: 100
+training:
+  epochs: 2
+  batch_size: 128
+  diag_freq: 1
+  diag_sample_steps: 2
+compression:
+  method: msgc
+  retention_ratio: 0.01

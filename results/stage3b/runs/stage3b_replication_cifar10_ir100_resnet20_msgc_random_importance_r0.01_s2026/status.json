@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "updated_at_utc": "2026-12-05T16:01:35.582968+00:00",
+  "run_id": "stage3b_replication_cifar10_ir100_resnet20_msgc_random_importance_r0.01_s2026",
+  "completed_at_utc": "2026-12-05T16:01:35.581912+00:00"
+}

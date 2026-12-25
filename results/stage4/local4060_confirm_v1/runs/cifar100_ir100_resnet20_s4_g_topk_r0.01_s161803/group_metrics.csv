@@ -1,0 +1,4 @@
+group,num_classes,validation_accuracy,val_accuracy_final
+head,30,0.492,0.492
+medium,40,0.1015,0.1015
+tail,30,0.0,0.0

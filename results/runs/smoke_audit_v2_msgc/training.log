@@ -1,0 +1,2 @@
+2026-12-04 20:39:04 | INFO | run.smoke_audit_v2_msgc | Epoch 001/002 | tr_loss=2.2322 | val_acc=16.41% | val_bal=16.44% | val_head=3.85% | val_tail=42.96% | 1.78s
+2026-12-04 20:39:05 | INFO | run.smoke_audit_v2_msgc | Epoch 002/002 | tr_loss=2.0455 | val_acc=21.88% | val_bal=20.75% | val_head=9.98% | val_tail=20.69% | 0.57s

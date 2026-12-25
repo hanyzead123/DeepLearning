@@ -1,0 +1,9 @@
+{
+  "run_id": "cifar10_ir100_resnet20_s4_b_randomk_unscaled_r0.01_s314159",
+  "returncode": 0,
+  "started": 1797239228.3846982,
+  "ended": 1797239681.107445,
+  "pid": 5372,
+  "interrupted": false,
+  "stop_requested": false
+}

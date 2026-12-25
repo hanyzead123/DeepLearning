@@ -1,0 +1,4 @@
+epoch,epoch_duration_sec,step_duration_ms_mean,compression_time_ms_mean,decompression_time_ms_mean,extra_compute_time_ms_mean,peak_gpu_memory_allocated_mb,peak_gpu_memory_reserved_mb
+1,14.1529,66.2517,7.1751,0.8215,22.0322,258.008,304.0
+2,14.7508,68.7769,7.2792,0.823,22.529,258.552,304.0
+3,14.7704,68.642,7.4292,0.8736,22.2153,258.876,304.0

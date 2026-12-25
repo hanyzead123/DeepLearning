@@ -1,0 +1,2 @@
+2026-12-05 00:27:42 | INFO | run.lr_tuning_cifar10_ir10_resnet20_randomk_r0.01_lr0.03_s42 | Epoch 001/020 | tr_loss=9962943923.6948 | val_acc=10.10% | val_bal=10.10% | val_head=0.40% | val_tail=33.27% | 3.56s
+2026-12-05 00:27:46 | INFO | run.lr_tuning_cifar10_ir10_resnet20_randomk_r0.01_lr0.03_s42 | Epoch 002/020 | tr_loss=173434423539659648.0000 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 3.29s

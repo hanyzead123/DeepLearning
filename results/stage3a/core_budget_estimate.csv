@@ -1,0 +1,5 @@
+Priority phase,Runs,Estimated GPU hours
+Primary IR10 + IR100,96,16.60099344761905
+Two size-matched balanced controls,96,16.60099344761905
+IR100 class-rank permutation,48,4.011511624761905
+Full balanced control,48,30.809586797290162

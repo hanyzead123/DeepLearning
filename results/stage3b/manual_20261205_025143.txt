@@ -1,0 +1,48 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261205025143
+Username: LAPTOP-9GEV11UU\ASUS
+RunAs User: LAPTOP-9GEV11UU\ASUS
+Configuration Name: 
+Machine: LAPTOP-9GEV11UU (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\ASUS\AppData\Local\Programs\Microsoft VS Code\fd90a6deb0\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 9752
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is results\stage3b\manual_20261205_025143.txt
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+]633;D]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) function Invoke-Stage3B {
+    & $script:Stage3BPython @args
+    if ($LASTEXITCODE -ne 0) {
+        throw "Stage 3B command failed (exit $LASTEXITCODE): $args"
+    }
+}
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Invoke-Stage3B -m scripts.matched_diagnostics_stage3b --ir 10 --retention 0.01 --steps 20 --output "results/stage3b/diag_ir10_r001_$Stage3BStamp"
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+]633;D]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Invoke-Stage3B -m scripts.matched_diagnostics_stage3b --ir 10 --retention 0.1 --steps 20 --output "results/stage3b/diag_ir10_r01_$Stage3BStamp"
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+]633;D]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Invoke-Stage3B -m scripts.matched_diagnostics_stage3b --ir 100 --retention 0.01 --steps 20 --output "results/stage3b/diag_ir100_r001_$Stage3BStamp"
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+]633;D]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Invoke-Stage3B -m scripts.matched_diagnostics_stage3b --ir 100 --retention 0.1 --steps 20 --output "results/stage3b/diag_ir100_r01_$Stage3BStamp"
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261205025305
+**********************

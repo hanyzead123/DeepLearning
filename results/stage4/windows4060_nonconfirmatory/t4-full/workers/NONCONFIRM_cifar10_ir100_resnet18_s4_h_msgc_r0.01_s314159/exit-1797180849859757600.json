@@ -1,0 +1,9 @@
+{
+  "run_id": "NONCONFIRM_cifar10_ir100_resnet18_s4_h_msgc_r0.01_s314159",
+  "returncode": 0,
+  "started": 1797180849.8608057,
+  "ended": 1797180885.650136,
+  "pid": 16660,
+  "interrupted": false,
+  "stop_requested": false
+}

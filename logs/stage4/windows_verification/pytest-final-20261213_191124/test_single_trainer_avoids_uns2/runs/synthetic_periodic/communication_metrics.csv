@@ -1,0 +1,3 @@
+epoch,steps_in_epoch,selected_count,actual_nonzero_count,dim,is_dense,num_workers,per_worker_bytes_per_step,aggregate_bytes_per_step,epoch_estimated_bytes,cumulative_estimated_bytes,dense_reference_bytes_per_worker,estimated_compression_factor,retention_ratio_actual
+1,11,307,307,30730,False,1,2472,2472,27192,27192,122920,49.724919093851135,0.009990237552879921
+2,11,307,307,30730,False,1,2472,2472,27192,54384,122920,49.724919093851135,0.009990237552879921

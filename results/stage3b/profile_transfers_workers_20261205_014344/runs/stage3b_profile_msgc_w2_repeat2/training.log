@@ -1,0 +1,3 @@
+2026-12-05 02:17:54 | INFO | run.stage3b_profile_msgc_w2_repeat2 | Epoch 001/003 | tr_loss=1.8855 | val_acc=22.80% | val_bal=22.80% | val_head=59.80% | val_tail=0.00% | 19.50s
+2026-12-05 02:18:22 | INFO | run.stage3b_profile_msgc_w2_repeat2 | Epoch 002/003 | tr_loss=1.5689 | val_acc=24.98% | val_bal=24.98% | val_head=53.67% | val_tail=0.00% | 18.94s
+2026-12-05 02:18:49 | INFO | run.stage3b_profile_msgc_w2_repeat2 | Epoch 003/003 | tr_loss=1.4555 | val_acc=25.42% | val_bal=25.42% | val_head=66.33% | val_tail=0.00% | 18.44s

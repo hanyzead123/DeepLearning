@@ -1,0 +1,3 @@
+2026-12-06 00:09:09 | INFO | run.stage3g_verification_optimized_cifar10_ir100_resnet20_topk_ef_r0.01_s42 | Epoch 001/003 | tr_loss=1.7323 | val_acc=20.20% | val_bal=20.20% | val_head=67.33% | val_tail=0.00% | 2.51s
+2026-12-06 00:09:12 | INFO | run.stage3g_verification_optimized_cifar10_ir100_resnet20_topk_ef_r0.01_s42 | Epoch 002/003 | tr_loss=1.2372 | val_acc=21.84% | val_bal=21.84% | val_head=71.93% | val_tail=0.00% | 2.51s
+2026-12-06 00:09:15 | INFO | run.stage3g_verification_optimized_cifar10_ir100_resnet20_topk_ef_r0.01_s42 | Epoch 003/003 | tr_loss=1.1474 | val_acc=24.08% | val_bal=24.08% | val_head=72.07% | val_tail=0.00% | 2.54s

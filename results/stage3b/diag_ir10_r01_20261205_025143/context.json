@@ -1,0 +1,184 @@
+{
+  "config": {
+    "experiment": {
+      "stage": "stage3b_validation",
+      "is_smoke_test": false,
+      "manifest_out": "results/stage3b/manifests/references.json"
+    },
+    "dataset": {
+      "name": "cifar10",
+      "imbalance_ratio": 10.0,
+      "data_seed": 42,
+      "permute_classes": false,
+      "data_root": "data/raw",
+      "manifest_root": "data/manifests",
+      "download": false
+    },
+    "model": {
+      "name": "resnet20",
+      "norm_type": "batchnorm"
+    },
+    "compression": {
+      "method": "dense",
+      "retention_ratio": 1.0,
+      "msgc": {
+        "alpha": 0.25,
+        "beta": 0.95,
+        "use_error_feedback": true,
+        "norm_mode": "l2",
+        "update_freq": 1,
+        "variant": "score"
+      }
+    },
+    "training": {
+      "epochs": 100,
+      "batch_size": 128,
+      "eval_batch_size": 256,
+      "lr": 0.1,
+      "momentum": 0.9,
+      "weight_decay": 0.0005,
+      "loss_type": "cross_entropy",
+      "loss_weight_power": 1.0,
+      "seed": 42,
+      "num_workers": 0,
+      "device": "cuda",
+      "deterministic": true,
+      "checkpoint_freq": 10,
+      "diag_freq": 10,
+      "pin_memory": true,
+      "non_blocking": true,
+      "sync_subtimers": false
+    },
+    "distributed": {
+      "num_workers": 1,
+      "bn_mode": "freeze"
+    },
+    "output": {
+      "results_dir": "results/stage3b/runs",
+      "checkpoints_dir": "checkpoints/stage3b"
+    },
+    "evaluation": {
+      "validation_only": true
+    },
+    "matrix": {
+      "datasets": [
+        {
+          "name": "cifar10",
+          "imbalance_ratio": 10.0
+        },
+        {
+          "name": "cifar10",
+          "imbalance_ratio": 100.0
+        }
+      ],
+      "models": [
+        "resnet20"
+      ],
+      "methods": [
+        "dense",
+        "topk_ef",
+        "msgc"
+      ],
+      "retention_ratios": [
+        0.01,
+        0.1
+      ],
+      "seeds": [
+        42
+      ]
+    },
+    "runs": [
+      {
+        "dataset": {
+          "name": "cifar10",
+          "imbalance_ratio": 10.0
+        },
+        "model": "resnet20",
+        "methods": [
+          "msgc"
+        ],
+        "retention_ratios": [
+          0.01,
+          0.1
+        ],
+        "seeds": [
+          42
+        ],
+        "msgc": {
+          "alpha": 0.0
+        },
+        "tag": "msgc_a0_r{ret:g}"
+      },
+      {
+        "dataset": {
+          "name": "cifar10",
+          "imbalance_ratio": 100.0
+        },
+        "model": "resnet20",
+        "methods": [
+          "msgc"
+        ],
+        "retention_ratios": [
+          0.01,
+          0.1
+        ],
+        "seeds": [
+          42
+        ],
+        "msgc": {
+          "alpha": 0.0
+        },
+        "tag": "msgc_a0_r{ret:g}"
+      }
+    ]
+  },
+  "arguments": {
+    "config": "configs/stage3b_references.yaml",
+    "ir": 10.0,
+    "retention": 0.1,
+    "steps": 20,
+    "checkpoint": null,
+    "output": "results/stage3b/diag_ir10_r01_20261205_025143"
+  },
+  "source_sha256": "9cb9574b3e7faf2a99173bc7416399682d460ad460ebc48dcd5af927dff7844f",
+  "manifest": {
+    "manifest_id": "cifar10_ir10_seed42",
+    "manifest_sha256": "a224504e9666c0ad",
+    "dataset": "cifar10",
+    "num_classes": 10,
+    "imbalance_ratio": 10.0,
+    "is_balanced_control": false,
+    "is_size_matched_balanced_control": false,
+    "balanced_total_size": null,
+    "group_semantics": "frequency_ranked_groups",
+    "n_max": 4500,
+    "n_min": 450,
+    "train_size": 18388,
+    "val_size": 5000,
+    "test_size": 10000,
+    "val_per_class": 500,
+    "data_seed": 42,
+    "permute_classes": false,
+    "permute_seed": null,
+    "group_classes": {
+      "head": [
+        0,
+        1,
+        2
+      ],
+      "medium": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "tail": [
+        7,
+        8,
+        9
+      ]
+    },
+    "manifest_dir": "data/manifests/cifar10_ir10_seed42"
+  },
+  "semantics": "shared Dense trajectory, training-mode shared logits, independent EF histories"
+}

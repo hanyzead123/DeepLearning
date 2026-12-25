@@ -1,0 +1,40 @@
+{
+  "status": "PASSED",
+  "model": "r20",
+  "jobs": 2,
+  "epochs_per_run": 5,
+  "runs": 4,
+  "cpu_threads": 2,
+  "path": "D:\\Project\\Deep\\results\\stage4\\windows4060_nonconfirmatory\\parallel-pilot\\session-1797183056250569200\\r20-p2",
+  "nonconfirmatory": true,
+  "training_authorized": false,
+  "wall_seconds": 77.83063859999993,
+  "aggregate_epochs_per_hour": 925.0855613562968,
+  "peak_observed_vram_used_mib": 1291.0,
+  "minimum_available_ram_mib": 4379.96484375,
+  "peak_temperature_c": 71.57,
+  "mean_sampled_gpu_util_percent": 63.0,
+  "speedup_vs_sequential": 1.3032095139458335,
+  "model_state_comparison": [
+    {
+      "run_id": "NONCONFIRM_PARALLEL_cifar10_ir100_resnet20_s4_a_dense_r1_s314159",
+      "exact_model_state": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "run_id": "NONCONFIRM_PARALLEL_cifar10_ir100_resnet20_s4_b_msgc_score_r0.01_s314159",
+      "exact_model_state": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "run_id": "NONCONFIRM_PARALLEL_cifar10_ir100_resnet20_s4_a_topk_ef_r0.01_s314159",
+      "exact_model_state": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "run_id": "NONCONFIRM_PARALLEL_cifar10_ir10_resnet20_s4_d_topk_ef_r0.01_s314159",
+      "exact_model_state": true,
+      "max_abs_difference": 0.0
+    }
+  ]
+}

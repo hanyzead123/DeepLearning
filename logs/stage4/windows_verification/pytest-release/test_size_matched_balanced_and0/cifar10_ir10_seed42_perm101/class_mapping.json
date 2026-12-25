@@ -1,0 +1,112 @@
+[
+  {
+    "class_id": 5,
+    "class_name": "c5",
+    "rank": 0,
+    "train_count": 40,
+    "val_count": 10,
+    "test_count": 10,
+    "group": "head",
+    "is_balanced_control": false,
+    "group_semantics": "frequency_ranked_groups"
+  },
+  {
+    "class_id": 7,
+    "class_name": "c7",
+    "rank": 1,
+    "train_count": 30,
+    "val_count": 10,
+    "test_count": 10,
+    "group": "head",
+    "is_balanced_control": false,
+    "group_semantics": "frequency_ranked_groups"
+  },
+  {
+    "class_id": 0,
+    "class_name": "c0",
+    "rank": 2,
+    "train_count": 23,
+    "val_count": 10,
+    "test_count": 10,
+    "group": "head",
+    "is_balanced_control": false,
+    "group_semantics": "frequency_ranked_groups"
+  },
+  {
+    "class_id": 1,
+    "class_name": "c1",
+    "rank": 3,
+    "train_count": 18,
+    "val_count": 10,
+    "test_count": 10,
+    "group": "medium",
+    "is_balanced_control": false,
+    "group_semantics": "frequency_ranked_groups"
+  },
+  {
+    "class_id": 4,
+    "class_name": "c4",
+    "rank": 4,
+    "train_count": 14,
+    "val_count": 10,
+    "test_count": 10,
+    "group": "medium",
+    "is_balanced_control": false,
+    "group_semantics": "frequency_ranked_groups"
+  },
+  {
+    "class_id": 9,
+    "class_name": "c9",
+    "rank": 5,
+    "train_count": 11,
+    "val_count": 10,
+    "test_count": 10,
+    "group": "medium",
+    "is_balanced_control": false,
+    "group_semantics": "frequency_ranked_groups"
+  },
+  {
+    "class_id": 8,
+    "class_name": "c8",
+    "rank": 6,
+    "train_count": 8,
+    "val_count": 10,
+    "test_count": 10,
+    "group": "medium",
+    "is_balanced_control": false,
+    "group_semantics": "frequency_ranked_groups"
+  },
+  {
+    "class_id": 3,
+    "class_name": "c3",
+    "rank": 7,
+    "train_count": 6,
+    "val_count": 10,
+    "test_count": 10,
+    "group": "tail",
+    "is_balanced_control": false,
+    "group_semantics": "frequency_ranked_groups"
+  },
+  {
+    "class_id": 6,
+    "class_name": "c6",
+    "rank": 8,
+    "train_count": 5,
+    "val_count": 10,
+    "test_count": 10,
+    "group": "tail",
+    "is_balanced_control": false,
+    "group_semantics": "frequency_ranked_groups"
+  },
+  {
+    "class_id": 2,
+    "class_name": "c2",
+    "rank": 9,
+    "train_count": 4,
+    "val_count": 10,
+    "test_count": 10,
+    "group": "tail",
+    "is_balanced_control": false,
+    "group_semantics": "frequency_ranked_groups"
+  }
+]

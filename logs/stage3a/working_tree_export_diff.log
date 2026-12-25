@@ -1,0 +1,14 @@
+warning: in the working copy of 'evidence/stage3a_frozen/scripts/export_research.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/export_research.py', LF will be replaced by CRLF the next time Git touches it
+diff --git a/evidence/stage3a_frozen/scripts/export_research.py b/scripts/export_research.py
+index 371cc8f..f36cdfe 100644
+--- a/evidence/stage3a_frozen/scripts/export_research.py
++++ b/scripts/export_research.py
+@@ -161,6 +161,7 @@ def build_research_export(
+     _copy_tree_filtered(root / "logs", exp / "logs")
+     _copy_tree_filtered(root / "evidence", exp / "evidence")
+     _copy_tree_filtered(root / "results/runs", exp / "raw_runs")
++    shutil.copytree(root / "checkpoints", exp / "checkpoints", dirs_exist_ok=True)
+     _copy_tree_filtered(root / "results/stage3a", exp / "stage3a")
+     _copy_tree_filtered(root / "results/aggregated/validation_only", exp / "validation_only/aggregated")
+     _copy_tree_filtered(root / "results/tables/validation_only", exp / "validation_only/tables")

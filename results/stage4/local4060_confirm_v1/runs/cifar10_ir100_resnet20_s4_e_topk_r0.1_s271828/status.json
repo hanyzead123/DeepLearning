@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "updated_at_utc": "2026-12-14T14:05:03.389770+00:00",
+  "run_id": "cifar10_ir100_resnet20_s4_e_topk_r0.1_s271828",
+  "completed_at_utc": "2026-12-14T14:05:03.388945+00:00"
+}

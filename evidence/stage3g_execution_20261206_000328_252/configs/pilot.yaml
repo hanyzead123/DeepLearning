@@ -1,0 +1,19 @@
+experiment:
+  stage: pilot
+  is_smoke_test: false
+  manifest_out: results/aggregated/pilot_manifest.json
+
+training:
+  epochs: 20
+  batch_size: 128
+  checkpoint_freq: 5
+  diag_freq: 5
+
+matrix:
+  datasets:
+    - {name: cifar10, imbalance_ratio: 10.0}
+    - {name: cifar10, imbalance_ratio: 100.0}
+  models: [resnet20]
+  methods: [dense, topk, randomk, topk_ef, msgc]
+  retention_ratios: [0.1, 0.01]
+  seeds: [42]

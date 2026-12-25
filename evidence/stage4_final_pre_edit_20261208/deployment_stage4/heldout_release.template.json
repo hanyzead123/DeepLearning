@@ -1,0 +1,18 @@
+{
+  "approved": false,
+  "purpose": "Separate manifest-aware held-out evaluation release, unavailable through manage.py",
+  "protocol_id": "stage4_v1_proposed",
+  "cohort": "",
+  "source_sha256": "717070920cc0e6f7fce3e9e4f70cc79dc13b3ea7cc079062ef51949c9490a10e",
+  "selected_checkpoints": [],
+  "required_checkpoint_fields": [
+    "run_id",
+    "config_hash",
+    "manifest_id",
+    "manifest_sha256",
+    "environment_lock_sha256",
+    "best_checkpoint_sha256",
+    "selected_epoch"
+  ],
+  "test_reuse_limitation_acknowledged": false
+}

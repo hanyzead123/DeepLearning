@@ -1,0 +1,3 @@
+2026-12-05 01:51:22 | INFO | run.stage3b_profile_topk_ef_w2_repeat0 | Epoch 001/003 | tr_loss=1.9104 | val_acc=22.38% | val_bal=22.38% | val_head=64.73% | val_tail=0.00% | 9.95s
+2026-12-05 01:51:39 | INFO | run.stage3b_profile_topk_ef_w2_repeat0 | Epoch 002/003 | tr_loss=1.5556 | val_acc=27.86% | val_bal=27.86% | val_head=56.33% | val_tail=0.00% | 9.85s
+2026-12-05 01:51:56 | INFO | run.stage3b_profile_topk_ef_w2_repeat0 | Epoch 003/003 | tr_loss=1.4314 | val_acc=25.40% | val_bal=25.40% | val_head=71.60% | val_tail=0.00% | 9.77s

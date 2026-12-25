@@ -1,0 +1,1 @@
+{"run_id": "stage3f_final_msgc_cifar10_ir100_resnet20_topk_ef_matched_r0.01_s42", "stage": "stage3f_final_msgc", "validation_only": true, "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "config_hash": "28b60d42b7e5", "method": "topk_ef", "retention_ratio": 0.01, "seed": 42, "msgc_config": null}

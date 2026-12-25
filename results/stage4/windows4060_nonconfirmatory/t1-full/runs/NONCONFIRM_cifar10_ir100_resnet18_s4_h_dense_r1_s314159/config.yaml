@@ -1,0 +1,61 @@
+experiment:
+  stage: windows4060_nonconfirmatory
+  is_smoke_test: true
+  manifest_out: results/stage4/proposed_manifests/h_resnet18.json
+  protocol_status: proposed_not_approved
+  protocol_id: stage4_v1_proposed
+  tier: h_resnet18
+dataset:
+  name: cifar10
+  imbalance_ratio: 100
+  data_seed: 42
+  permute_classes: false
+  data_root: data/raw
+  manifest_root: data/manifests
+  download: false
+model:
+  name: resnet18
+  norm_type: batchnorm
+compression:
+  method: dense
+  retention_ratio: 1.0
+  msgc:
+    alpha: 0.25
+    beta: 0.95
+    use_error_feedback: true
+    norm_mode: l2
+    update_freq: 1
+    variant: score
+training:
+  epochs: 1
+  batch_size: 128
+  eval_batch_size: 256
+  lr: 0.1
+  momentum: 0.9
+  weight_decay: 0.0005
+  loss_type: cross_entropy
+  loss_weight_power: 1.0
+  num_workers: 0
+  device: cuda
+  deterministic: true
+  checkpoint_freq: 10
+  diag_freq: 1
+  execution_path: reference
+  pin_memory: true
+  non_blocking: true
+  sync_subtimers: false
+  save_periodic_snapshots: false
+  diag_sample_steps: 5
+  amp: false
+  torch_compile: false
+  gpu_resident_data: false
+  gpu_augmentation: false
+  seed: 314159
+distributed:
+  num_workers: 1
+  bn_mode: freeze
+output:
+  results_dir: results/stage4/windows4060_nonconfirmatory/t1-full/runs
+  checkpoints_dir: checkpoints/stage4/windows4060_nonconfirmatory/t1-full
+evaluation:
+  validation_only: true

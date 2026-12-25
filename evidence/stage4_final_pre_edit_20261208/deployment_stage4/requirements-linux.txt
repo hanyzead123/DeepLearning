@@ -1,0 +1,14 @@
+# Linux scientific package candidates matching the recorded environment.
+# torch is deliberately installed separately from a reviewed Linux CUDA index.
+# A resolver failure is a portability blocker, not permission to change versions silently.
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.9.1
+scipy==1.18.1
+matplotlib==3.11.2
+seaborn==0.13.2
+PyYAML==6.0.4
+Pillow==13.0.0
+tqdm==4.70.1
+psutil==7.2.2
+pytest==9.2.0

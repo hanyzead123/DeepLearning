@@ -1,0 +1,54 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261205165001
+Username: LAPTOP-9GEV11UU\ASUS
+RunAs User: LAPTOP-9GEV11UU\ASUS
+Configuration Name: 
+Machine: LAPTOP-9GEV11UU (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\ASUS\AppData\Local\Programs\Microsoft VS Code\fd90a6deb0\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 9752
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is results\stage3b\replication_20261205_165001.txt
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+]633;D]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) function Invoke-Stage3B {
+    & $script:Stage3BPython @args
+    if ($LASTEXITCODE -ne 0) {
+        throw "Command failed (exit $LASTEXITCODE): $args"
+    }
+}
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Invoke-Stage3B -c "from src.utils.reproducibility import get_source_hash; h=get_source_hash(); print(h); assert h=='9cb9574b3e7faf2a99173bc7416399682d460ad460ebc48dcd5af927dff7844f'"
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Invoke-Stage3B -m scripts.run_experiments --config configs/stage3b_replication.yaml --dry-run
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Invoke-Stage3B -m scripts.run_experiments --config configs/stage3b_replication.yaml --resume --fail-fast
+68.68% | val_head=92.20% | val_tail=45.40% | 2.51s
+2026-12-05 18:01:19 | INFO | run.stage3b_replication_cifar10_ir100_resnet20_msgc_random_importance_r0.01_s2026 | Epoch 095/100 | tr_loss=0.0188 | val_acc=68.46% | val_bal=
+68.46% | val_head=91.87% | val_tail=45.40% | 2.54s
+2026-12-05 18:01:22 | INFO | run.stage3b_replication_cifar10_ir100_resnet20_msgc_random_importance_r0.01_s2026 | Epoch 096/100 | tr_loss=0.0180 | val_acc=68.14% | val_bal=
+68.14% | val_head=92.87% | val_tail=45.47% | 2.51s
+2026-12-05 18:01:25 | INFO | run.stage3b_replication_cifar10_ir100_resnet20_msgc_random_importance_r0.01_s2026 | Epoch 097/100 | tr_loss=0.0183 | val_acc=68.52% | val_bal=
+68.52% | val_head=92.67% | val_tail=45.13% | 2.49s
+2026-12-05 18:01:28 | INFO | run.stage3b_replication_cifar10_ir100_resnet20_msgc_random_importance_r0.01_s2026 | Epoch 098/100 | tr_loss=0.0167 | val_acc=68.08% | val_bal=
+68.08% | val_head=92.20% | val_tail=44.07% | 2.48s
+2026-12-05 18:01:31 | INFO | run.stage3b_replication_cifar10_ir100_resnet20_msgc_random_importance_r0.01_s2026 | Epoch 099/100 | tr_loss=0.0180 | val_acc=68.28% | val_bal=
+68.28% | val_head=92.00% | val_tail=46.13% | 2.44s
+2026-12-05 18:01:34 | INFO | run.stage3b_replication_cifar10_ir100_resnet20_msgc_random_importance_r0.01_s2026 | Epoch 100/100 | tr_loss=0.0202 | val_acc=68.14% | val_bal=
+68.14% | val_head=92.47% | val_tail=44.93% | 2.76s
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261205180145
+**********************

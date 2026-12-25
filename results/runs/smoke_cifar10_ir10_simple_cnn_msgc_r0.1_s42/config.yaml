@@ -1,0 +1,48 @@
+experiment:
+  stage: smoke_test
+  is_smoke_test: true
+  manifest_out: results/aggregated/smoke_manifest.json
+dataset:
+  name: cifar10
+  imbalance_ratio: 10.0
+  data_seed: 42
+  permute_classes: false
+  data_root: data/raw
+  manifest_root: data/manifests
+  download: true
+  subset_train_size: 512
+  subset_eval_size: 256
+model:
+  name: simple_cnn
+  norm_type: batchnorm
+compression:
+  method: msgc
+  retention_ratio: 0.1
+  msgc:
+    alpha: 0.25
+    beta: 0.95
+    use_error_feedback: true
+    norm_mode: l2
+    update_freq: 1
+    variant: score
+training:
+  epochs: 2
+  batch_size: 64
+  eval_batch_size: 256
+  lr: 0.1
+  momentum: 0.9
+  weight_decay: 0.0005
+  loss_type: cross_entropy
+  loss_weight_power: 1.0
+  seed: 42
+  num_workers: 0
+  device: cuda
+  deterministic: true
+  checkpoint_freq: 1
+  diag_freq: 1
+distributed:
+  num_workers: 1
+  bn_mode: freeze
+output:
+  results_dir: results/runs
+  checkpoints_dir: checkpoints

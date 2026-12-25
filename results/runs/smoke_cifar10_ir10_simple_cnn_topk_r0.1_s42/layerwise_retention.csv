@@ -1,0 +1,12 @@
+layer_name,numel,selected_count,retention_ratio
+features.0.weight,864,352,0.4074074074074074
+features.1.weight,32,6,0.1875
+features.1.bias,32,3,0.09375
+features.4.weight,18432,3069,0.16650390625
+features.5.weight,64,7,0.109375
+features.5.bias,64,1,0.015625
+features.8.weight,73728,4901,0.06647406684027778
+features.9.weight,128,24,0.1875
+features.9.bias,128,32,0.25
+classifier.weight,1280,1071,0.83671875
+classifier.bias,10,10,1.0

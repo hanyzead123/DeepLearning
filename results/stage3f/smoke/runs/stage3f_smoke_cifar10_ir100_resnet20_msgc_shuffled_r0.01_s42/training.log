@@ -1,0 +1,2 @@
+2026-12-05 22:23:35 | INFO | run.stage3f_smoke_cifar10_ir100_resnet20_msgc_shuffled_r0.01_s42 | Epoch 001/002 | tr_loss=3.6232 | val_acc=9.38% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.69s
+2026-12-05 22:23:36 | INFO | run.stage3f_smoke_cifar10_ir100_resnet20_msgc_shuffled_r0.01_s42 | Epoch 002/002 | tr_loss=2.5676 | val_acc=17.19% | val_bal=17.44% | val_head=38.89% | val_tail=0.00% | 0.66s

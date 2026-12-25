@@ -1,0 +1,2 @@
+2026-12-04 19:47:15 | INFO | run.pilot_cifar10_ir100_resnet20_randomk_r0.01_s42 | Epoch 001/020 | tr_loss=186500720183067.4375 | val_acc=9.98% | val_bal=9.98% | val_head=32.93% | val_tail=0.33% | 4.06s
+2026-12-04 19:47:19 | INFO | run.pilot_cifar10_ir100_resnet20_randomk_r0.01_s42 | Epoch 002/020 | tr_loss=88484185289833008070656.0000 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 3.85s

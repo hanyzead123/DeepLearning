@@ -1,0 +1,42 @@
+experiment:
+  stage: stage3b_replication
+  is_smoke_test: false
+  manifest_out: results/stage3b/manifests/replication.json
+
+evaluation:
+  validation_only: true
+
+dataset:
+  download: false
+  data_seed: 42
+
+training:
+  epochs: 100
+  batch_size: 128
+  lr: 0.1
+  num_workers: 0
+  pin_memory: true
+  non_blocking: true
+  sync_subtimers: false
+  deterministic: true
+
+output:
+  results_dir: results/stage3b/runs
+  checkpoints_dir: checkpoints/stage3b
+
+matrix:
+  datasets:
+    - {name: cifar10, imbalance_ratio: 100.0}
+  models: [resnet20]
+  methods: [dense, topk_ef, msgc]
+  retention_ratios: [0.01]
+  seeds: [123, 2026]
+
+runs:
+  - dataset: {name: cifar10, imbalance_ratio: 100.0}
+    model: resnet20
+    methods: [msgc]
+    retention_ratios: [0.01]
+    seeds: [123, 2026]
+    msgc: {alpha: 0.25, variant: random_importance}
+    tag: 'msgc_random_importance_r{ret:g}'

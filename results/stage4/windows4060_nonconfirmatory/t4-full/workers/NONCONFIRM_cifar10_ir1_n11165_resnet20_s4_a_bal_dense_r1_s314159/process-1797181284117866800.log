@@ -1,0 +1,1 @@
+2026-12-13 19:01:36 | INFO | run.NONCONFIRM_cifar10_ir1_n11165_resnet20_s4_a_bal_dense_r1_s314159 | Epoch 001/001 | tr_loss=2.0523 | val_acc=32.08% | val_bal=32.08% | val_head=36.87% | val_tail=53.07% | 3.25s

@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "D:\Project\Deep\deployment\stage4\windows.py", line 540, in <module>
+    main()
+    ~~~~^^
+  File "D:\Project\Deep\deployment\stage4\windows.py", line 525, in main
+    launch(args, smoke=args.command == "smoke")
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\Deep\deployment\stage4\windows.py", line 429, in launch
+    capacity()
+    ~~~~~~~~^^
+  File "D:\Project\Deep\deployment\stage4\windows.py", line 137, in capacity
+    raise RuntimeError(f"Need >=6 GiB available RAM and >=80 GiB free disk for one worker: {resources}")
+RuntimeError: Need >=6 GiB available RAM and >=80 GiB free disk for one worker: {'available_ram_bytes': 3965112320, 'free_disk_bytes': 147634982912}

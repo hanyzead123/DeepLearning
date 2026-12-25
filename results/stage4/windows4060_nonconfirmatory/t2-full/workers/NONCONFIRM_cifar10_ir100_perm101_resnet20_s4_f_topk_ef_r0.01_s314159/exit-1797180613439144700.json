@@ -1,0 +1,9 @@
+{
+  "run_id": "NONCONFIRM_cifar10_ir100_perm101_resnet20_s4_f_topk_ef_r0.01_s314159",
+  "returncode": 0,
+  "started": 1797180613.4398167,
+  "ended": 1797180627.0462637,
+  "pid": 21324,
+  "interrupted": false,
+  "stop_requested": false
+}

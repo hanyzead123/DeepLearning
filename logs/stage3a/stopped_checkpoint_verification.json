@@ -1,0 +1,17 @@
+{
+  "run_id": "core_validation_cifar10_ir10_resnet20_topk_r0.01_s42",
+  "checkpoint_epoch": 75,
+  "checkpoint_sha256": "42921d518dbd51cdc91b2853023239ff6a68291e0b6c5783711137fff633f421",
+  "run_identity": {
+    "config_hash": "982ff0b969f5",
+    "source_sha256": "b23b1cb1c4edfc324de9c58ea27cd65224d76a44cf7134db1492fa0cb5bcea28"
+  },
+  "required_states_present": {
+    "model_state_dict": true,
+    "optimizer_state_dict": true,
+    "scheduler_state_dict": true,
+    "compressor_state_dict": true,
+    "rng_states": true,
+    "data_rng_states": true
+  }
+}

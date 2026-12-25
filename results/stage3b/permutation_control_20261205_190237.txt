@@ -1,0 +1,165 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261205190237
+Username: LAPTOP-9GEV11UU\ASUS
+RunAs User: LAPTOP-9GEV11UU\ASUS
+Configuration Name: 
+Machine: LAPTOP-9GEV11UU (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\ASUS\AppData\Local\Programs\Microsoft VS Code\fd90a6deb0\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 9752
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is results\stage3b\permutation_control_20261205_190237.txt
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+]633;D]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) function Invoke-Stage3B {
+    & $script:Stage3BPython @args
+    if ($LASTEXITCODE -ne 0) {
+        throw "Command failed (exit $LASTEXITCODE): $args"
+    }
+}
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Invoke-Stage3B -c "from src.utils.reproducibility import get_source_hash; h=get_source_hash(); print(h); assert h=='9cb9574b3e7faf2a99173bc7416399682d460ad460ebc48dcd5af927dff7844f'"
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+]633;D]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Invoke-Stage3B -m scripts.run_experiments --config configs/stage3b_permutation_control.yaml --dry-run
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Invoke-Stage3B -m scripts.run_experiments --config configs/stage3b_permutation_control.yaml --resume --fail-fast
+
+(.venv) TerminatingError(): "Command failed (exit 1): -m scripts.run_experiments --config configs/stage3b_permutation_control.yaml --resume --fail-fast"
+>> TerminatingError(): "Command failed (exit 1): -m scripts.run_experiments --config configs/stage3b_permutation_control.yaml --resume --fail-fast"
+Command failed (exit 1): -m scripts.run_experiments --config configs/stage3b_permutation_control.yaml --resume --fail-fast
+Command failed (exit 1): -m scripts.run_experiments --config configs/stage3b_permutation_control.yaml --resume --fail-fast
+At line:4 char:9
++         throw "Command failed (exit $LASTEXITCODE): $args"
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Command failed ...ume --fail-fast:String) [], RuntimeException
+    + FullyQualifiedErrorId : Command failed (exit 1): -m scripts.run_experiments --config configs/stage3b_permutation_control.yaml --resume --fail-fast
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Get-Process python, pythonw -ErrorAction SilentlyContinue
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Set-Location 'D:\Deep'
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+]633;D]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) @'
+import json
+import shutil
+from pathlib import Path
+from datetime import datetime
+
+import torch
+
+from scripts.run_experiments import expand_experiment_suite
+from src.utils.config import load_config_with_defaults
+from src.utils.reproducibility import compute_config_hash, get_source_hash
+from src.training.trainer import run_single_experiment
+
+rid = "stage3b_permutation_control_cifar10_ir100_perm101_resnet20_topk_r0.01_s123"
+
+suite = load_config_with_defaults(
+    "configs/stage3b_permutation_control.yaml"
+)
+
+spec = next(
+    s for s in expand_experiment_suite(suite)
+    if s["run_id"] == rid
+)
+
+cfg = spec["config"]
+
+run_dir = Path(cfg["output"]["results_dir"]) / rid
+ckpt_dir = Path(cfg["output"]["checkpoints_dir"]) / rid
+
+status_path = run_dir / "status.json"
+status = json.loads(status_path.read_text(encoding="utf-8"))
+
+assert status["status"] == "failed"
+assert "WinError 5" in json.dumps(status)
+
+source_hash = get_source_hash()
+
+assert source_hash == "9cb9574b3e7faf2a99173bc7416399682d460ad460ebc48dcd5af927dff7844f"
+
+identity = {
+    "config_hash": compute_config_hash(cfg),
+    "source_sha256": source_hash
+}
+
+latest = torch.load(
+    ckpt_dir / "latest.pt",
+    map_location="cpu",
+    weights_only=False
+)
+
+assert latest["run_identity"] == identity
+assert latest["epoch"] == 96
+
+assert [r["epoch"] for r in latest["history"]] == list(range(1, 97))
+
+best = torch.load(
+    ckpt_dir / "best.pt",
+    map_location="cpu",
+    weights_only=False
+)
+
+assert best["run_identity"] == identity
+assert best["epoch"] == latest["best_val_metrics"]["epoch"]
+
+backup = Path("logs/stage3b/recovery") / (
+    rid + "_" + datetime.now().strftime("%Y%m%d_%H%M%S")
+)
+
+backup.mkdir(parents=True, exist_ok=False)
+
+shutil.copytree(ckpt_dir, backup / "checkpoints")
+shutil.copy2(status_path, backup / "status.json")
+
+print("Checkpoint verified.")
+print("Backup:", backup)
+print("Resuming from epoch 97/100.")
+
+del latest, best
+
+run_single_experiment(cfg, run_id=rid, resume=True)
+
+final_status = json.loads(
+    status_path.read_text(encoding="utf-8")
+)
+
+assert final_status["status"] == "completed"
+
+print("RECOVERY SUCCESSFUL")
+'@ | & ".\.venv\Scripts\python.exe" -u -
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+]633;D]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) if ($LASTEXITCODE -ne 0) {
+    throw "Recovery failed. Do not continue the suite."
+}
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Invoke-Stage3B -m scripts.run_experiments --config configs/stage3b_permutation_control.yaml --resume --fail-fast
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv)  $EvidenceDir = "results/stage3b/dataset_evidence_$Stage3BStamp"
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+]633;D]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) New-Item -ItemType Directory -Force $EvidenceDir | Out-Null
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+]633;D]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Copy-Item "data/manifests" -Destination $EvidenceDir -Recurse
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261205205130
+**********************

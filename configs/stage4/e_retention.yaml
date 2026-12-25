@@ -1,0 +1,54 @@
+experiment:
+  stage: stage4_confirmatory_proposed
+  is_smoke_test: false
+  manifest_out: results/stage4/proposed_manifests/e_retention.json
+  protocol_status: proposed_not_approved
+  protocol_id: stage4_v1_proposed
+  tier: e_retention
+
+evaluation: {validation_only: true}
+dataset: {download: false, data_seed: 42, data_root: data/raw, manifest_root: data/manifests}
+model: {norm_type: batchnorm}
+compression:
+  msgc: {alpha: 0.25, beta: 0.95, use_error_feedback: true, norm_mode: l2, update_freq: 1, variant: score}
+training:
+  execution_path: reference
+  epochs: 100
+  batch_size: 128
+  eval_batch_size: 256
+  lr: 0.1
+  momentum: 0.9
+  weight_decay: 0.0005
+  loss_type: cross_entropy
+  loss_weight_power: 1.0
+  num_workers: 0
+  pin_memory: true
+  non_blocking: true
+  sync_subtimers: false
+  deterministic: true
+  checkpoint_freq: 10
+  save_periodic_snapshots: false
+  diag_freq: 10
+  diag_sample_steps: 5
+  amp: false
+  torch_compile: false
+  gpu_resident_data: false
+  gpu_augmentation: false
+distributed: {num_workers: 1, bn_mode: freeze}
+output:
+  results_dir: results/stage4/runs
+  checkpoints_dir: checkpoints/stage4
+
+runs:
+  - dataset: {"name":"cifar10","imbalance_ratio":100}
+    model: resnet20
+    methods: [topk]
+    retention_ratios: [0.1]
+    seeds: [314159,271828,161803,141421,173205]
+    tag: 's4_e_topk_r{ret:g}'
+  - dataset: {"name":"cifar10","imbalance_ratio":100}
+    model: resnet20
+    methods: [topk_ef]
+    retention_ratios: [0.1]
+    seeds: [314159,271828,161803,141421,173205]
+    tag: 's4_e_topk_ef_r{ret:g}'

@@ -1,0 +1,12 @@
+{
+  "status": "FAILED",
+  "model": "r18",
+  "jobs": 2,
+  "epochs_per_run": 5,
+  "runs": 4,
+  "cpu_threads": 2,
+  "path": "D:\\Project\\Deep\\results\\stage4\\windows4060_nonconfirmatory\\parallel-pilot\\session-1797183056250569200\\r18-p2",
+  "nonconfirmatory": true,
+  "training_authorized": false,
+  "error": "Traceback (most recent call last):\n  File \"D:\\Project\\Deep\\deployment\\stage4\\parallel_bench.py\", line 314, in run_case\n    run_wave(specs[start:start+jobs], base, plan, telemetry)\n    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Project\\Deep\\deployment\\stage4\\parallel_bench.py\", line 254, in run_wave\n    raise RuntimeError(reason or \"Pilot failed/stopped; review process.log and exit.json\")\nRuntimeError: Sustained pilot resource/temperature pressure\n"
+}

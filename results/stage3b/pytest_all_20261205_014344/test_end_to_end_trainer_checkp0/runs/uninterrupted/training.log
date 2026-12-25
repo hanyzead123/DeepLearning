@@ -1,0 +1,16 @@
+2026-12-05 01:44:12 | INFO | run.uninterrupted | Epoch 001/004 | tr_loss=2.3340 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.16s
+2026-12-05 01:44:13 | INFO | run.uninterrupted | Epoch 002/004 | tr_loss=2.1932 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.14s
+2026-12-05 01:44:13 | INFO | run.uninterrupted | Epoch 003/004 | tr_loss=2.1666 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.06s
+2026-12-05 01:44:13 | INFO | run.uninterrupted | Epoch 004/004 | tr_loss=2.1612 | val_acc=6.67% | val_bal=6.67% | val_head=22.22% | val_tail=0.00% | 0.14s
+2026-12-05 01:44:15 | INFO | run.uninterrupted | Epoch 001/004 | tr_loss=2.3340 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.44s
+2026-12-05 01:44:15 | INFO | run.uninterrupted | Epoch 002/004 | tr_loss=2.1932 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.05s
+2026-12-05 01:44:15 | INFO | run.uninterrupted | Epoch 003/004 | tr_loss=2.1666 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.03s
+2026-12-05 01:44:15 | INFO | run.uninterrupted | Epoch 004/004 | tr_loss=2.1611 | val_acc=6.67% | val_bal=6.67% | val_head=22.22% | val_tail=0.00% | 0.05s
+2026-12-05 01:44:16 | INFO | run.uninterrupted | Epoch 001/004 | tr_loss=2.3340 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.15s
+2026-12-05 01:44:16 | INFO | run.uninterrupted | Epoch 002/004 | tr_loss=2.1932 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.14s
+2026-12-05 01:44:16 | INFO | run.uninterrupted | Epoch 003/004 | tr_loss=2.1666 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.06s
+2026-12-05 01:44:16 | INFO | run.uninterrupted | Epoch 004/004 | tr_loss=2.1612 | val_acc=6.67% | val_bal=6.67% | val_head=22.22% | val_tail=0.00% | 0.14s
+2026-12-05 01:44:18 | INFO | run.uninterrupted | Epoch 001/004 | tr_loss=2.3340 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.06s
+2026-12-05 01:44:18 | INFO | run.uninterrupted | Epoch 002/004 | tr_loss=2.1932 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.06s
+2026-12-05 01:44:18 | INFO | run.uninterrupted | Epoch 003/004 | tr_loss=2.1666 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.03s
+2026-12-05 01:44:18 | INFO | run.uninterrupted | Epoch 004/004 | tr_loss=2.1611 | val_acc=6.67% | val_bal=6.67% | val_head=22.22% | val_tail=0.00% | 0.05s

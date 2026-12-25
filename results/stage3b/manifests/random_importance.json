@@ -1,0 +1,68 @@
+{
+  "config_path": "configs/stage3b_random_importance.yaml",
+  "code_version": "0.4.0-stage3b-untested",
+  "generated_at_utc": "2026-12-05T14:38:48.347274+00:00",
+  "total_runs": 4,
+  "runs": [
+    {
+      "run_id": "stage3b_validation_cifar10_ir10_resnet20_msgc_random_importance_r0.01_s42",
+      "code_version": "0.4.0-stage3b-untested",
+      "config_hash": "63271b7ec5fc",
+      "source_sha256": "9cb9574b3e7faf2a99173bc7416399682d460ad460ebc48dcd5af927dff7844f",
+      "dataset": "cifar10",
+      "imbalance_ratio": 10.0,
+      "model": "resnet20",
+      "method": "msgc",
+      "retention_ratio": 0.01,
+      "lr": 0.1,
+      "epochs": 100,
+      "seed": 42,
+      "status": "completed"
+    },
+    {
+      "run_id": "stage3b_validation_cifar10_ir10_resnet20_msgc_random_importance_r0.1_s42",
+      "code_version": "0.4.0-stage3b-untested",
+      "config_hash": "7d79eff76f61",
+      "source_sha256": "9cb9574b3e7faf2a99173bc7416399682d460ad460ebc48dcd5af927dff7844f",
+      "dataset": "cifar10",
+      "imbalance_ratio": 10.0,
+      "model": "resnet20",
+      "method": "msgc",
+      "retention_ratio": 0.1,
+      "lr": 0.1,
+      "epochs": 100,
+      "seed": 42,
+      "status": "completed"
+    },
+    {
+      "run_id": "stage3b_validation_cifar10_ir100_resnet20_msgc_random_importance_r0.01_s42",
+      "code_version": "0.4.0-stage3b-untested",
+      "config_hash": "782b1299c165",
+      "source_sha256": "9cb9574b3e7faf2a99173bc7416399682d460ad460ebc48dcd5af927dff7844f",
+      "dataset": "cifar10",
+      "imbalance_ratio": 100.0,
+      "model": "resnet20",
+      "method": "msgc",
+      "retention_ratio": 0.01,
+      "lr": 0.1,
+      "epochs": 100,
+      "seed": 42,
+      "status": "completed"
+    },
+    {
+      "run_id": "stage3b_validation_cifar10_ir100_resnet20_msgc_random_importance_r0.1_s42",
+      "code_version": "0.4.0-stage3b-untested",
+      "config_hash": "b379f36009dd",
+      "source_sha256": "9cb9574b3e7faf2a99173bc7416399682d460ad460ebc48dcd5af927dff7844f",
+      "dataset": "cifar10",
+      "imbalance_ratio": 100.0,
+      "model": "resnet20",
+      "method": "msgc",
+      "retention_ratio": 0.1,
+      "lr": 0.1,
+      "epochs": 100,
+      "seed": 42,
+      "status": "completed"
+    }
+  ]
+}

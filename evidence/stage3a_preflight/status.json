@@ -1,0 +1,16 @@
+﻿{
+    "date":  "2026-12-04",
+    "state":  "blocked_before_verification",
+    "python_expected":  "3.13.5",
+    "interpreter":  "C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "interpreter_error":  "Access is denied",
+    "exit_code":  103,
+    "tests_collected":  false,
+    "cuda_verified":  false,
+    "stage3a_planned":  14,
+    "stage3a_training_attempts":  0,
+    "tuning_planned":  32,
+    "tuning_training_attempts":  0,
+    "full_suites_launched":  false,
+    "source_changes_verified":  false
+}

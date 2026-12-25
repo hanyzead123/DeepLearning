@@ -1,0 +1,16 @@
+2026-12-04 21:16:36 | INFO | run.resumed_4ep | Epoch 001/004 | tr_loss=2.3340 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.32s
+2026-12-04 21:16:37 | INFO | run.resumed_4ep | Resumed resumed_4ep cleanly from completed epoch 2.
+2026-12-04 21:16:37 | INFO | run.resumed_4ep | Epoch 003/004 | tr_loss=2.1666 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.11s
+2026-12-04 21:16:37 | INFO | run.resumed_4ep | Epoch 004/004 | tr_loss=2.1612 | val_acc=6.67% | val_bal=6.67% | val_head=22.22% | val_tail=0.00% | 0.27s
+2026-12-04 21:16:40 | INFO | run.resumed_4ep | Epoch 001/004 | tr_loss=2.3340 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.14s
+2026-12-04 21:16:40 | INFO | run.resumed_4ep | Resumed resumed_4ep cleanly from completed epoch 2.
+2026-12-04 21:16:41 | INFO | run.resumed_4ep | Epoch 003/004 | tr_loss=2.1666 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.11s
+2026-12-04 21:16:41 | INFO | run.resumed_4ep | Epoch 004/004 | tr_loss=2.1611 | val_acc=6.67% | val_bal=6.67% | val_head=22.22% | val_tail=0.00% | 0.12s
+2026-12-04 21:16:44 | INFO | run.resumed_4ep | Epoch 001/004 | tr_loss=2.3340 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.28s
+2026-12-04 21:16:44 | INFO | run.resumed_4ep | Resumed resumed_4ep cleanly from completed epoch 2.
+2026-12-04 21:16:44 | INFO | run.resumed_4ep | Epoch 003/004 | tr_loss=2.1666 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.12s
+2026-12-04 21:16:44 | INFO | run.resumed_4ep | Epoch 004/004 | tr_loss=2.1612 | val_acc=6.67% | val_bal=6.67% | val_head=22.22% | val_tail=0.00% | 0.32s
+2026-12-04 21:16:46 | INFO | run.resumed_4ep | Epoch 001/004 | tr_loss=2.3340 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.09s
+2026-12-04 21:16:46 | INFO | run.resumed_4ep | Resumed resumed_4ep cleanly from completed epoch 2.
+2026-12-04 21:16:46 | INFO | run.resumed_4ep | Epoch 003/004 | tr_loss=2.1666 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.06s
+2026-12-04 21:16:46 | INFO | run.resumed_4ep | Epoch 004/004 | tr_loss=2.1611 | val_acc=6.67% | val_bal=6.67% | val_head=22.22% | val_tail=0.00% | 0.11s

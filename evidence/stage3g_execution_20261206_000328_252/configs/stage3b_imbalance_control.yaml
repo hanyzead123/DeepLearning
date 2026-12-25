@@ -1,0 +1,38 @@
+experiment:
+  stage: stage3b_imbalance_control
+  is_smoke_test: false
+  manifest_out: results/stage3b/manifests/imbalance_control.json
+
+evaluation:
+  validation_only: true
+
+dataset:
+  download: false
+  data_seed: 42
+
+training:
+  epochs: 100
+  batch_size: 128
+  lr: 0.1
+  num_workers: 0
+  pin_memory: true
+  non_blocking: true
+  sync_subtimers: false
+  deterministic: true
+
+output:
+  results_dir: results/stage3b/runs
+  checkpoints_dir: checkpoints/stage3b
+
+runs:
+  - dataset: {name: cifar10, imbalance_ratio: 100.0}
+    model: resnet20
+    methods: [topk]
+    retention_ratios: [0.01]
+    seeds: [42, 123, 2026]
+
+  - dataset: {name: cifar10, imbalance_ratio: 1.0, balanced_total_size: 11165}
+    model: resnet20
+    methods: [dense, topk]
+    retention_ratios: [0.01]
+    seeds: [42, 123, 2026]

@@ -1,0 +1,93 @@
+{
+  "config_path": "configs/stage3f_smoke.yaml",
+  "code_version": "0.4.0-stage3b-untested",
+  "generated_at_utc": "2026-12-05T20:23:38.214043+00:00",
+  "total_runs": 4,
+  "runs": [
+    {
+      "run_id": "stage3f_smoke_cifar10_ir100_resnet20_topk_ef_matched_r0.01_s42",
+      "code_version": "0.4.0-stage3b-untested",
+      "config_hash": "30e60425012b",
+      "source_sha256": "406eb48fce038d10e3d7d8876effa709ba01db88f0017c919ab30d3faa77bbe1",
+      "dataset": "cifar10",
+      "imbalance_ratio": 100.0,
+      "model": "resnet20",
+      "method": "topk_ef",
+      "msgc_config": null,
+      "retention_ratio": 0.01,
+      "lr": 0.1,
+      "epochs": 2,
+      "seed": 42,
+      "status": "completed"
+    },
+    {
+      "run_id": "stage3f_smoke_cifar10_ir100_resnet20_msgc_standard_r0.01_s42",
+      "code_version": "0.4.0-stage3b-untested",
+      "config_hash": "1ba74e03a8cc",
+      "source_sha256": "406eb48fce038d10e3d7d8876effa709ba01db88f0017c919ab30d3faa77bbe1",
+      "dataset": "cifar10",
+      "imbalance_ratio": 100.0,
+      "model": "resnet20",
+      "method": "msgc",
+      "msgc_config": {
+        "alpha": 0.25,
+        "beta": 0.95,
+        "use_error_feedback": true,
+        "norm_mode": "l2",
+        "update_freq": 1,
+        "variant": "score"
+      },
+      "retention_ratio": 0.01,
+      "lr": 0.1,
+      "epochs": 2,
+      "seed": 42,
+      "status": "completed"
+    },
+    {
+      "run_id": "stage3f_smoke_cifar10_ir100_resnet20_msgc_shuffled_r0.01_s42",
+      "code_version": "0.4.0-stage3b-untested",
+      "config_hash": "dd8723f03689",
+      "source_sha256": "406eb48fce038d10e3d7d8876effa709ba01db88f0017c919ab30d3faa77bbe1",
+      "dataset": "cifar10",
+      "imbalance_ratio": 100.0,
+      "model": "resnet20",
+      "method": "msgc",
+      "msgc_config": {
+        "alpha": 0.25,
+        "beta": 0.95,
+        "use_error_feedback": true,
+        "norm_mode": "l2",
+        "update_freq": 1,
+        "variant": "shuffled_importance"
+      },
+      "retention_ratio": 0.01,
+      "lr": 0.1,
+      "epochs": 2,
+      "seed": 42,
+      "status": "completed"
+    },
+    {
+      "run_id": "stage3f_smoke_cifar10_ir100_resnet20_msgc_periodic5_r0.01_s42",
+      "code_version": "0.4.0-stage3b-untested",
+      "config_hash": "ed2ddbbdead5",
+      "source_sha256": "406eb48fce038d10e3d7d8876effa709ba01db88f0017c919ab30d3faa77bbe1",
+      "dataset": "cifar10",
+      "imbalance_ratio": 100.0,
+      "model": "resnet20",
+      "method": "msgc",
+      "msgc_config": {
+        "alpha": 0.25,
+        "beta": 0.95,
+        "use_error_feedback": true,
+        "norm_mode": "l2",
+        "update_freq": 5,
+        "variant": "score"
+      },
+      "retention_ratio": 0.01,
+      "lr": 0.1,
+      "epochs": 2,
+      "seed": 42,
+      "status": "completed"
+    }
+  ]
+}

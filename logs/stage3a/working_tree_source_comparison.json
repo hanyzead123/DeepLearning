@@ -1,0 +1,6 @@
+{
+    "WorkingTreeSourceDifferences":  [
+                                         "scripts/export_research.py",
+                                         "src/training/trainer.py"
+                                     ]
+}

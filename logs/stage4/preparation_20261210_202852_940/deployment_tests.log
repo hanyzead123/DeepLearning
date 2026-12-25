@@ -1,0 +1,13 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- D:\Project\Deep\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Project\Deep
+configfile: pyproject.toml
+collecting ... collected 4 items
+
+deployment/stage4/test_manage.py::test_all_tier_counts_seeds_and_isolated_ids PASSED [ 25%]
+deployment/stage4/test_manage.py::test_proposed_approval_cannot_execute PASSED [ 50%]
+deployment/stage4/test_manage.py::test_cohort_path_traversal_rejected PASSED [ 75%]
+deployment/stage4/test_manage.py::test_package_hashes_and_verified_training_source PASSED [100%]
+
+============================= 4 passed in 11.51s ==============================

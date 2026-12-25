@@ -1,0 +1,110 @@
+{
+  "status": "PROPOSED_ONLY_NOT_APPROVED_OR_LAUNCHED",
+  "epochs": 100,
+  "batch_size": 128,
+  "model": "resnet20",
+  "norm_type": "batchnorm",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "data_seed": 42,
+  "retention_ratios": [
+    0.1,
+    0.01
+  ],
+  "optimizer": {
+    "name": "SGD",
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "scheduler": "cosine"
+  },
+  "methods": [
+    "dense",
+    "topk",
+    "randomk",
+    "randomk_unscaled",
+    "randomk_ef",
+    "topk_ef",
+    "msgc",
+    "weighted_ce",
+    "weighted_topk_ef"
+  ],
+  "msgc": {
+    "alpha": 0.25,
+    "beta": 0.95,
+    "norm_mode": "l2",
+    "use_error_feedback": true,
+    "update_freq": 1,
+    "variant": "score"
+  },
+  "splits": [
+    "IR10",
+    "IR100",
+    "balanced_n18388",
+    "balanced_n11165",
+    "IR100_perm101",
+    "balanced_full"
+  ],
+  "lr_policy": "BLOCKED_PENDING_COMPARABLE_VALIDATION_TUNING_AND_REVIEW",
+  "preliminary_lr_choices": [
+    {
+      "method": "randomk",
+      "dataset": "cifar10",
+      "imbalance_ratio": 10.0,
+      "retention_ratio": 0.1,
+      "selected_learning_rate": 0.01
+    },
+    {
+      "method": "randomk",
+      "dataset": "cifar10",
+      "imbalance_ratio": 10.0,
+      "retention_ratio": 0.01,
+      "selected_learning_rate": 0.003
+    },
+    {
+      "method": "randomk_unscaled",
+      "dataset": "cifar10",
+      "imbalance_ratio": 10.0,
+      "retention_ratio": 0.1,
+      "selected_learning_rate": 0.1
+    },
+    {
+      "method": "randomk_unscaled",
+      "dataset": "cifar10",
+      "imbalance_ratio": 10.0,
+      "retention_ratio": 0.01,
+      "selected_learning_rate": 0.1
+    },
+    {
+      "method": "randomk_ef",
+      "dataset": "cifar10",
+      "imbalance_ratio": 10.0,
+      "retention_ratio": 0.1,
+      "selected_learning_rate": 0.003
+    },
+    {
+      "method": "randomk_ef",
+      "dataset": "cifar10",
+      "imbalance_ratio": 10.0,
+      "retention_ratio": 0.01,
+      "selected_learning_rate": 0.003
+    },
+    {
+      "method": "topk_ef",
+      "dataset": "cifar10",
+      "imbalance_ratio": 10.0,
+      "retention_ratio": 0.1,
+      "selected_learning_rate": 0.1
+    },
+    {
+      "method": "topk_ef",
+      "dataset": "cifar10",
+      "imbalance_ratio": 10.0,
+      "retention_ratio": 0.01,
+      "selected_learning_rate": 0.1
+    }
+  ],
+  "test_policy": "Official test evaluated only after configuration freeze and explicit review; never used for selection"
+}

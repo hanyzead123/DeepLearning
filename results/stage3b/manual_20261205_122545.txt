@@ -1,0 +1,180 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261205122545
+Username: LAPTOP-9GEV11UU\ASUS
+RunAs User: LAPTOP-9GEV11UU\ASUS
+Configuration Name: 
+Machine: LAPTOP-9GEV11UU (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\ASUS\AppData\Local\Programs\Microsoft VS Code\fd90a6deb0\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 9752
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is results\stage3b\manual_20261205_122545.txt
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+]633;D]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) function Invoke-Stage3B {
+    & $script:Stage3BPython @args
+    if ($LASTEXITCODE -ne 0) {
+        throw "Stage 3B command failed (exit $LASTEXITCODE): $args"
+    }
+}
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Invoke-Stage3B -m scripts.run_experiments --config configs/stage3b_alpha.yaml --fail-fast
+
+(.venv) TerminatingError(): "Stage 3B command failed (exit 1): -m scripts.run_experiments --config configs/stage3b_alpha.yaml --fail-fast"
+>> TerminatingError(): "Stage 3B command failed (exit 1): -m scripts.run_experiments --config configs/stage3b_alpha.yaml --fail-fast"
+Stage 3B command failed (exit 1): -m scripts.run_experiments --config configs/stage3b_alpha.yaml --fail-fast
+Stage 3B command failed (exit 1): -m scripts.run_experiments --config configs/stage3b_alpha.yaml --fail-fast
+At line:4 char:9
++         throw "Stage 3B command failed (exit $LASTEXITCODE): $args"
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Stage 3B comman...aml --fail-fast:String) [], RuntimeException
+    + FullyQualifiedErrorId : Stage 3B command failed (exit 1): -m scripts.run_experiments --config configs/stage3b_alpha.yaml --fail-fast
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+]633;D]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) cd D:\Deep
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+]633;D]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) $RunID = "stage3b_validation_cifar10_ir100_resnet20_msgc_a0.05_r0.1_s42"
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+]633;D]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Get-Process python -ErrorAction SilentlyContinue
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+]633;D]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Get-ChildItem "checkpoints/stage3b/$RunID" |
+    Select-Object Name, Length, LastWriteTime
+
+Name        Length LastWriteTime
+----        ------ -------------
+best.pt    4412964 12/5/2026 1:12:07 PM
+latest.pt  4419290 12/5/2026 1:12:25 PM
+latest.tmp 4419738 12/5/2026 1:12:34 PM
+
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+]633;D]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Get-Content "results/stage3b/$RunID/status.json"
+>> TerminatingError(Get-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Cannot find path 'D:\Deep\results\stage3b\stage3b_validation_cifar10_ir100_resnet20_msgc_a0.05_r0.1_s42\status.json' because it does not exist."
+>> TerminatingError(Get-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Cannot find path 'D:\Deep\results\stage3b\stage3b_validation_cifar10_ir100_resnet20_msgc_a0.05_r0.1_s42\status.json' because it does not exist."
+The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Cannot find path 'D:\Deep\results\stage3b\stage3b_validation_cifar10_ir100_resnet20_msgc_a0.05_r0.1_s42\status.json' because it does not exist.
+Get-Content : Cannot find path 'D:\Deep\results\stage3b\stage3b_validation_cifar10_ir100_resnet20_msgc_a0.05_r0.1_s42\status.json' because it does not exist.
+At line:1 char:1
++ Get-Content "results/stage3b/$RunID/status.json"
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (D:\Deep\results...s42\status.json:String) [Get-Content], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Get-Content "results/stage3b/runs/$RunID/status.json"
+{
+  "status": "failed",
+  "updated_at_utc": "2026-12-05T11:12:34.898782+00:00",
+  "run_id": "stage3b_validation_cifar10_ir100_resnet20_msgc_a0.05_r0.1_s42",
+  "error": "PermissionError(13, 'Access is denied')",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\Deep\\src\\training\\trainer.py\", line 836, in run_single_experiment\n    save_checkpoint(\n    ~~~~~~~~~~~~~~~^\n        latest_ckpt,\n        ^^^^^^^^^^^^\n    ...<17 lines>...\n        run_identity={\"config_hash\": compute_config_hash(cfg), \"source_sha256\": source_hash},\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"D:\\Deep\\src\\training\\checkpoints.py\", line 90, in save_checkpoint\n    os.replace(tmp_path, ckpt_path)\n    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\nPermissionError: [WinError 5] Access is denied: 'checkpoints\\\\stage3b\\\\stage3b_validation_cifar10_ir100_resnet20_msgc_a0.05_r0.1_s42\\\\latest.tmp' -> 'checkpoints\\\\stage3b\\\\stage3b_validation_cifar10_ir100_resnet20_msgc_a0.05_r0.1_s42\\\\latest.pt'\n"
+}
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) cd D:\Deep
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+]633;D]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) @'
+import json
+import shutil
+import torch
+from pathlib import Path
+from datetime import datetime
+from scripts.run_experiments import expand_experiment_suite
+from src.utils.config import load_config_with_defaults
+from src.utils.reproducibility import compute_config_hash, get_source_hash
+from src.training.trainer import run_single_experiment
+
+rid = "stage3b_validation_cifar10_ir100_resnet20_msgc_a0.05_r0.1_s42"
+
+cfg = load_config_with_defaults("configs/stage3b_alpha.yaml")
+spec = next(s for s in expand_experiment_suite(cfg) if s["run_id"] == rid)
+config = spec["config"]
+
+run = Path(config["output"]["results_dir"]) / rid
+ckpt = Path(config["output"]["checkpoints_dir"]) / rid
+
+status = json.loads((run / "status.json").read_text())
+assert status["status"] == "failed"
+assert "WinError 5" in status.get("traceback", "")
+
+payload = torch.load(
+    ckpt / "latest.pt",
+    map_location="cpu",
+    weights_only=False
+)
+
+assert payload["run_identity"] == {
+    "config_hash": compute_config_hash(config),
+    "source_sha256": get_source_hash()
+}
+
+epoch = payload["epoch"]
+print("Verified checkpoint epoch:", epoch)
+assert epoch == 30
+assert len(payload["history"]) == epoch
+
+best = torch.load(
+    ckpt / "best.pt",
+    map_location="cpu",
+    weights_only=False
+)
+
+assert best["epoch"] == payload["best_val_metrics"]["epoch"]
+assert best["run_identity"] == payload["run_identity"]
+
+del payload, best
+
+backup = Path("logs/stage3b/recovery") / (
+    rid + "_" + datetime.now().strftime("%Y%m%d_%H%M%S")
+)
+backup.mkdir(parents=True)
+
+for p in ckpt.iterdir():
+    if p.is_file():
+        shutil.copy2(p, backup / p.name)
+
+shutil.copy2(run / "status.json", backup / "status.json")
+
+print("Backup created:", backup)
+print("Resuming from epoch", epoch + 1)
+
+result = run_single_experiment(
+    config,
+    run_id=rid,
+    resume=True
+)
+
+assert result.get("status", "completed") == "completed"
+print("Recovery completed successfully.")
+'@ | .\.venv\Scripts\python.exe -u -
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Invoke-Stage3B -m scripts.run_experiments --config configs/stage3b_alpha.yaml --resume --fail-fast
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) $LASTEXITCODE
+0
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Invoke-Stage3B -m scripts.run_experiments --config configs/stage3b_random_importance.yaml --resume --fail-fast
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Invoke-Stage3B -m scripts.analyze_stage3b --output "results/stage3b/analysis_$Stage3BStamp"
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cDeepPS D:\Deep> ]633;B
+(.venv) Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261205164735
+**********************

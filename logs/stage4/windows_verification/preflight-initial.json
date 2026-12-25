@@ -1,0 +1,34 @@
+{
+  "status": "PREFLIGHT_FAILED",
+  "training_authorized": false,
+  "held_out_test_authorized": false,
+  "binding": {
+    "profile": "windows4060-v1",
+    "host": "LAPTOP-9GEV11UU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "executable": "D:\\Project\\Deep\\.venv\\Scripts\\python.exe",
+    "torch": "2.14.1+cu126",
+    "cuda": "12.6",
+    "cudnn": 91002,
+    "gpu_uuid": "GPU-62dea8e3-0b1e-758e-0e54-30f7b1a42f43",
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "driver": "621.47",
+    "gpu_memory_mib": "8188",
+    "environment_freeze_sha256": "2ee26e187b365f3501678cfa92801bc3fe839c0ffdba373a3c84ea4c6f371421"
+  },
+  "environment_sha256": "a9e4d0592f490432af29444507f247311f014f081a0f61d87fd83854fce637ad",
+  "gpu": [
+    "0",
+    "GPU-62dea8e3-0b1e-758e-0e54-30f7b1a42f43",
+    "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "621.47",
+    "8188",
+    "7434",
+    "0",
+    "50.92",
+    "1.73",
+    "[N/A]"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\Project\\Deep\\deployment\\stage4\\windows.py\", line 388, in preflight\n    report[\"capacity\"] = capacity()\n                         ~~~~~~~~^^\n  File \"D:\\Project\\Deep\\deployment\\stage4\\windows.py\", line 126, in capacity\n    raise RuntimeError(f\"Need >=6 GiB available RAM and >=80 GiB free disk for one worker: {resources}\")\nRuntimeError: Need >=6 GiB available RAM and >=80 GiB free disk for one worker: {'available_ram_bytes': 3241062400, 'free_disk_bytes': 147694907392}\n"
+}

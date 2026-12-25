@@ -1,0 +1,16 @@
+# Core scientific and utility dependencies (managed separately from local PyTorch CUDA wheel).
+# PyTorch MUST be installed separately using the local wheel:
+#   D:\torch-2.14.1+cu126-cp313-cp313-win_amd64.whl
+# Do NOT add torch or torchvision blindly if torchvision requires replacing the local PyTorch build.
+
+numpy>=2.0.0
+pandas>=2.2.0
+scikit-learn>=1.6.0
+scipy>=1.14.0
+matplotlib>=3.9.0
+seaborn>=0.13.2
+PyYAML>=6.0.2
+Pillow>=11.0.0
+tqdm>=4.66.0
+psutil>=6.0.0
+pytest>=8.3.0

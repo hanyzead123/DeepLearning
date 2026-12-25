@@ -1,0 +1,8 @@
+2026-12-04 21:10:23 | INFO | run.resumed | Epoch 001/002 | tr_loss=2.3340 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 1.62s
+2026-12-04 21:10:25 | INFO | run.resumed | Epoch 002/002 | tr_loss=2.1907 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 1.94s
+2026-12-04 21:10:38 | INFO | run.resumed | Epoch 001/002 | tr_loss=2.3340 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.23s
+2026-12-04 21:10:38 | INFO | run.resumed | Epoch 002/002 | tr_loss=2.1907 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.22s
+2026-12-04 21:10:48 | INFO | run.resumed | Epoch 001/002 | tr_loss=2.3340 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 1.37s
+2026-12-04 21:10:50 | INFO | run.resumed | Epoch 002/002 | tr_loss=2.1907 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 1.58s
+2026-12-04 21:10:59 | INFO | run.resumed | Epoch 001/002 | tr_loss=2.3340 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.71s
+2026-12-04 21:11:00 | INFO | run.resumed | Epoch 002/002 | tr_loss=2.1907 | val_acc=10.00% | val_bal=10.00% | val_head=33.33% | val_tail=0.00% | 0.86s

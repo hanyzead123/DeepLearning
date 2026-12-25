@@ -1,0 +1,20 @@
+\begin{tabular}{llrlllrllrlrrllrlrrrrrrrrrrr}
+\toprule
+stage & dataset & imbalance\_ratio & manifest\_id & model & norm\_type & epochs & loss\_type & method & retention\_ratio & randomk\_scale\_mode & alpha & beta & use\_error\_feedback & norm\_mode & update\_freq & msgc\_variant & lr & num\_virtual\_workers & n\_runs & dense\_tail\_acc\_pp & compressed\_tail\_acc\_pp & tail\_drop\_pp\_mean & tail\_drop\_pp\_std & head\_drop\_pp\_mean & head\_drop\_pp\_std & compression\_disparity\_pp\_mean & compression\_disparity\_pp\_std \\
+\midrule
+pilot & cifar10 & 10.0000 & cifar10\_ir10\_seed42 & resnet20 & batchnorm & 20 & cross\_entropy & msgc & 0.0100 & N/A & 0.2500 & 0.9500 & True & l2 & 1.0000 & score & 0.1000 & 1 & 1 & 73.6333 & 68.6667 & 4.9667 & NaN & 2.1333 & NaN & 2.8333 & NaN \\
+pilot & cifar10 & 10.0000 & cifar10\_ir10\_seed42 & resnet20 & batchnorm & 20 & cross\_entropy & msgc & 0.1000 & N/A & 0.2500 & 0.9500 & True & l2 & 1.0000 & score & 0.1000 & 1 & 1 & 73.6333 & 75.1667 & -1.5333 & NaN & 0.4000 & NaN & -1.9333 & NaN \\
+pilot & cifar10 & 10.0000 & cifar10\_ir10\_seed42 & resnet20 & batchnorm & 20 & cross\_entropy & randomk & 0.1000 & unbiased & NaN & NaN & N/A & N/A & NaN & N/A & 0.1000 & 1 & 1 & 73.6333 & 0.0333 & 73.6000 & NaN & 56.4667 & NaN & 17.1333 & NaN \\
+pilot & cifar10 & 10.0000 & cifar10\_ir10\_seed42 & resnet20 & batchnorm & 20 & cross\_entropy & topk & 0.0100 & N/A & NaN & NaN & N/A & N/A & NaN & N/A & 0.1000 & 1 & 1 & 73.6333 & 31.1333 & 42.5000 & NaN & 13.7667 & NaN & 28.7333 & NaN \\
+pilot & cifar10 & 10.0000 & cifar10\_ir10\_seed42 & resnet20 & batchnorm & 20 & cross\_entropy & topk & 0.1000 & N/A & NaN & NaN & N/A & N/A & NaN & N/A & 0.1000 & 1 & 1 & 73.6333 & 72.2333 & 1.4000 & NaN & 2.0667 & NaN & -0.6667 & NaN \\
+pilot & cifar10 & 10.0000 & cifar10\_ir10\_seed42 & resnet20 & batchnorm & 20 & cross\_entropy & topk\_ef & 0.0100 & N/A & NaN & NaN & N/A & N/A & NaN & N/A & 0.1000 & 1 & 1 & 73.6333 & 69.7333 & 3.9000 & NaN & 3.2333 & NaN & 0.6667 & NaN \\
+pilot & cifar10 & 10.0000 & cifar10\_ir10\_seed42 & resnet20 & batchnorm & 20 & cross\_entropy & topk\_ef & 0.1000 & N/A & NaN & NaN & N/A & N/A & NaN & N/A & 0.1000 & 1 & 1 & 73.6333 & 71.3667 & 2.2667 & NaN & 0.9667 & NaN & 1.3000 & NaN \\
+pilot & cifar10 & 100.0000 & cifar10\_ir100\_seed42 & resnet20 & batchnorm & 20 & cross\_entropy & msgc & 0.0100 & N/A & 0.2500 & 0.9500 & True & l2 & 1.0000 & score & 0.1000 & 1 & 1 & 8.4333 & 0.0000 & 8.4333 & NaN & 2.1000 & NaN & 6.3333 & NaN \\
+pilot & cifar10 & 100.0000 & cifar10\_ir100\_seed42 & resnet20 & batchnorm & 20 & cross\_entropy & msgc & 0.1000 & N/A & 0.2500 & 0.9500 & True & l2 & 1.0000 & score & 0.1000 & 1 & 1 & 8.4333 & 8.8000 & -0.3667 & NaN & 0.1333 & NaN & -0.5000 & NaN \\
+pilot & cifar10 & 100.0000 & cifar10\_ir100\_seed42 & resnet20 & batchnorm & 20 & cross\_entropy & randomk & 0.1000 & unbiased & NaN & NaN & N/A & N/A & NaN & N/A & 0.1000 & 1 & 1 & 8.4333 & 0.0000 & 8.4333 & NaN & 46.1000 & NaN & -37.6667 & NaN \\
+pilot & cifar10 & 100.0000 & cifar10\_ir100\_seed42 & resnet20 & batchnorm & 20 & cross\_entropy & topk & 0.0100 & N/A & NaN & NaN & N/A & N/A & NaN & N/A & 0.1000 & 1 & 1 & 8.4333 & 0.0000 & 8.4333 & NaN & 5.3000 & NaN & 3.1333 & NaN \\
+pilot & cifar10 & 100.0000 & cifar10\_ir100\_seed42 & resnet20 & batchnorm & 20 & cross\_entropy & topk & 0.1000 & N/A & NaN & NaN & N/A & N/A & NaN & N/A & 0.1000 & 1 & 1 & 8.4333 & 9.4333 & -1.0000 & NaN & 1.1000 & NaN & -2.1000 & NaN \\
+pilot & cifar10 & 100.0000 & cifar10\_ir100\_seed42 & resnet20 & batchnorm & 20 & cross\_entropy & topk\_ef & 0.0100 & N/A & NaN & NaN & N/A & N/A & NaN & N/A & 0.1000 & 1 & 1 & 8.4333 & 2.1333 & 6.3000 & NaN & 2.8333 & NaN & 3.4667 & NaN \\
+pilot & cifar10 & 100.0000 & cifar10\_ir100\_seed42 & resnet20 & batchnorm & 20 & cross\_entropy & topk\_ef & 0.1000 & N/A & NaN & NaN & N/A & N/A & NaN & N/A & 0.1000 & 1 & 1 & 8.4333 & 6.6000 & 1.8333 & NaN & 0.5333 & NaN & 1.3000 & NaN \\
+\bottomrule
+\end{tabular}

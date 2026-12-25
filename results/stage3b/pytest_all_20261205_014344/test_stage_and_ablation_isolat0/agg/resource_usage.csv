@@ -1,0 +1,9 @@
+run_id,stage,method,model,retention_ratio,num_virtual_workers,total_wall_clock_sec,mean_epoch_duration_sec,mean_step_duration_ms,mean_compression_time_ms,mean_extra_compute_time_ms,max_gpu_memory_allocated_mb,max_gpu_memory_reserved_mb
+abl_freq5,ablation,msgc,resnet20,0.01,1,100.0,1.0,10.0,1.0,0.5,250.0,300.0
+abl_l1,ablation,msgc,resnet20,0.01,1,100.0,1.0,10.0,1.0,0.5,250.0,300.0
+abl_l2,ablation,msgc,resnet20,0.01,1,100.0,1.0,10.0,1.0,0.5,250.0,300.0
+core_dense,core,dense,resnet20,1.0,1,100.0,1.0,10.0,1.0,0.5,250.0,300.0
+core_topk,core,topk,resnet20,0.01,1,100.0,1.0,10.0,1.0,0.5,250.0,300.0
+core_topk_perm,core,topk,resnet20,0.01,1,100.0,1.0,10.0,1.0,0.5,250.0,300.0
+pilot_dense,pilot,dense,resnet20,1.0,1,100.0,1.0,10.0,1.0,0.5,250.0,300.0
+pilot_topk,pilot,topk,resnet20,0.01,1,100.0,1.0,10.0,1.0,0.5,250.0,300.0

@@ -1,0 +1,95 @@
+{
+  "status": "PASSED",
+  "checks": [
+    {
+      "run_id": "cifar10_ir100_resnet18_s4_h_dense_r1_s141421",
+      "manifest_id": "cifar10_ir100_seed42",
+      "model": "resnet18",
+      "differences": {
+        "overall_accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "head_accuracy": 0.0,
+        "medium_accuracy": 0.0,
+        "tail_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "worst_class_accuracy": 0.0
+      },
+      "status": "PASSED"
+    },
+    {
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_dense_r1_s141421",
+      "manifest_id": "cifar10_ir100_seed42_perm101",
+      "model": "resnet20",
+      "differences": {
+        "overall_accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "head_accuracy": 0.0,
+        "medium_accuracy": 0.0,
+        "tail_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "worst_class_accuracy": 0.0
+      },
+      "status": "PASSED"
+    },
+    {
+      "run_id": "cifar10_ir100_resnet20_s4_a_dense_r1_s141421",
+      "manifest_id": "cifar10_ir100_seed42",
+      "model": "resnet20",
+      "differences": {
+        "overall_accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "head_accuracy": 0.0,
+        "medium_accuracy": 0.0,
+        "tail_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "worst_class_accuracy": 0.0
+      },
+      "status": "PASSED"
+    },
+    {
+      "run_id": "cifar10_ir10_resnet20_s4_d_dense_r1_s141421",
+      "manifest_id": "cifar10_ir10_seed42",
+      "model": "resnet20",
+      "differences": {
+        "overall_accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "head_accuracy": 0.0,
+        "medium_accuracy": 0.0,
+        "tail_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "worst_class_accuracy": 0.0
+      },
+      "status": "PASSED"
+    },
+    {
+      "run_id": "cifar10_ir1_n11165_resnet20_s4_a_bal_dense_r1_s141421",
+      "manifest_id": "cifar10_ir1_seed42_n11165",
+      "model": "resnet20",
+      "differences": {
+        "overall_accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "head_accuracy": 0.0,
+        "medium_accuracy": 0.0,
+        "tail_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "worst_class_accuracy": 0.0
+      },
+      "status": "PASSED"
+    },
+    {
+      "run_id": "cifar100_ir100_resnet20_s4_g_dense_r1_s141421",
+      "manifest_id": "cifar100_ir100_seed42",
+      "model": "resnet20",
+      "differences": {
+        "overall_accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "head_accuracy": 0.0,
+        "medium_accuracy": 0.0,
+        "tail_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "worst_class_accuracy": 0.0
+      },
+      "status": "PASSED"
+    }
+  ]
+}

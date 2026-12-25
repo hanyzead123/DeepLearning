@@ -1,0 +1,17 @@
+{
+  "approved": false,
+  "review_id": "",
+  "profile": "windows4060-v1",
+  "cohort": "local4060_confirm_v1",
+  "training_seeds": [314159, 271828, 161803, 141421, 173205],
+  "approved_tiers": ["a_core", "b_msgc_controls", "c_class_balanced", "d_ir10", "e_retention", "f_permutation", "g_cifar100", "h_resnet18"],
+  "held_out_test_authorized": false,
+  "source_sha256": "717070920cc0e6f7fce3e9e4f70cc79dc13b3ea7cc079062ef51949c9490a10e",
+  "linux_package_manifest_sha256": "REVIEW_REQUIRED",
+  "windows_package_manifest_sha256": "REVIEW_REQUIRED",
+  "environment_sha256": "REVIEW_REQUIRED_FROM_PREFLIGHT",
+  "assignment_sha256": "REVIEW_REQUIRED_FROM_PLAN",
+  "cpu_threads": 1,
+  "smoke_report": "REVIEW_REQUIRED_ABSOLUTE_PATH",
+  "smoke_report_sha256": "REVIEW_REQUIRED"
+}

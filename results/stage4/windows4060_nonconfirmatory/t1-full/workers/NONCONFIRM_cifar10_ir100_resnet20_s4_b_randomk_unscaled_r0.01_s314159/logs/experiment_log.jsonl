@@ -1,0 +1,2 @@
+{"timestamp_utc": "2026-12-11T12:45:30.004722+00:00", "event": "run_started", "run_id": "NONCONFIRM_cifar10_ir100_resnet20_s4_b_randomk_unscaled_r0.01_s314159", "seed": 314159}
+{"timestamp_utc": "2026-12-11T12:45:36.068858+00:00", "event": "run_completed", "run_id": "NONCONFIRM_cifar10_ir100_resnet20_s4_b_randomk_unscaled_r0.01_s314159", "val_overall_acc": 0.172, "val_tail_acc": 0.0}

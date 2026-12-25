@@ -1,0 +1,15 @@
+{
+  "status": "passed_cuda_compatibility_check",
+  "source_sha256": "717070920cc0e6f7fce3e9e4f70cc79dc13b3ea7cc079062ef51949c9490a10e",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.5",
+  "torch": "2.14.1+cu126",
+  "torch_cuda": "12.6",
+  "cudnn": 91002,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "total_memory_bytes": 8585216000,
+  "cuda_visible_devices": "0",
+  "matmul_tf32": false,
+  "cudnn_tf32": false,
+  "note": "Compatibility check, not performance measurement or cross-platform bitwise guarantee."
+}

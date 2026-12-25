@@ -1,0 +1,2 @@
+epoch,lr,train_loss,val_loss,val_overall_accuracy,val_balanced_accuracy,val_macro_f1,val_head_accuracy,val_medium_accuracy,val_tail_accuracy,val_worst_class_accuracy,val_head_tail_gap_pp,epoch_duration_sec
+1,0.0,1.6645882600527198,3.2015533603668214,0.1832,0.18319999999999997,0.09689092393495247,0.598,0.0095,0.0,0.0,59.8,3.1465

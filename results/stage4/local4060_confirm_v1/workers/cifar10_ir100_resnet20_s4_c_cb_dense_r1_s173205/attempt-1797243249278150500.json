@@ -1,0 +1,88 @@
+{
+  "spec": {
+    "run_id": "cifar10_ir100_resnet20_s4_c_cb_dense_r1_s173205",
+    "config": {
+      "experiment": {
+        "stage": "stage4_confirmatory_local4060_confirm_v1",
+        "is_smoke_test": false,
+        "manifest_out": "results/stage4/proposed_manifests/c_class_balanced.json",
+        "protocol_status": "proposed_not_approved",
+        "protocol_id": "stage4_v1_proposed",
+        "tier": "c_class_balanced"
+      },
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "data_seed": 42,
+        "permute_classes": false,
+        "data_root": "data/raw",
+        "manifest_root": "data/manifests",
+        "download": false
+      },
+      "model": {
+        "name": "resnet20",
+        "norm_type": "batchnorm"
+      },
+      "compression": {
+        "method": "dense",
+        "retention_ratio": 1.0,
+        "msgc": {
+          "alpha": 0.25,
+          "beta": 0.95,
+          "use_error_feedback": true,
+          "norm_mode": "l2",
+          "update_freq": 1,
+          "variant": "score"
+        }
+      },
+      "training": {
+        "epochs": 100,
+        "batch_size": 128,
+        "eval_batch_size": 256,
+        "lr": 0.1,
+        "momentum": 0.9,
+        "weight_decay": 0.0005,
+        "loss_type": "class_balanced",
+        "loss_weight_power": 1.0,
+        "seed": 173205,
+        "num_workers": 0,
+        "device": "cuda",
+        "deterministic": true,
+        "checkpoint_freq": 10,
+        "diag_freq": 10,
+        "execution_path": "reference",
+        "pin_memory": true,
+        "non_blocking": true,
+        "sync_subtimers": false,
+        "save_periodic_snapshots": false,
+        "diag_sample_steps": 5,
+        "amp": false,
+        "torch_compile": false,
+        "gpu_resident_data": false,
+        "gpu_augmentation": false
+      },
+      "distributed": {
+        "num_workers": 1,
+        "bn_mode": "freeze"
+      },
+      "output": {
+        "results_dir": "results/stage4/local4060_confirm_v1/runs",
+        "checkpoints_dir": "checkpoints/stage4/local4060_confirm_v1"
+      },
+      "evaluation": {
+        "validation_only": true
+      }
+    },
+    "tier": "c_class_balanced",
+    "config_hash": "8c4d111b2cc7",
+    "source_sha256": "717070920cc0e6f7fce3e9e4f70cc79dc13b3ea7cc079062ef51949c9490a10e"
+  },
+  "resume": false,
+  "threads": 2,
+  "approval": "D:\\Project\\Deep\\deployment\\stage4\\windows.approval.local.json",
+  "approval_sha256": "70b50ba8cece87eacd7992008c028e66ca36d0e75ec44a18d66d67912584b42e",
+  "environment_sha256": "a9e4d0592f490432af29444507f247311f014f081a0f61d87fd83854fce637ad",
+  "stop": "D:\\Project\\Deep\\results\\stage4\\local4060_confirm_v1\\STOP",
+  "gate": "D:\\Project\\Deep\\results\\stage4\\local4060_confirm_v1\\workers\\cifar10_ir100_resnet20_s4_c_cb_dense_r1_s173205\\gate-1797243249278150500",
+  "windows_package_manifest_sha256": "06dc825d1a276daafa4fd3c616f13498be5ac49c52c269899d228f0f2a83d91f"
+}

@@ -1,0 +1,1 @@
+2026-12-05 22:21:13 | INFO | run.stage3f_smoke_cifar10_ir100_resnet20_topk_ef_matched_r0.01_s42 | Epoch 001/002 | tr_loss=3.6269 | val_acc=11.72% | val_bal=11.76% | val_head=33.33% | val_tail=0.00% | 1.11s

@@ -1,0 +1,35 @@
+experiment:
+  stage: core_validation
+  is_smoke_test: false
+  manifest_out: results/aggregated/core_validation_manifest.json
+
+evaluation:
+  validation_only: true
+
+compression:
+  msgc:
+    alpha: 0.25
+    beta: 0.95
+    use_error_feedback: true
+    norm_mode: l2
+    update_freq: 1
+    variant: score
+
+training:
+  epochs: 100
+  batch_size: 128
+  lr: 0.1
+  momentum: 0.9
+  weight_decay: 0.0005
+  checkpoint_freq: 10
+  diag_freq: 10
+  diag_sample_steps: 5
+
+matrix:
+  datasets:
+    - {name: cifar10, imbalance_ratio: 10.0, data_seed: 42}
+    - {name: cifar10, imbalance_ratio: 100.0, data_seed: 42}
+  models: [resnet20]
+  methods: [dense, topk, topk_ef, msgc]
+  retention_ratios: [0.1, 0.01]
+  seeds: [42]

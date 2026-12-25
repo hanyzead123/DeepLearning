@@ -1,0 +1,883 @@
+{
+  "analysis_source_sha256": "406eb48fce038d10e3d7d8876effa709ba01db88f0017c919ab30d3faa77bbe1",
+  "suite": "configs/stage3b_final_msgc.yaml",
+  "runs": [
+    {
+      "run_id": "stage3f_final_msgc_cifar10_ir100_resnet20_topk_ef_matched_r0.01_s42",
+      "method": "topk_ef",
+      "msgc_variant": "score",
+      "update_freq": 1,
+      "seed": 42,
+      "config_hash": "28b60d42b7e5",
+      "source_sha256": "406eb48fce038d10e3d7d8876effa709ba01db88f0017c919ab30d3faa77bbe1",
+      "status": "completed",
+      "full_budget": true,
+      "expected_config": {
+        "experiment": {
+          "stage": "stage3f_final_msgc",
+          "is_smoke_test": false,
+          "manifest_out": "results/stage3f/manifests/final_msgc.json"
+        },
+        "dataset": {
+          "name": "cifar10",
+          "imbalance_ratio": 100.0,
+          "data_seed": 42,
+          "permute_classes": false,
+          "data_root": "data/raw",
+          "manifest_root": "data/manifests",
+          "download": false
+        },
+        "model": {
+          "name": "resnet20",
+          "norm_type": "batchnorm"
+        },
+        "compression": {
+          "method": "topk_ef",
+          "retention_ratio": 0.01,
+          "msgc": {
+            "alpha": 0.25,
+            "beta": 0.95,
+            "use_error_feedback": true,
+            "norm_mode": "l2",
+            "update_freq": 1,
+            "variant": "score"
+          }
+        },
+        "training": {
+          "epochs": 100,
+          "batch_size": 128,
+          "eval_batch_size": 256,
+          "lr": 0.1,
+          "momentum": 0.9,
+          "weight_decay": 0.0005,
+          "loss_type": "cross_entropy",
+          "loss_weight_power": 1.0,
+          "seed": 42,
+          "num_workers": 0,
+          "device": "cuda",
+          "deterministic": true,
+          "checkpoint_freq": 10,
+          "diag_freq": 10,
+          "pin_memory": true,
+          "non_blocking": true,
+          "sync_subtimers": false
+        },
+        "distributed": {
+          "num_workers": 1,
+          "bn_mode": "freeze"
+        },
+        "output": {
+          "results_dir": "results/stage3f/runs",
+          "checkpoints_dir": "checkpoints/stage3f"
+        },
+        "evaluation": {
+          "validation_only": true
+        }
+      }
+    },
+    {
+      "run_id": "stage3f_final_msgc_cifar10_ir100_resnet20_topk_ef_matched_r0.01_s123",
+      "method": "topk_ef",
+      "msgc_variant": "score",
+      "update_freq": 1,
+      "seed": 123,
+      "config_hash": "0125568530a4",
+      "source_sha256": "406eb48fce038d10e3d7d8876effa709ba01db88f0017c919ab30d3faa77bbe1",
+      "status": "completed",
+      "full_budget": true,
+      "expected_config": {
+        "experiment": {
+          "stage": "stage3f_final_msgc",
+          "is_smoke_test": false,
+          "manifest_out": "results/stage3f/manifests/final_msgc.json"
+        },
+        "dataset": {
+          "name": "cifar10",
+          "imbalance_ratio": 100.0,
+          "data_seed": 42,
+          "permute_classes": false,
+          "data_root": "data/raw",
+          "manifest_root": "data/manifests",
+          "download": false
+        },
+        "model": {
+          "name": "resnet20",
+          "norm_type": "batchnorm"
+        },
+        "compression": {
+          "method": "topk_ef",
+          "retention_ratio": 0.01,
+          "msgc": {
+            "alpha": 0.25,
+            "beta": 0.95,
+            "use_error_feedback": true,
+            "norm_mode": "l2",
+            "update_freq": 1,
+            "variant": "score"
+          }
+        },
+        "training": {
+          "epochs": 100,
+          "batch_size": 128,
+          "eval_batch_size": 256,
+          "lr": 0.1,
+          "momentum": 0.9,
+          "weight_decay": 0.0005,
+          "loss_type": "cross_entropy",
+          "loss_weight_power": 1.0,
+          "seed": 123,
+          "num_workers": 0,
+          "device": "cuda",
+          "deterministic": true,
+          "checkpoint_freq": 10,
+          "diag_freq": 10,
+          "pin_memory": true,
+          "non_blocking": true,
+          "sync_subtimers": false
+        },
+        "distributed": {
+          "num_workers": 1,
+          "bn_mode": "freeze"
+        },
+        "output": {
+          "results_dir": "results/stage3f/runs",
+          "checkpoints_dir": "checkpoints/stage3f"
+        },
+        "evaluation": {
+          "validation_only": true
+        }
+      }
+    },
+    {
+      "run_id": "stage3f_final_msgc_cifar10_ir100_resnet20_topk_ef_matched_r0.01_s2026",
+      "method": "topk_ef",
+      "msgc_variant": "score",
+      "update_freq": 1,
+      "seed": 2026,
+      "config_hash": "9e1e2d5ea1eb",
+      "source_sha256": "406eb48fce038d10e3d7d8876effa709ba01db88f0017c919ab30d3faa77bbe1",
+      "status": "completed",
+      "full_budget": true,
+      "expected_config": {
+        "experiment": {
+          "stage": "stage3f_final_msgc",
+          "is_smoke_test": false,
+          "manifest_out": "results/stage3f/manifests/final_msgc.json"
+        },
+        "dataset": {
+          "name": "cifar10",
+          "imbalance_ratio": 100.0,
+          "data_seed": 42,
+          "permute_classes": false,
+          "data_root": "data/raw",
+          "manifest_root": "data/manifests",
+          "download": false
+        },
+        "model": {
+          "name": "resnet20",
+          "norm_type": "batchnorm"
+        },
+        "compression": {
+          "method": "topk_ef",
+          "retention_ratio": 0.01,
+          "msgc": {
+            "alpha": 0.25,
+            "beta": 0.95,
+            "use_error_feedback": true,
+            "norm_mode": "l2",
+            "update_freq": 1,
+            "variant": "score"
+          }
+        },
+        "training": {
+          "epochs": 100,
+          "batch_size": 128,
+          "eval_batch_size": 256,
+          "lr": 0.1,
+          "momentum": 0.9,
+          "weight_decay": 0.0005,
+          "loss_type": "cross_entropy",
+          "loss_weight_power": 1.0,
+          "seed": 2026,
+          "num_workers": 0,
+          "device": "cuda",
+          "deterministic": true,
+          "checkpoint_freq": 10,
+          "diag_freq": 10,
+          "pin_memory": true,
+          "non_blocking": true,
+          "sync_subtimers": false
+        },
+        "distributed": {
+          "num_workers": 1,
+          "bn_mode": "freeze"
+        },
+        "output": {
+          "results_dir": "results/stage3f/runs",
+          "checkpoints_dir": "checkpoints/stage3f"
+        },
+        "evaluation": {
+          "validation_only": true
+        }
+      }
+    },
+    {
+      "run_id": "stage3f_final_msgc_cifar10_ir100_resnet20_msgc_standard_r0.01_s42",
+      "method": "msgc",
+      "msgc_variant": "score",
+      "update_freq": 1,
+      "seed": 42,
+      "config_hash": "a8fe4906ea9f",
+      "source_sha256": "406eb48fce038d10e3d7d8876effa709ba01db88f0017c919ab30d3faa77bbe1",
+      "status": "completed",
+      "full_budget": true,
+      "expected_config": {
+        "experiment": {
+          "stage": "stage3f_final_msgc",
+          "is_smoke_test": false,
+          "manifest_out": "results/stage3f/manifests/final_msgc.json"
+        },
+        "dataset": {
+          "name": "cifar10",
+          "imbalance_ratio": 100.0,
+          "data_seed": 42,
+          "permute_classes": false,
+          "data_root": "data/raw",
+          "manifest_root": "data/manifests",
+          "download": false
+        },
+        "model": {
+          "name": "resnet20",
+          "norm_type": "batchnorm"
+        },
+        "compression": {
+          "method": "msgc",
+          "retention_ratio": 0.01,
+          "msgc": {
+            "alpha": 0.25,
+            "beta": 0.95,
+            "use_error_feedback": true,
+            "norm_mode": "l2",
+            "update_freq": 1,
+            "variant": "score"
+          }
+        },
+        "training": {
+          "epochs": 100,
+          "batch_size": 128,
+          "eval_batch_size": 256,
+          "lr": 0.1,
+          "momentum": 0.9,
+          "weight_decay": 0.0005,
+          "loss_type": "cross_entropy",
+          "loss_weight_power": 1.0,
+          "seed": 42,
+          "num_workers": 0,
+          "device": "cuda",
+          "deterministic": true,
+          "checkpoint_freq": 10,
+          "diag_freq": 10,
+          "pin_memory": true,
+          "non_blocking": true,
+          "sync_subtimers": false
+        },
+        "distributed": {
+          "num_workers": 1,
+          "bn_mode": "freeze"
+        },
+        "output": {
+          "results_dir": "results/stage3f/runs",
+          "checkpoints_dir": "checkpoints/stage3f"
+        },
+        "evaluation": {
+          "validation_only": true
+        }
+      }
+    },
+    {
+      "run_id": "stage3f_final_msgc_cifar10_ir100_resnet20_msgc_standard_r0.01_s123",
+      "method": "msgc",
+      "msgc_variant": "score",
+      "update_freq": 1,
+      "seed": 123,
+      "config_hash": "baf4d4353744",
+      "source_sha256": "406eb48fce038d10e3d7d8876effa709ba01db88f0017c919ab30d3faa77bbe1",
+      "status": "completed",
+      "full_budget": true,
+      "expected_config": {
+        "experiment": {
+          "stage": "stage3f_final_msgc",
+          "is_smoke_test": false,
+          "manifest_out": "results/stage3f/manifests/final_msgc.json"
+        },
+        "dataset": {
+          "name": "cifar10",
+          "imbalance_ratio": 100.0,
+          "data_seed": 42,
+          "permute_classes": false,
+          "data_root": "data/raw",
+          "manifest_root": "data/manifests",
+          "download": false
+        },
+        "model": {
+          "name": "resnet20",
+          "norm_type": "batchnorm"
+        },
+        "compression": {
+          "method": "msgc",
+          "retention_ratio": 0.01,
+          "msgc": {
+            "alpha": 0.25,
+            "beta": 0.95,
+            "use_error_feedback": true,
+            "norm_mode": "l2",
+            "update_freq": 1,
+            "variant": "score"
+          }
+        },
+        "training": {
+          "epochs": 100,
+          "batch_size": 128,
+          "eval_batch_size": 256,
+          "lr": 0.1,
+          "momentum": 0.9,
+          "weight_decay": 0.0005,
+          "loss_type": "cross_entropy",
+          "loss_weight_power": 1.0,
+          "seed": 123,
+          "num_workers": 0,
+          "device": "cuda",
+          "deterministic": true,
+          "checkpoint_freq": 10,
+          "diag_freq": 10,
+          "pin_memory": true,
+          "non_blocking": true,
+          "sync_subtimers": false
+        },
+        "distributed": {
+          "num_workers": 1,
+          "bn_mode": "freeze"
+        },
+        "output": {
+          "results_dir": "results/stage3f/runs",
+          "checkpoints_dir": "checkpoints/stage3f"
+        },
+        "evaluation": {
+          "validation_only": true
+        }
+      }
+    },
+    {
+      "run_id": "stage3f_final_msgc_cifar10_ir100_resnet20_msgc_standard_r0.01_s2026",
+      "method": "msgc",
+      "msgc_variant": "score",
+      "update_freq": 1,
+      "seed": 2026,
+      "config_hash": "c1fe2f13f9a1",
+      "source_sha256": "406eb48fce038d10e3d7d8876effa709ba01db88f0017c919ab30d3faa77bbe1",
+      "status": "completed",
+      "full_budget": true,
+      "expected_config": {
+        "experiment": {
+          "stage": "stage3f_final_msgc",
+          "is_smoke_test": false,
+          "manifest_out": "results/stage3f/manifests/final_msgc.json"
+        },
+        "dataset": {
+          "name": "cifar10",
+          "imbalance_ratio": 100.0,
+          "data_seed": 42,
+          "permute_classes": false,
+          "data_root": "data/raw",
+          "manifest_root": "data/manifests",
+          "download": false
+        },
+        "model": {
+          "name": "resnet20",
+          "norm_type": "batchnorm"
+        },
+        "compression": {
+          "method": "msgc",
+          "retention_ratio": 0.01,
+          "msgc": {
+            "alpha": 0.25,
+            "beta": 0.95,
+            "use_error_feedback": true,
+            "norm_mode": "l2",
+            "update_freq": 1,
+            "variant": "score"
+          }
+        },
+        "training": {
+          "epochs": 100,
+          "batch_size": 128,
+          "eval_batch_size": 256,
+          "lr": 0.1,
+          "momentum": 0.9,
+          "weight_decay": 0.0005,
+          "loss_type": "cross_entropy",
+          "loss_weight_power": 1.0,
+          "seed": 2026,
+          "num_workers": 0,
+          "device": "cuda",
+          "deterministic": true,
+          "checkpoint_freq": 10,
+          "diag_freq": 10,
+          "pin_memory": true,
+          "non_blocking": true,
+          "sync_subtimers": false
+        },
+        "distributed": {
+          "num_workers": 1,
+          "bn_mode": "freeze"
+        },
+        "output": {
+          "results_dir": "results/stage3f/runs",
+          "checkpoints_dir": "checkpoints/stage3f"
+        },
+        "evaluation": {
+          "validation_only": true
+        }
+      }
+    },
+    {
+      "run_id": "stage3f_final_msgc_cifar10_ir100_resnet20_msgc_shuffled_r0.01_s42",
+      "method": "msgc",
+      "msgc_variant": "shuffled_importance",
+      "update_freq": 1,
+      "seed": 42,
+      "config_hash": "e37bb23d4aff",
+      "source_sha256": "406eb48fce038d10e3d7d8876effa709ba01db88f0017c919ab30d3faa77bbe1",
+      "status": "completed",
+      "full_budget": true,
+      "expected_config": {
+        "experiment": {
+          "stage": "stage3f_final_msgc",
+          "is_smoke_test": false,
+          "manifest_out": "results/stage3f/manifests/final_msgc.json"
+        },
+        "dataset": {
+          "name": "cifar10",
+          "imbalance_ratio": 100.0,
+          "data_seed": 42,
+          "permute_classes": false,
+          "data_root": "data/raw",
+          "manifest_root": "data/manifests",
+          "download": false
+        },
+        "model": {
+          "name": "resnet20",
+          "norm_type": "batchnorm"
+        },
+        "compression": {
+          "method": "msgc",
+          "retention_ratio": 0.01,
+          "msgc": {
+            "alpha": 0.25,
+            "beta": 0.95,
+            "use_error_feedback": true,
+            "norm_mode": "l2",
+            "update_freq": 1,
+            "variant": "shuffled_importance"
+          }
+        },
+        "training": {
+          "epochs": 100,
+          "batch_size": 128,
+          "eval_batch_size": 256,
+          "lr": 0.1,
+          "momentum": 0.9,
+          "weight_decay": 0.0005,
+          "loss_type": "cross_entropy",
+          "loss_weight_power": 1.0,
+          "seed": 42,
+          "num_workers": 0,
+          "device": "cuda",
+          "deterministic": true,
+          "checkpoint_freq": 10,
+          "diag_freq": 10,
+          "pin_memory": true,
+          "non_blocking": true,
+          "sync_subtimers": false
+        },
+        "distributed": {
+          "num_workers": 1,
+          "bn_mode": "freeze"
+        },
+        "output": {
+          "results_dir": "results/stage3f/runs",
+          "checkpoints_dir": "checkpoints/stage3f"
+        },
+        "evaluation": {
+          "validation_only": true
+        }
+      }
+    },
+    {
+      "run_id": "stage3f_final_msgc_cifar10_ir100_resnet20_msgc_shuffled_r0.01_s123",
+      "method": "msgc",
+      "msgc_variant": "shuffled_importance",
+      "update_freq": 1,
+      "seed": 123,
+      "config_hash": "ab68c96f49d1",
+      "source_sha256": "406eb48fce038d10e3d7d8876effa709ba01db88f0017c919ab30d3faa77bbe1",
+      "status": "completed",
+      "full_budget": true,
+      "expected_config": {
+        "experiment": {
+          "stage": "stage3f_final_msgc",
+          "is_smoke_test": false,
+          "manifest_out": "results/stage3f/manifests/final_msgc.json"
+        },
+        "dataset": {
+          "name": "cifar10",
+          "imbalance_ratio": 100.0,
+          "data_seed": 42,
+          "permute_classes": false,
+          "data_root": "data/raw",
+          "manifest_root": "data/manifests",
+          "download": false
+        },
+        "model": {
+          "name": "resnet20",
+          "norm_type": "batchnorm"
+        },
+        "compression": {
+          "method": "msgc",
+          "retention_ratio": 0.01,
+          "msgc": {
+            "alpha": 0.25,
+            "beta": 0.95,
+            "use_error_feedback": true,
+            "norm_mode": "l2",
+            "update_freq": 1,
+            "variant": "shuffled_importance"
+          }
+        },
+        "training": {
+          "epochs": 100,
+          "batch_size": 128,
+          "eval_batch_size": 256,
+          "lr": 0.1,
+          "momentum": 0.9,
+          "weight_decay": 0.0005,
+          "loss_type": "cross_entropy",
+          "loss_weight_power": 1.0,
+          "seed": 123,
+          "num_workers": 0,
+          "device": "cuda",
+          "deterministic": true,
+          "checkpoint_freq": 10,
+          "diag_freq": 10,
+          "pin_memory": true,
+          "non_blocking": true,
+          "sync_subtimers": false
+        },
+        "distributed": {
+          "num_workers": 1,
+          "bn_mode": "freeze"
+        },
+        "output": {
+          "results_dir": "results/stage3f/runs",
+          "checkpoints_dir": "checkpoints/stage3f"
+        },
+        "evaluation": {
+          "validation_only": true
+        }
+      }
+    },
+    {
+      "run_id": "stage3f_final_msgc_cifar10_ir100_resnet20_msgc_shuffled_r0.01_s2026",
+      "method": "msgc",
+      "msgc_variant": "shuffled_importance",
+      "update_freq": 1,
+      "seed": 2026,
+      "config_hash": "da66c4e9c88f",
+      "source_sha256": "406eb48fce038d10e3d7d8876effa709ba01db88f0017c919ab30d3faa77bbe1",
+      "status": "completed",
+      "full_budget": true,
+      "expected_config": {
+        "experiment": {
+          "stage": "stage3f_final_msgc",
+          "is_smoke_test": false,
+          "manifest_out": "results/stage3f/manifests/final_msgc.json"
+        },
+        "dataset": {
+          "name": "cifar10",
+          "imbalance_ratio": 100.0,
+          "data_seed": 42,
+          "permute_classes": false,
+          "data_root": "data/raw",
+          "manifest_root": "data/manifests",
+          "download": false
+        },
+        "model": {
+          "name": "resnet20",
+          "norm_type": "batchnorm"
+        },
+        "compression": {
+          "method": "msgc",
+          "retention_ratio": 0.01,
+          "msgc": {
+            "alpha": 0.25,
+            "beta": 0.95,
+            "use_error_feedback": true,
+            "norm_mode": "l2",
+            "update_freq": 1,
+            "variant": "shuffled_importance"
+          }
+        },
+        "training": {
+          "epochs": 100,
+          "batch_size": 128,
+          "eval_batch_size": 256,
+          "lr": 0.1,
+          "momentum": 0.9,
+          "weight_decay": 0.0005,
+          "loss_type": "cross_entropy",
+          "loss_weight_power": 1.0,
+          "seed": 2026,
+          "num_workers": 0,
+          "device": "cuda",
+          "deterministic": true,
+          "checkpoint_freq": 10,
+          "diag_freq": 10,
+          "pin_memory": true,
+          "non_blocking": true,
+          "sync_subtimers": false
+        },
+        "distributed": {
+          "num_workers": 1,
+          "bn_mode": "freeze"
+        },
+        "output": {
+          "results_dir": "results/stage3f/runs",
+          "checkpoints_dir": "checkpoints/stage3f"
+        },
+        "evaluation": {
+          "validation_only": true
+        }
+      }
+    },
+    {
+      "run_id": "stage3f_final_msgc_cifar10_ir100_resnet20_msgc_periodic5_r0.01_s42",
+      "method": "msgc",
+      "msgc_variant": "score",
+      "update_freq": 5,
+      "seed": 42,
+      "config_hash": "b5fd02a386de",
+      "source_sha256": "406eb48fce038d10e3d7d8876effa709ba01db88f0017c919ab30d3faa77bbe1",
+      "status": "completed",
+      "full_budget": true,
+      "expected_config": {
+        "experiment": {
+          "stage": "stage3f_final_msgc",
+          "is_smoke_test": false,
+          "manifest_out": "results/stage3f/manifests/final_msgc.json"
+        },
+        "dataset": {
+          "name": "cifar10",
+          "imbalance_ratio": 100.0,
+          "data_seed": 42,
+          "permute_classes": false,
+          "data_root": "data/raw",
+          "manifest_root": "data/manifests",
+          "download": false
+        },
+        "model": {
+          "name": "resnet20",
+          "norm_type": "batchnorm"
+        },
+        "compression": {
+          "method": "msgc",
+          "retention_ratio": 0.01,
+          "msgc": {
+            "alpha": 0.25,
+            "beta": 0.95,
+            "use_error_feedback": true,
+            "norm_mode": "l2",
+            "update_freq": 5,
+            "variant": "score"
+          }
+        },
+        "training": {
+          "epochs": 100,
+          "batch_size": 128,
+          "eval_batch_size": 256,
+          "lr": 0.1,
+          "momentum": 0.9,
+          "weight_decay": 0.0005,
+          "loss_type": "cross_entropy",
+          "loss_weight_power": 1.0,
+          "seed": 42,
+          "num_workers": 0,
+          "device": "cuda",
+          "deterministic": true,
+          "checkpoint_freq": 10,
+          "diag_freq": 10,
+          "pin_memory": true,
+          "non_blocking": true,
+          "sync_subtimers": false
+        },
+        "distributed": {
+          "num_workers": 1,
+          "bn_mode": "freeze"
+        },
+        "output": {
+          "results_dir": "results/stage3f/runs",
+          "checkpoints_dir": "checkpoints/stage3f"
+        },
+        "evaluation": {
+          "validation_only": true
+        }
+      }
+    },
+    {
+      "run_id": "stage3f_final_msgc_cifar10_ir100_resnet20_msgc_periodic5_r0.01_s123",
+      "method": "msgc",
+      "msgc_variant": "score",
+      "update_freq": 5,
+      "seed": 123,
+      "config_hash": "6627ab4ba8a4",
+      "source_sha256": "406eb48fce038d10e3d7d8876effa709ba01db88f0017c919ab30d3faa77bbe1",
+      "status": "completed",
+      "full_budget": true,
+      "expected_config": {
+        "experiment": {
+          "stage": "stage3f_final_msgc",
+          "is_smoke_test": false,
+          "manifest_out": "results/stage3f/manifests/final_msgc.json"
+        },
+        "dataset": {
+          "name": "cifar10",
+          "imbalance_ratio": 100.0,
+          "data_seed": 42,
+          "permute_classes": false,
+          "data_root": "data/raw",
+          "manifest_root": "data/manifests",
+          "download": false
+        },
+        "model": {
+          "name": "resnet20",
+          "norm_type": "batchnorm"
+        },
+        "compression": {
+          "method": "msgc",
+          "retention_ratio": 0.01,
+          "msgc": {
+            "alpha": 0.25,
+            "beta": 0.95,
+            "use_error_feedback": true,
+            "norm_mode": "l2",
+            "update_freq": 5,
+            "variant": "score"
+          }
+        },
+        "training": {
+          "epochs": 100,
+          "batch_size": 128,
+          "eval_batch_size": 256,
+          "lr": 0.1,
+          "momentum": 0.9,
+          "weight_decay": 0.0005,
+          "loss_type": "cross_entropy",
+          "loss_weight_power": 1.0,
+          "seed": 123,
+          "num_workers": 0,
+          "device": "cuda",
+          "deterministic": true,
+          "checkpoint_freq": 10,
+          "diag_freq": 10,
+          "pin_memory": true,
+          "non_blocking": true,
+          "sync_subtimers": false
+        },
+        "distributed": {
+          "num_workers": 1,
+          "bn_mode": "freeze"
+        },
+        "output": {
+          "results_dir": "results/stage3f/runs",
+          "checkpoints_dir": "checkpoints/stage3f"
+        },
+        "evaluation": {
+          "validation_only": true
+        }
+      }
+    },
+    {
+      "run_id": "stage3f_final_msgc_cifar10_ir100_resnet20_msgc_periodic5_r0.01_s2026",
+      "method": "msgc",
+      "msgc_variant": "score",
+      "update_freq": 5,
+      "seed": 2026,
+      "config_hash": "7eef7ae766dc",
+      "source_sha256": "406eb48fce038d10e3d7d8876effa709ba01db88f0017c919ab30d3faa77bbe1",
+      "status": "completed",
+      "full_budget": true,
+      "expected_config": {
+        "experiment": {
+          "stage": "stage3f_final_msgc",
+          "is_smoke_test": false,
+          "manifest_out": "results/stage3f/manifests/final_msgc.json"
+        },
+        "dataset": {
+          "name": "cifar10",
+          "imbalance_ratio": 100.0,
+          "data_seed": 42,
+          "permute_classes": false,
+          "data_root": "data/raw",
+          "manifest_root": "data/manifests",
+          "download": false
+        },
+        "model": {
+          "name": "resnet20",
+          "norm_type": "batchnorm"
+        },
+        "compression": {
+          "method": "msgc",
+          "retention_ratio": 0.01,
+          "msgc": {
+            "alpha": 0.25,
+            "beta": 0.95,
+            "use_error_feedback": true,
+            "norm_mode": "l2",
+            "update_freq": 5,
+            "variant": "score"
+          }
+        },
+        "training": {
+          "epochs": 100,
+          "batch_size": 128,
+          "eval_batch_size": 256,
+          "lr": 0.1,
+          "momentum": 0.9,
+          "weight_decay": 0.0005,
+          "loss_type": "cross_entropy",
+          "loss_weight_power": 1.0,
+          "seed": 2026,
+          "num_workers": 0,
+          "device": "cuda",
+          "deterministic": true,
+          "checkpoint_freq": 10,
+          "diag_freq": 10,
+          "pin_memory": true,
+          "non_blocking": true,
+          "sync_subtimers": false
+        },
+        "distributed": {
+          "num_workers": 1,
+          "bn_mode": "freeze"
+        },
+        "output": {
+          "results_dir": "results/stage3f/runs",
+          "checkpoints_dir": "checkpoints/stage3f"
+        },
+        "evaluation": {
+          "validation_only": true
+        }
+      }
+    }
+  ],
+  "limitations": "Exploratory validation-only evidence; no dense comparator, test metrics, or protocol freeze."
+}

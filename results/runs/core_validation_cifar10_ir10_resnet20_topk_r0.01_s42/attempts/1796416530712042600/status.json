@@ -1,0 +1,10 @@
+{
+    "status":  "interrupted",
+    "run_id":  "core_validation_cifar10_ir10_resnet20_topk_r0.01_s42",
+    "updated_at_utc":  "2026-12-04T20:28:18.8873898Z",
+    "stopped_at_utc":  "2026-12-04T20:26:05.2877615Z",
+    "checkpoint_epoch":  75,
+    "reason":  "User requested manual execution and no further supervision",
+    "stop_mechanism":  "Controllers and watcher stopped first; training process terminated; atomic completed-epoch checkpoint verified",
+    "archive":  "D:\\Deep\\evidence\\stage3a_manual_stop\\core_validation_cifar10_ir10_resnet20_topk_r0.01_s42"
+}

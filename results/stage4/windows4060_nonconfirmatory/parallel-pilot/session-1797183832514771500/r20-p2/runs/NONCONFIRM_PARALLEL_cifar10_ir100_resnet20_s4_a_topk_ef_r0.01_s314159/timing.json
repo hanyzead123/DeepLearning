@@ -1,0 +1,8 @@
+{
+  "timing_schema_version": 1,
+  "cumulative_training_sec": 20.649873199999092,
+  "active_execution_sec": 25.447637699999177,
+  "active_history_complete": true,
+  "calendar_origin_unix_sec": 1797183975.5545952,
+  "calendar_elapsed_sec": 25.447637796401978
+}

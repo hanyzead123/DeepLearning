@@ -1,0 +1,6 @@
+{
+  "status": "PREFLIGHT_FAILED",
+  "training_authorized": false,
+  "held_out_test_authorized": false,
+  "error": "Traceback (most recent call last):\n  File \"D:\\Project\\Deep\\deployment\\stage4\\windows.py\", line 440, in preflight\n    check_package()\n    ~~~~~~~~~~~~~^^\n  File \"D:\\Project\\Deep\\deployment\\stage4\\test_windows.py\", line 198, in <lambda>\n    monkeypatch.setattr(win, 'check_package', lambda: (_ for _ in ()).throw(ValueError('fixture')))\n                                                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Project\\Deep\\deployment\\stage4\\test_windows.py\", line 198, in <genexpr>\n    monkeypatch.setattr(win, 'check_package', lambda: (_ for _ in ()).throw(ValueError('fixture')))\nValueError: fixture\n"
+}

@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "updated_at_utc": "2026-12-05T17:23:35.730682+00:00",
+  "run_id": "stage3b_permutation_control_cifar10_ir100_perm101_resnet20_dense_r1_s123",
+  "completed_at_utc": "2026-12-05T17:23:35.729138+00:00"
+}

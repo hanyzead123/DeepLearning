@@ -1,0 +1,89 @@
+{
+  "arguments": {
+    "output": "results/stage3g/benchmark_20261206_000328_252",
+    "warmup": 5,
+    "steps": 20,
+    "repeats": 3,
+    "methods": [
+      "dense",
+      "topk_ef",
+      "msgc"
+    ],
+    "trace": false
+  },
+  "base_config": {
+    "experiment": {
+      "stage": "stage3g_benchmark",
+      "is_smoke_test": true,
+      "manifest_out": "results/stage3g/manifests/reference.json"
+    },
+    "dataset": {
+      "name": "cifar10",
+      "imbalance_ratio": 100.0,
+      "data_seed": 42,
+      "permute_classes": false,
+      "data_root": "data/raw",
+      "manifest_root": "data/manifests",
+      "download": false
+    },
+    "model": {
+      "name": "resnet20",
+      "norm_type": "batchnorm"
+    },
+    "compression": {
+      "method": "dense",
+      "retention_ratio": 1.0,
+      "msgc": {
+        "alpha": 0.25,
+        "beta": 0.95,
+        "use_error_feedback": true,
+        "norm_mode": "l2",
+        "update_freq": 1,
+        "variant": "score"
+      }
+    },
+    "training": {
+      "epochs": 3,
+      "batch_size": 128,
+      "eval_batch_size": 256,
+      "lr": 0.1,
+      "momentum": 0.9,
+      "weight_decay": 0.0005,
+      "loss_type": "cross_entropy",
+      "loss_weight_power": 1.0,
+      "seed": 42,
+      "num_workers": 0,
+      "device": "cuda",
+      "deterministic": true,
+      "checkpoint_freq": 1,
+      "diag_freq": 1,
+      "execution_path": "reference",
+      "pin_memory": true,
+      "non_blocking": true,
+      "sync_subtimers": false,
+      "diag_sample_steps": 2,
+      "amp": false,
+      "torch_compile": false,
+      "gpu_resident_data": false,
+      "gpu_augmentation": false
+    },
+    "distributed": {
+      "num_workers": 1,
+      "bn_mode": "freeze"
+    },
+    "output": {
+      "results_dir": "results/stage3g/verification/runs",
+      "checkpoints_dir": "checkpoints/stage3g/verification"
+    },
+    "evaluation": {
+      "validation_only": true
+    }
+  },
+  "source_sha256": "717070920cc0e6f7fce3e9e4f70cc79dc13b3ea7cc079062ef51949c9490a10e",
+  "torch_version": "2.14.1+cu126",
+  "python": "3.13.5",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "precision": "FP32; TF32 disabled; batch128; deterministic; CPU augmentation; workers0",
+  "scope": "Step-limited real-data pipeline; includes loader/augmentation/H2D/forward/backward/compression/diagnostics/SGD/loss reads. Excludes setup, validation, diagnostic probes, scheduler and checkpoint I/O.",
+  "timing": "CUDA synchronized measurement boundaries; no per-step profiling barriers. CUDA-event interval includes stream idle time and is not summed kernel time."
+}

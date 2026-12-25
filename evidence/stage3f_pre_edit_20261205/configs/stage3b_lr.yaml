@@ -1,0 +1,13 @@
+# UNTESTED. 4 Dense + 8 Top-K + 8 MSGC = 20 validation-only runs.
+experiment: {stage: stage3b_lr, is_smoke_test: false, manifest_out: results/stage3b/manifests/lr.json}
+evaluation: {validation_only: true}
+dataset: {download: false}
+training: {epochs: 20, batch_size: 128, num_workers: 0, pin_memory: true, non_blocking: true, sync_subtimers: false, deterministic: true}
+output: {results_dir: results/stage3b/runs, checkpoints_dir: checkpoints/stage3b}
+matrix:
+  datasets: [{name: cifar10, imbalance_ratio: 10.0, data_seed: 42}]
+  models: [resnet20]
+  methods: [dense, topk, msgc]
+  retention_ratios: [0.1, 0.01]
+  lrs: [0.1, 0.03, 0.01, 0.003]
+  seeds: [42]

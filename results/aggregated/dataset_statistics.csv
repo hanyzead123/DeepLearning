@@ -1,0 +1,15 @@
+manifest_id,dataset,num_classes,imbalance_ratio,is_balanced_control,is_size_matched_balanced_control,group_semantics,train_size,val_size,test_size,n_max,n_min,data_seed,permute_classes
+cifar100_ir100_seed42,cifar100,100,100.0,False,False,frequency_ranked_groups,9754,5000,10000,450,4,42,False
+cifar100_ir100_seed42_perm101,cifar100,100,100.0,False,False,frequency_ranked_groups,9754,5000,10000,450,4,42,True
+cifar100_ir10_seed42,cifar100,100,10.0,False,False,frequency_ranked_groups,17614,5000,10000,450,45,42,False
+cifar100_ir1_seed42,cifar100,100,1.0,True,False,arbitrary_reference_groups,45000,5000,10000,450,450,42,False
+cifar100_ir1_seed42_n17614,cifar100,100,1.0,True,True,arbitrary_reference_groups,17614,5000,10000,177,176,42,False
+cifar100_ir1_seed42_n9754,cifar100,100,1.0,True,True,arbitrary_reference_groups,9754,5000,10000,98,97,42,False
+cifar100_ir50_seed42,cifar100,100,50.0,False,False,frequency_ranked_groups,11349,5000,10000,450,9,42,False
+cifar10_ir100_seed42,cifar10,10,100.0,False,False,frequency_ranked_groups,11165,5000,10000,4500,45,42,False
+cifar10_ir100_seed42_perm101,cifar10,10,100.0,False,False,frequency_ranked_groups,11165,5000,10000,4500,45,42,True
+cifar10_ir10_seed42,cifar10,10,10.0,False,False,frequency_ranked_groups,18388,5000,10000,4500,450,42,False
+cifar10_ir1_seed42,cifar10,10,1.0,True,False,arbitrary_reference_groups,45000,5000,10000,4500,4500,42,False
+cifar10_ir1_seed42_n11165,cifar10,10,1.0,True,True,arbitrary_reference_groups,11165,5000,10000,1117,1116,42,False
+cifar10_ir1_seed42_n18388,cifar10,10,1.0,True,True,arbitrary_reference_groups,18388,5000,10000,1839,1838,42,False
+cifar10_ir50_seed42,cifar10,10,50.0,False,False,frequency_ranked_groups,12596,5000,10000,4500,90,42,False

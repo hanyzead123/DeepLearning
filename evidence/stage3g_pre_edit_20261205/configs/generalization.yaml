@@ -1,0 +1,29 @@
+experiment:
+  stage: generalization
+  is_smoke_test: false
+  manifest_out: results/aggregated/generalization_manifest.json
+
+training:
+  epochs: 100
+  batch_size: 128
+  checkpoint_freq: 10
+  diag_freq: 10
+
+runs:
+  # Generalize across dataset (CIFAR-100-LT, ResNet-20)
+  - dataset: {name: cifar100, imbalance_ratio: 10.0}
+    model: {name: resnet20}
+    methods: [dense, topk, topk_ef, msgc]
+    retention_ratios: [0.1, 0.01]
+    seeds: [42, 123, 2026]
+  - dataset: {name: cifar100, imbalance_ratio: 100.0}
+    model: {name: resnet20}
+    methods: [dense, topk, topk_ef, msgc]
+    retention_ratios: [0.1, 0.01]
+    seeds: [42, 123, 2026]
+  # Generalize across architecture (CIFAR-10-LT IR=100, ResNet-18)
+  - dataset: {name: cifar10, imbalance_ratio: 100.0}
+    model: {name: resnet18}
+    methods: [dense, topk_ef, msgc]
+    retention_ratios: [0.01]
+    seeds: [42, 123, 2026]

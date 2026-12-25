@@ -1,0 +1,20 @@
+\begin{tabular}{llrrrrlrrrrrrr}
+\toprule
+manifest\_id & dataset & num\_classes & imbalance\_ratio & is\_balanced\_control & is\_size\_matched\_balanced\_control & group\_semantics & train\_size & val\_size & test\_size & n\_max & n\_min & data\_seed & permute\_classes \\
+\midrule
+cifar100\_ir100\_seed42 & cifar100 & 100 & 100.0000 & False & False & frequency\_ranked\_groups & 9754 & 5000 & 10000 & 450 & 4 & 42 & False \\
+cifar100\_ir100\_seed42\_perm101 & cifar100 & 100 & 100.0000 & False & False & frequency\_ranked\_groups & 9754 & 5000 & 10000 & 450 & 4 & 42 & True \\
+cifar100\_ir10\_seed42 & cifar100 & 100 & 10.0000 & False & False & frequency\_ranked\_groups & 17614 & 5000 & 10000 & 450 & 45 & 42 & False \\
+cifar100\_ir1\_seed42 & cifar100 & 100 & 1.0000 & True & False & arbitrary\_reference\_groups & 45000 & 5000 & 10000 & 450 & 450 & 42 & False \\
+cifar100\_ir1\_seed42\_n17614 & cifar100 & 100 & 1.0000 & True & True & arbitrary\_reference\_groups & 17614 & 5000 & 10000 & 177 & 176 & 42 & False \\
+cifar100\_ir1\_seed42\_n9754 & cifar100 & 100 & 1.0000 & True & True & arbitrary\_reference\_groups & 9754 & 5000 & 10000 & 98 & 97 & 42 & False \\
+cifar100\_ir50\_seed42 & cifar100 & 100 & 50.0000 & False & False & frequency\_ranked\_groups & 11349 & 5000 & 10000 & 450 & 9 & 42 & False \\
+cifar10\_ir100\_seed42 & cifar10 & 10 & 100.0000 & False & False & frequency\_ranked\_groups & 11165 & 5000 & 10000 & 4500 & 45 & 42 & False \\
+cifar10\_ir100\_seed42\_perm101 & cifar10 & 10 & 100.0000 & False & False & frequency\_ranked\_groups & 11165 & 5000 & 10000 & 4500 & 45 & 42 & True \\
+cifar10\_ir10\_seed42 & cifar10 & 10 & 10.0000 & False & False & frequency\_ranked\_groups & 18388 & 5000 & 10000 & 4500 & 450 & 42 & False \\
+cifar10\_ir1\_seed42 & cifar10 & 10 & 1.0000 & True & False & arbitrary\_reference\_groups & 45000 & 5000 & 10000 & 4500 & 4500 & 42 & False \\
+cifar10\_ir1\_seed42\_n11165 & cifar10 & 10 & 1.0000 & True & True & arbitrary\_reference\_groups & 11165 & 5000 & 10000 & 1117 & 1116 & 42 & False \\
+cifar10\_ir1\_seed42\_n18388 & cifar10 & 10 & 1.0000 & True & True & arbitrary\_reference\_groups & 18388 & 5000 & 10000 & 1839 & 1838 & 42 & False \\
+cifar10\_ir50\_seed42 & cifar10 & 10 & 50.0000 & False & False & frequency\_ranked\_groups & 12596 & 5000 & 10000 & 4500 & 90 & 42 & False \\
+\bottomrule
+\end{tabular}

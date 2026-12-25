@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "pairs": [
+    {
+      "method": "dense",
+      "exact": true,
+      "reference_run_id": "stage3g_verification_reference_cifar10_ir100_resnet20_dense_r1_s42",
+      "optimized_run_id": "stage3g_verification_optimized_cifar10_ir100_resnet20_dense_r1_s42",
+      "source_sha256": "717070920cc0e6f7fce3e9e4f70cc79dc13b3ea7cc079062ef51949c9490a10e",
+      "reference_config_hash": "7acfa240ccbc",
+      "optimized_config_hash": "0faceb733041"
+    },
+    {
+      "method": "topk_ef",
+      "exact": true,
+      "reference_run_id": "stage3g_verification_reference_cifar10_ir100_resnet20_topk_ef_r0.01_s42",
+      "optimized_run_id": "stage3g_verification_optimized_cifar10_ir100_resnet20_topk_ef_r0.01_s42",
+      "source_sha256": "717070920cc0e6f7fce3e9e4f70cc79dc13b3ea7cc079062ef51949c9490a10e",
+      "reference_config_hash": "7f0cb4d2aecf",
+      "optimized_config_hash": "6a15ebbc588b"
+    },
+    {
+      "method": "msgc",
+      "exact": true,
+      "reference_run_id": "stage3g_verification_reference_cifar10_ir100_resnet20_msgc_r0.01_s42",
+      "optimized_run_id": "stage3g_verification_optimized_cifar10_ir100_resnet20_msgc_r0.01_s42",
+      "source_sha256": "717070920cc0e6f7fce3e9e4f70cc79dc13b3ea7cc079062ef51949c9490a10e",
+      "reference_config_hash": "bd93f59e7e6c",
+      "optimized_config_hash": "007db91cc3cc"
+    }
+  ],
+  "source_sha256": "717070920cc0e6f7fce3e9e4f70cc79dc13b3ea7cc079062ef51949c9490a10e",
+  "criteria": "Exact model/optimizer/compressor/RNG/selection-related state, diagnostic and validation metrics. Timing and path/run identities excluded."
+}

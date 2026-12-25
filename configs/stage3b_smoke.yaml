@@ -1,0 +1,11 @@
+experiment: {stage: stage3b_smoke, is_smoke_test: true, manifest_out: results/stage3b/manifests/smoke.json}
+evaluation: {validation_only: true}
+dataset: {download: false, subset_train_size: 256, subset_eval_size: 128}
+training: {epochs: 2, batch_size: 128, num_workers: 0, pin_memory: true, non_blocking: true, sync_subtimers: false, deterministic: true, diag_sample_steps: 2}
+output: {results_dir: results/stage3b/smoke/runs, checkpoints_dir: checkpoints/stage3b/smoke}
+matrix:
+  datasets: [{name: cifar10, imbalance_ratio: 10.0}]
+  models: [resnet20]
+  methods: [dense, topk_ef, msgc]
+  retention_ratios: [0.01]
+  seeds: [42]

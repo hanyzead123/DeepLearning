@@ -1,0 +1,24 @@
+warning: in the working copy of 'evidence/stage3a_frozen/src/training/trainer.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/training/trainer.py', LF will be replaced by CRLF the next time Git touches it
+diff --git a/evidence/stage3a_frozen/src/training/trainer.py b/src/training/trainer.py
+index 14aeda9..06df248 100644
+--- a/evidence/stage3a_frozen/src/training/trainer.py
++++ b/src/training/trainer.py
+@@ -805,7 +805,7 @@ def run_single_experiment(
+                     loader_generator=data_bundle["loader_gen"],
+                     data_aug_generator=data_bundle["data_aug_gen"],
+                     worker_loader_generators=worker_loader_gens,
+-                run_identity={"config_hash": compute_config_hash(cfg), "source_sha256": source_hash},
++                    run_identity={"config_hash": compute_config_hash(cfg), "source_sha256": source_hash},
+                 )
+ 
+             # Always save latest.pt atomically ONLY at completed epoch boundaries
+@@ -848,7 +848,7 @@ def run_single_experiment(
+                     loader_generator=data_bundle["loader_gen"],
+                     data_aug_generator=data_bundle["data_aug_gen"],
+                     worker_loader_generators=worker_loader_gens,
+-                run_identity={"config_hash": compute_config_hash(cfg), "source_sha256": source_hash},
++                    run_identity={"config_hash": compute_config_hash(cfg), "source_sha256": source_hash},
+                 )
+ 
+             logger.info(

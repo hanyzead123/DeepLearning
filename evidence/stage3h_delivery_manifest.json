@@ -1,0 +1,163 @@
+{
+  "stage": "Stage3H",
+  "status": "proposed_not_approved; edit-only; deployment code untested",
+  "previous_training_source_sha256": "717070920cc0e6f7fce3e9e4f70cc79dc13b3ea7cc079062ef51949c9490a10e",
+  "new_training_source_sha256": "717070920cc0e6f7fce3e9e4f70cc79dc13b3ea7cc079062ef51949c9490a10e",
+  "training_implementation_modified": false,
+  "files": [
+    {
+      "path": "MANUAL_RUN_STAGE4.md",
+      "change": "added",
+      "sha256": "bd731c018ee86d51728d4b6bc122ee82ff3950673dba11959ffeda376250ed00",
+      "size_bytes": 10232
+    },
+    {
+      "path": "PROJECT_LOG.md",
+      "change": "modified",
+      "sha256": "d66e127b81b4fad69116852f03edbbba77de0bff2cca89f137744ce89f42071c",
+      "size_bytes": 27659
+    },
+    {
+      "path": "README.md",
+      "change": "modified",
+      "sha256": "5135dfab7edf212a490e9299f585359ff662dde43af39a380dfc38a64b5e9f47",
+      "size_bytes": 23030
+    },
+    {
+      "path": "RESEARCH_PROTOCOL.md",
+      "change": "added",
+      "sha256": "9dbcfae4373d73a06e454605378e467fc38bb3e108fda5bfceaf8419392020a3",
+      "size_bytes": 15780
+    },
+    {
+      "path": "SERVER_DEPLOYMENT.md",
+      "change": "added",
+      "sha256": "36b3f1ae0e6211a853116827f89ac67b0891af6e8b020b718b584432a2d2fde6",
+      "size_bytes": 12087
+    },
+    {
+      "path": "STAGE3H_IMPLEMENTATION_REPORT.md",
+      "change": "added",
+      "sha256": "4fd91f1cfc22381e579f4bfdee6ec9c40c674e90b8bc7b91f525476e5dd9dbfb",
+      "size_bytes": 10767
+    },
+    {
+      "path": "STAGE4_EXPERIMENT_MATRIX.md",
+      "change": "added",
+      "sha256": "6fef41a0c2c3ce73a96779cbc75be119b4e44ecc186d8a86d2fb7b2c8adab8e9",
+      "size_bytes": 8080
+    },
+    {
+      "path": "configs/stage4/a_core.yaml",
+      "change": "added",
+      "sha256": "8b13e6dad1c5e8b056e6216cf1cff73e4fc5397cdb843ca12f80c39b707e7214",
+      "size_bytes": 2433
+    },
+    {
+      "path": "configs/stage4/b_msgc_controls.yaml",
+      "change": "added",
+      "sha256": "daf2d61f525b7e32361e4c17c2c9b5a949cd74243208b74effdb992c5bbeccdd",
+      "size_bytes": 2151
+    },
+    {
+      "path": "configs/stage4/c_class_balanced.yaml",
+      "change": "added",
+      "sha256": "ec534a1a6c577b812f08f07d4ffeb90ff911425a35259f23afd4de71e399dbf2",
+      "size_bytes": 1558
+    },
+    {
+      "path": "configs/stage4/d_ir10.yaml",
+      "change": "added",
+      "sha256": "9375b4e024da7cbec2a9c8e8b9a520fd7122f774e3cd9ada746a9cbd4dc4f0a2",
+      "size_bytes": 1729
+    },
+    {
+      "path": "configs/stage4/e_retention.yaml",
+      "change": "added",
+      "sha256": "c56d33ba4972ea11fbd7174e990b06a76aa87686a6b573de9513eea2b48619bf",
+      "size_bytes": 1537
+    },
+    {
+      "path": "configs/stage4/f_permutation.yaml",
+      "change": "added",
+      "sha256": "0a5b6cd4d4ebd6ae3d662af341a5c80be013f67dddc48226e5419599adc56f1c",
+      "size_bytes": 2115
+    },
+    {
+      "path": "configs/stage4/g_cifar100.yaml",
+      "change": "added",
+      "sha256": "bff5e0e911df2994b4dff8acf861f8d02a99e1460b58be81a784cd4e18f07af9",
+      "size_bytes": 1945
+    },
+    {
+      "path": "configs/stage4/h_resnet18.yaml",
+      "change": "added",
+      "sha256": "d2b426a16861f9b3fc3c7e00218d3450fc2e651a10ed5f1437d8f55d6d640203",
+      "size_bytes": 1941
+    },
+    {
+      "path": "deployment/stage4/PROPOSED_MATRIX.json",
+      "change": "added",
+      "sha256": "cace2fbc27cac158a1d5525b2c4c486b6d50e102c8efad851029eff7942f9fcc",
+      "size_bytes": 2256
+    },
+    {
+      "path": "deployment/stage4/approval.template.json",
+      "change": "added",
+      "sha256": "94d138c13ec87dc324fd801b62b096e7aa09a7e2a9c88214bf28745dd2d8e485",
+      "size_bytes": 359
+    },
+    {
+      "path": "deployment/stage4/heldout_release.template.json",
+      "change": "added",
+      "sha256": "b56ba4258c9b31f3ec8dd5a35b9e21d70f87689c27a8a878df423d48048ea57d",
+      "size_bytes": 537
+    },
+    {
+      "path": "deployment/stage4/manage.py",
+      "change": "added",
+      "sha256": "11176569004c2dca51861dc4839f154ab69a33b777545318431af70baa7ac0f3",
+      "size_bytes": 11550
+    },
+    {
+      "path": "deployment/stage4/requirements-linux.txt",
+      "change": "added",
+      "sha256": "b74f556f9cf20a37d23533dc62217f6f53688864f9640116ecc5db24be473afb",
+      "size_bytes": 409
+    },
+    {
+      "path": "deployment/stage4/setup_linux.sh",
+      "change": "added",
+      "sha256": "5a340387c329d41b1f5203f0e5131c336e1bd5497ff90925c9d3802a28d07d82",
+      "size_bytes": 1384
+    },
+    {
+      "path": "deployment/stage4/test_manage.py",
+      "change": "added",
+      "sha256": "9118a91aeb671f92bd27385318177fbdf3793e9b73e211ffb2e99d552cb12738",
+      "size_bytes": 1413
+    },
+    {
+      "path": "evidence/stage3h_audit_20261206.json",
+      "change": "added",
+      "sha256": "09f45149173d56f6269b4825b3889efe8c47745344ed5ac8a2002bd817be999e",
+      "size_bytes": 6217
+    }
+  ],
+  "preservation_manifest": "evidence/stage3h_preparation_20261206/SOURCE_MANIFEST.json",
+  "preserved_file_count": 99,
+  "preserved_hash_mismatches": [],
+  "existing_source_config_test_changes": [],
+  "historical_document_content_preserved": {
+    "readme_original_suffix": true,
+    "project_log_original_prefix": true
+  },
+  "mandatory_runs": 60,
+  "optional_runs": 85,
+  "maximum_proposed_runs": 145,
+  "stage4_authorized": false,
+  "heldout_authorized": false,
+  "commands_executed": false,
+  "verification": "Filesystem-only byte/hash/read-back and proposal arithmetic. No project code, commands, tests, benchmarks, installation, training or server actions executed.",
+  "separately_generated_file": "deployment/stage4/PACKAGE_MANIFEST.json; excluded here to avoid circular hashing"
+}

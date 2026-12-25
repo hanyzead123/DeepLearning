@@ -1,0 +1,13 @@
+2026-12-13 19:41:09 | INFO | run.NONCONFIRM_PARALLEL_cifar10_ir100_resnet18_s4_h_msgc_r0.01_s314159 | Epoch 001/005 | tr_loss=2.7352 | val_acc=9.64% | val_bal=9.64% | val_head=32.13% | val_tail=0.00% | 47.13s
+2026-12-13 19:41:54 | INFO | run.NONCONFIRM_PARALLEL_cifar10_ir100_resnet18_s4_h_msgc_r0.01_s314159 | Epoch 002/005 | tr_loss=1.6174 | val_acc=17.36% | val_bal=17.36% | val_head=57.87% | val_tail=0.00% | 42.55s
+2026-12-13 19:42:40 | INFO | run.NONCONFIRM_PARALLEL_cifar10_ir100_resnet18_s4_h_msgc_r0.01_s314159 | Epoch 003/005 | tr_loss=1.4559 | val_acc=18.92% | val_bal=18.92% | val_head=63.07% | val_tail=0.00% | 43.31s
+Traceback (most recent call last):
+  File "D:\Project\Deep\deployment\stage4\parallel_bench.py", line 387, in <module>
+    main()
+    ~~~~^^
+  File "D:\Project\Deep\deployment\stage4\parallel_bench.py", line 377, in main
+    worker(Path(a.receipt))
+    ~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Project\Deep\deployment\stage4\parallel_bench.py", line 168, in worker
+    raise RuntimeError("Pilot worker did not complete")
+RuntimeError: Pilot worker did not complete

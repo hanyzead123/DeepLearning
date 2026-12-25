@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "updated_at_utc": "2026-12-05T18:42:31.941190+00:00",
+  "run_id": "stage3b_permutation_control_cifar10_ir1_n11165_resnet20_topk_ef_r0.01_s123",
+  "completed_at_utc": "2026-12-05T18:42:31.940557+00:00"
+}

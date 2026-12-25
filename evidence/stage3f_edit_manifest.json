@@ -1,0 +1,92 @@
+{
+  "stage": "Stage 3F",
+  "status": "edit-only; untested",
+  "previous_source_sha256": "9cb9574b3e7faf2a99173bc7416399682d460ad460ebc48dcd5af927dff7844f",
+  "delivered_source_sha256": "406eb48fce038d10e3d7d8876effa709ba01db88f0017c919ab30d3faa77bbe1",
+  "verification": "Filesystem-only read-back/hash comparison. No project code, terminal commands, tests, benchmarks or training executed.",
+  "files": [
+    {
+      "path": "src/compression/msgc.py",
+      "change": "modified",
+      "sha256": "258e15f64b2ff2a87fc8bd7190e7750aa0c98b38b4a38f99ecbc555e8a25f24f",
+      "size_bytes": 15182
+    },
+    {
+      "path": "src/training/trainer.py",
+      "change": "modified",
+      "sha256": "d1e96ed6493fdddc96b9d5a4adc10e6f80d26bfc38927b75c0fd7e7142665904",
+      "size_bytes": 49807
+    },
+    {
+      "path": "src/training/checkpoints.py",
+      "change": "modified",
+      "sha256": "c70f1ab300526a6e73cf8733029cafb171253eaec47ed653ae026baf0784c2c2",
+      "size_bytes": 7308
+    },
+    {
+      "path": "scripts/run_experiments.py",
+      "change": "modified",
+      "sha256": "92ca8bddd71d37e051c531e10eaea645724712e7ad76b8dff4d1f0c3e0d03011",
+      "size_bytes": 11433
+    },
+    {
+      "path": "scripts/export_research.py",
+      "change": "modified",
+      "sha256": "44947aa3420977b1ff91dc7d23e4ab6f07fa0f3f08cd58b371c8721e3b3eb3cc",
+      "size_bytes": 13280
+    },
+    {
+      "path": "README.md",
+      "change": "modified",
+      "sha256": "85fc6983db649e4c06bad2a4b7d3ea4fa9c5fb8198bc9a61244602445caddae6",
+      "size_bytes": 20077
+    },
+    {
+      "path": "PROJECT_LOG.md",
+      "change": "modified",
+      "sha256": "2812311c64803503936dbbe775f79aee1a395fcc6389d235750316e2c3374696",
+      "size_bytes": 22893
+    },
+    {
+      "path": "configs/stage3b_final_msgc.yaml",
+      "change": "added",
+      "sha256": "28d52f29cadfc5fe49288f1e175f3133691654ab42cf1c4d612bae4506e89fa2",
+      "size_bytes": 1725
+    },
+    {
+      "path": "configs/stage3f_smoke.yaml",
+      "change": "added",
+      "sha256": "e609583a0c2cbf7ae17faf35dfc3949fc5748ad2281895215e7551cd76218c4d",
+      "size_bytes": 1727
+    },
+    {
+      "path": "scripts/analyze_stage3f.py",
+      "change": "added",
+      "sha256": "37f2917849f7bec9f5211fd84bd5d63bffe98ca262ef6ec5918876d32dd3dd00",
+      "size_bytes": 6148
+    },
+    {
+      "path": "tests/test_stage3f.py",
+      "change": "added",
+      "sha256": "2c90e8d9a34b05fda3c83860ea1f70785635c2ed6f051d94a126b25355b9004f",
+      "size_bytes": 18228
+    },
+    {
+      "path": "STAGE3F_IMPLEMENTATION_REPORT.md",
+      "change": "added",
+      "sha256": "f358c20181a60e7b4a742c08782b13f935128663670028846143fd464bb226d0",
+      "size_bytes": 11071
+    },
+    {
+      "path": "MANUAL_RUN_STAGE3F.md",
+      "change": "added",
+      "sha256": "e7ce2bc9ee266671aac4ec3df9df1f45e7a76eda324ba2ef68fdb254d5e36dac",
+      "size_bytes": 10863
+    }
+  ],
+  "preservation_manifest": "evidence/stage3f_pre_edit_20261205/SOURCE_MANIFEST.json",
+  "preserved_files": 86,
+  "preservation_manifest_filesystem_hash_mismatches": [],
+  "existing_configs_or_tests_changed": [],
+  "manifest_self_hash": "Not embedded; avoids recursive self-hashing."
+}

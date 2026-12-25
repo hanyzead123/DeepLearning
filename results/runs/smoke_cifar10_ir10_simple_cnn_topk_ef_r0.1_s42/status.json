@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "updated_at_utc": "2026-12-04T17:17:03.433075+00:00",
+  "run_id": "smoke_cifar10_ir10_simple_cnn_topk_ef_r0.1_s42",
+  "completed_at_utc": "2026-12-04T17:17:03.431902+00:00"
+}

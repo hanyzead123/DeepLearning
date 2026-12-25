@@ -1,0 +1,2 @@
+{"utc": 1797181930.265425, "pid": 123, "columns": "index,uuid,name,driver_version,memory.total,memory.free,utilization.gpu,temperature.gpu,power.draw,power.limit", "gpu": []}
+{"utc": 1797181930.266766, "pid": 123, "columns": "index,uuid,name,driver_version,memory.total,memory.free,utilization.gpu,temperature.gpu,power.draw,power.limit", "gpu": []}

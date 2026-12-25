@@ -1,0 +1,168 @@
+{
+  "source_sha256": "717070920cc0e6f7fce3e9e4f70cc79dc13b3ea7cc079062ef51949c9490a10e",
+  "stage3g_evidence": {
+    "test_log": "logs/stage3g/20261206_000328_252/full_tests.log",
+    "recorded_tests_passed": 144,
+    "benchmark": "results/stage3g/benchmark_20261206_000328_252",
+    "exact_benchmark_pairs": 9,
+    "verification": "results/stage3g/verification/analysis_20261206_000328_252/verification.json",
+    "exact_pairs": 3,
+    "runs": 6,
+    "speedups": {
+      "dense": 1.0441973054277967,
+      "topk_ef": 1.037666283081385,
+      "msgc": 0.9808861687521188
+    }
+  },
+  "proposed_training_seeds": [
+    314159,
+    271828,
+    161803,
+    141421,
+    173205
+  ],
+  "prior_seed_metadata_hits": [],
+  "prior_config_seed_hits": [],
+  "audit_scope": "Prior YAML configurations outside configs/stage4; metadata under results/runs, results/stage3b/runs, results/stage3f/runs and results/stage3g/verification/runs. External/unindexed trials require reviewer confirmation.",
+  "historical_limitations": [
+    "Official CIFAR test evaluated in exploratory historical pipeline",
+    "Generic evaluate.py ignores balanced/permuted manifest suffixes",
+    "Generic prepare_data rewrites manifests",
+    "Generic runner does not enforce Stage4 validation/TF32 guards"
+  ],
+  "training_source_modified": false,
+  "stage4_authorized": false,
+  "budget_measurements": {
+    "stage3f_active_seconds": [
+      {
+        "run": "stage3f_final_msgc_cifar10_ir100_resnet20_msgc_periodic5_r0.01_s123",
+        "method": "msgc",
+        "variant": "score",
+        "update_freq": 5,
+        "active_execution_sec": 319.603672600002
+      },
+      {
+        "run": "stage3f_final_msgc_cifar10_ir100_resnet20_msgc_periodic5_r0.01_s2026",
+        "method": "msgc",
+        "variant": "score",
+        "update_freq": 5,
+        "active_execution_sec": 319.82695569994394
+      },
+      {
+        "run": "stage3f_final_msgc_cifar10_ir100_resnet20_msgc_periodic5_r0.01_s42",
+        "method": "msgc",
+        "variant": "score",
+        "update_freq": 5,
+        "active_execution_sec": 321.57089839992113
+      },
+      {
+        "run": "stage3f_final_msgc_cifar10_ir100_resnet20_msgc_shuffled_r0.01_s123",
+        "method": "msgc",
+        "variant": "shuffled_importance",
+        "update_freq": 1,
+        "active_execution_sec": 416.70999490004033
+      },
+      {
+        "run": "stage3f_final_msgc_cifar10_ir100_resnet20_msgc_shuffled_r0.01_s2026",
+        "method": "msgc",
+        "variant": "shuffled_importance",
+        "update_freq": 1,
+        "active_execution_sec": 421.23061820003204
+      },
+      {
+        "run": "stage3f_final_msgc_cifar10_ir100_resnet20_msgc_shuffled_r0.01_s42",
+        "method": "msgc",
+        "variant": "shuffled_importance",
+        "update_freq": 1,
+        "active_execution_sec": 413.0461638000561
+      },
+      {
+        "run": "stage3f_final_msgc_cifar10_ir100_resnet20_msgc_standard_r0.01_s123",
+        "method": "msgc",
+        "variant": "score",
+        "update_freq": 1,
+        "active_execution_sec": 419.9349844000535
+      },
+      {
+        "run": "stage3f_final_msgc_cifar10_ir100_resnet20_msgc_standard_r0.01_s2026",
+        "method": "msgc",
+        "variant": "score",
+        "update_freq": 1,
+        "active_execution_sec": 415.58892200002447
+      },
+      {
+        "run": "stage3f_final_msgc_cifar10_ir100_resnet20_msgc_standard_r0.01_s42",
+        "method": "msgc",
+        "variant": "score",
+        "update_freq": 1,
+        "active_execution_sec": 421.1050556000555
+      },
+      {
+        "run": "stage3f_final_msgc_cifar10_ir100_resnet20_topk_ef_matched_r0.01_s123",
+        "method": "topk_ef",
+        "active_execution_sec": 294.9481102999998
+      },
+      {
+        "run": "stage3f_final_msgc_cifar10_ir100_resnet20_topk_ef_matched_r0.01_s2026",
+        "method": "topk_ef",
+        "active_execution_sec": 298.97544650000054
+      },
+      {
+        "run": "stage3f_final_msgc_cifar10_ir100_resnet20_topk_ef_matched_r0.01_s42",
+        "method": "topk_ef",
+        "active_execution_sec": 328.83701110002585
+      }
+    ],
+    "checkpoint_file_samples": [
+      {
+        "path": "checkpoints\\stage3f\\stage3f_final_msgc_cifar10_ir100_resnet20_msgc_periodic5_r0.01_s123\\best.pt",
+        "bytes": 4446485
+      },
+      {
+        "path": "checkpoints\\stage3f\\stage3f_final_msgc_cifar10_ir100_resnet20_msgc_periodic5_r0.01_s123\\latest.pt",
+        "bytes": 4457173
+      },
+      {
+        "path": "checkpoints\\stage3f\\stage3f_final_msgc_cifar10_ir100_resnet20_msgc_periodic5_r0.01_s2026\\best.pt",
+        "bytes": 4451093
+      },
+      {
+        "path": "checkpoints\\stage3f\\stage3f_final_msgc_cifar10_ir100_resnet20_msgc_periodic5_r0.01_s2026\\latest.pt",
+        "bytes": 4457173
+      },
+      {
+        "path": "checkpoints\\stage3f\\stage3f_final_msgc_cifar10_ir100_resnet20_msgc_periodic5_r0.01_s42\\best.pt",
+        "bytes": 4441749
+      },
+      {
+        "path": "checkpoints\\stage3f\\stage3f_final_msgc_cifar10_ir100_resnet20_msgc_periodic5_r0.01_s42\\latest.pt",
+        "bytes": 4457173
+      },
+      {
+        "path": "checkpoints\\stage3f\\stage3f_final_msgc_cifar10_ir100_resnet20_msgc_shuffled_r0.01_s123\\best.pt",
+        "bytes": 6602579
+      },
+      {
+        "path": "checkpoints\\stage3f\\stage3f_final_msgc_cifar10_ir100_resnet20_msgc_shuffled_r0.01_s123\\latest.pt",
+        "bytes": 6615379
+      },
+      {
+        "path": "checkpoints\\stage3f\\stage3f_final_msgc_cifar10_ir100_resnet20_msgc_shuffled_r0.01_s2026\\best.pt",
+        "bytes": 6611475
+      },
+      {
+        "path": "checkpoints\\stage3f\\stage3f_final_msgc_cifar10_ir100_resnet20_msgc_shuffled_r0.01_s2026\\latest.pt",
+        "bytes": 6615315
+      },
+      {
+        "path": "checkpoints\\stage3f\\stage3f_final_msgc_cifar10_ir100_resnet20_msgc_shuffled_r0.01_s42\\best.pt",
+        "bytes": 6605971
+      },
+      {
+        "path": "checkpoints\\stage3f\\stage3f_final_msgc_cifar10_ir100_resnet20_msgc_shuffled_r0.01_s42\\latest.pt",
+        "bytes": 6615315
+      }
+    ]
+  },
+  "regression_log_tail": "and_overwrite_refusal PASSED [100%]\r\n\r\n============================ 144 passed in 31.59s =============================\r\n"
+}

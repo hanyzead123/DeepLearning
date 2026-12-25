@@ -1,0 +1,9 @@
+{
+  "run_id": "cifar10_ir100_perm101_resnet20_s4_f_dense_r1_s173205",
+  "returncode": 0,
+  "started": 1797262489.2802205,
+  "ended": 1797262933.8752325,
+  "pid": 13852,
+  "interrupted": false,
+  "stop_requested": false
+}

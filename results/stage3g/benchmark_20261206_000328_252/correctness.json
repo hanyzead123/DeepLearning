@@ -1,0 +1,47 @@
+[
+  {
+    "case": "dense",
+    "repeat": 0,
+    "exact": true
+  },
+  {
+    "case": "topk_ef",
+    "repeat": 0,
+    "exact": true
+  },
+  {
+    "case": "msgc",
+    "repeat": 0,
+    "exact": true
+  },
+  {
+    "case": "topk_ef",
+    "repeat": 1,
+    "exact": true
+  },
+  {
+    "case": "msgc",
+    "repeat": 1,
+    "exact": true
+  },
+  {
+    "case": "dense",
+    "repeat": 1,
+    "exact": true
+  },
+  {
+    "case": "msgc",
+    "repeat": 2,
+    "exact": true
+  },
+  {
+    "case": "dense",
+    "repeat": 2,
+    "exact": true
+  },
+  {
+    "case": "topk_ef",
+    "repeat": 2,
+    "exact": true
+  }
+]

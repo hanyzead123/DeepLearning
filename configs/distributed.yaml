@@ -1,0 +1,20 @@
+experiment:
+  stage: distributed
+  is_smoke_test: false
+  manifest_out: results/aggregated/distributed_manifest.json
+
+training:
+  epochs: 100
+  batch_size: 128
+  checkpoint_freq: 10
+  diag_freq: 10
+
+matrix:
+  datasets:
+    - {name: cifar10, imbalance_ratio: 100.0}
+  models: [resnet20]
+  methods: [dense, topk_ef, msgc]
+  retention_ratios: [0.01]
+  virtual_workers: [2, 4]
+  bn_mode: freeze
+  seeds: [42, 123, 2026]

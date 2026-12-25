@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "updated_at_utc": "2026-12-04T23:45:03.602450+00:00",
+  "run_id": "stage3b_smoke_cifar10_ir10_resnet20_topk_ef_r0.01_s42",
+  "completed_at_utc": "2026-12-04T23:45:03.601188+00:00"
+}

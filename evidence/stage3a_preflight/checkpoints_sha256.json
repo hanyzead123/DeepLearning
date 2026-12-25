@@ -1,0 +1,282 @@
+﻿[
+    {
+        "path":  "checkpoints/core_validation_cifar10_ir10_resnet20_dense_r1_s42/best.pt",
+        "size_bytes":  2251438,
+        "sha256":  "a26de85df25f25e21dfbc615f8def4aeaf1530372ac266c39913ee129f461b37"
+    },
+    {
+        "path":  "checkpoints/core_validation_cifar10_ir10_resnet20_dense_r1_s42/latest.pt",
+        "size_bytes":  2263392,
+        "sha256":  "416d4cc42331f1872de15ac0400c9d770c9fc1c866fe3a639cad040a28b4ff2d"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir100_resnet20_dense_r1_s42/best.pt",
+        "size_bytes":  2227064,
+        "sha256":  "851d818cf0519ad07f787f3ad347006e3d41bdd3564b09e4ff65149cfa14f921"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir100_resnet20_dense_r1_s42/latest.pt",
+        "size_bytes":  2232038,
+        "sha256":  "e4dfa0009fc8293110a4267f9d559709d2369589494f336ed9aeefc013d90162"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir100_resnet20_msgc_r0.01_s42/best.pt",
+        "size_bytes":  4385390,
+        "sha256":  "9c8d62fba7a52ef18bc640d381e6f397009aa306526ccc517558c698223e551c"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir100_resnet20_msgc_r0.01_s42/latest.pt",
+        "size_bytes":  4390368,
+        "sha256":  "3e9383043f08e43330a7010dec99334169b2cda621a44b55bc4ced403686b80d"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir100_resnet20_msgc_r0.1_s42/best.pt",
+        "size_bytes":  4385390,
+        "sha256":  "a884c13e04f0c596ad0073bb498c8fc745dcb5fee20438a8bf84108a68ea32fc"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir100_resnet20_msgc_r0.1_s42/latest.pt",
+        "size_bytes":  4390368,
+        "sha256":  "bcca037b6f31d7fcd6212f6d6a91092b28d118618f3c0a46b2216117a2517631"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir100_resnet20_randomk_r0.01_s42/best.pt",
+        "size_bytes":  2224179,
+        "sha256":  "393f5c68bf81eed3085f4eb51c20185a90c992365a01d0bcbf882dfcdebeb0f6"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir100_resnet20_randomk_r0.1_s42/best.pt",
+        "size_bytes":  2224691,
+        "sha256":  "1e6deda773119ec7a19dbeb9069935b9e86c64042c078c098ef5da49994f4eaa"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir100_resnet20_randomk_r0.1_s42/latest.pt",
+        "size_bytes":  2232355,
+        "sha256":  "8da9675ef2dd63fa0ecaefc2db1e2d7a1a1d383c31b557fd6602c627116ae788"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir100_resnet20_topk_ef_r0.01_s42/best.pt",
+        "size_bytes":  3306163,
+        "sha256":  "b0c70b3849f058f5384e37715da31c85feea029a84afb0530d668921662546c4"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir100_resnet20_topk_ef_r0.01_s42/latest.pt",
+        "size_bytes":  3311139,
+        "sha256":  "740b5e6b961f357b0a08bdc6bdfc46ede02bc02d2f2de5aa38cbeea04cb57266"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir100_resnet20_topk_ef_r0.1_s42/best.pt",
+        "size_bytes":  3306163,
+        "sha256":  "cafb491bbb16316dc3b997cffe7aef144405a25570801c3541602f058dbd6e7e"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir100_resnet20_topk_ef_r0.1_s42/latest.pt",
+        "size_bytes":  3311139,
+        "sha256":  "20c528b01886371758f9c91fee5182b16fee67910b1761f63b32e9376e6fd3d0"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir100_resnet20_topk_r0.01_s42/best.pt",
+        "size_bytes":  2227064,
+        "sha256":  "0969ed13001c61fa2bde3c6a746ac2463f559a62c59bdfd4d0cc630cdb3d89b7"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir100_resnet20_topk_r0.01_s42/latest.pt",
+        "size_bytes":  2232038,
+        "sha256":  "7918fba75ace747a85b370ff0fe1c4bf0b48d7742f56fc4ec240cb5f7909ba00"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir100_resnet20_topk_r0.1_s42/best.pt",
+        "size_bytes":  2227064,
+        "sha256":  "520ab078d293d39ce944109867e219cf49fad1a1220f270cf84623d827716f41"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir100_resnet20_topk_r0.1_s42/latest.pt",
+        "size_bytes":  2232038,
+        "sha256":  "dca0d12d0a4acfa685f2265432e25646cbbb27b399cc0b853c623d6dfb3c2645"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir10_resnet20_dense_r1_s42/best.pt",
+        "size_bytes":  2226872,
+        "sha256":  "ddb3f4d3b486f7998e97d329350029fed9baedccd97194822de57b299638c2ae"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir10_resnet20_dense_r1_s42/latest.pt",
+        "size_bytes":  2232038,
+        "sha256":  "e34988266955b9dcb82cbb10cc553f7d530218de6c7ca837cc776bc97c0d3e21"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir10_resnet20_msgc_r0.01_s42/best.pt",
+        "size_bytes":  4385390,
+        "sha256":  "4d0f5f636ceaee6a2aa042f7cf984c9346a021ece98cca256e65470aa9ab206a"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir10_resnet20_msgc_r0.01_s42/latest.pt",
+        "size_bytes":  4390368,
+        "sha256":  "9201185a5fc383fed21e282199caea2832e3ffcc1c394ec879dd5408effae53c"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir10_resnet20_msgc_r0.1_s42/best.pt",
+        "size_bytes":  4385390,
+        "sha256":  "5eb3daa44b11a4109f6705ea1a6313caa12bd82646756d222e612282b361665c"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir10_resnet20_msgc_r0.1_s42/latest.pt",
+        "size_bytes":  4390368,
+        "sha256":  "e4f6a3b6fca61ff6e303d7a3de274a6d55246cfd561585e6af7648eb1959577c"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir10_resnet20_randomk_r0.01_s42/best.pt",
+        "size_bytes":  2223987,
+        "sha256":  "1f1bab7235f94d0ff43626db8c3e456dd8bf27c184b6661f1cd6fc4c9ab9a8dd"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir10_resnet20_randomk_r0.1_s42/best.pt",
+        "size_bytes":  2224179,
+        "sha256":  "0f300fc1f3c8d8ce07ffe77ee174597833e71d66b86c1f95ce3cc666448b340f"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir10_resnet20_randomk_r0.1_s42/latest.pt",
+        "size_bytes":  2232355,
+        "sha256":  "0948243d7a17dbd45cb43624d422826752af8300be32f7b8462a740c6c783c32"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir10_resnet20_topk_ef_r0.01_s42/best.pt",
+        "size_bytes":  3306163,
+        "sha256":  "928524b02a949d95c49666eaf465712391881fd0c18fcb6d9c4df36a51653c52"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir10_resnet20_topk_ef_r0.01_s42/latest.pt",
+        "size_bytes":  3311139,
+        "sha256":  "4cf987bc56d22d31b9ed38f39c251a45485367360621a4222000b905dc1a48d2"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir10_resnet20_topk_ef_r0.1_s42/best.pt",
+        "size_bytes":  3306035,
+        "sha256":  "beec6e5e8f080c9582294109571629f427ad32ab7277c13a5e0dda45f48992a0"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir10_resnet20_topk_ef_r0.1_s42/latest.pt",
+        "size_bytes":  3311139,
+        "sha256":  "467b298799210243c6b2525341dce9fc07ca6a5126b1d33aa0af803f39ceeed1"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir10_resnet20_topk_r0.01_s42/best.pt",
+        "size_bytes":  2227064,
+        "sha256":  "da969b5f5edb7f8c00eed58226d3700933628e02c8af10d9a89dc9f04c4813d3"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir10_resnet20_topk_r0.01_s42/latest.pt",
+        "size_bytes":  2232038,
+        "sha256":  "bddbb7598acfbb3f3e071637c438f4918cc04e0a2729a4a2342e0733b7926375"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir10_resnet20_topk_r0.1_s42/best.pt",
+        "size_bytes":  2227064,
+        "sha256":  "552a08bde3a103b573a785739d282a4cc19d32a01447f65adab183134206afe2"
+    },
+    {
+        "path":  "checkpoints/pilot_cifar10_ir10_resnet20_topk_r0.1_s42/latest.pt",
+        "size_bytes":  2232038,
+        "sha256":  "a033914616b8025d795cb1f5d72f9339e24770858be111ee6badfab227bd0252"
+    },
+    {
+        "path":  "checkpoints/smoke_audit_v2_msgc/best.pt",
+        "size_bytes":  1555891,
+        "sha256":  "51e4e94cbd722b4bf1daf0b99e31ce96a3a838668aa43dc10719aac513176b3c"
+    },
+    {
+        "path":  "checkpoints/smoke_audit_v2_msgc/latest.pt",
+        "size_bytes":  1555977,
+        "sha256":  "785f2e3a15e56a84d964492acbee6a2ab98fec1401b383b25c8f28b2b41f7ba2"
+    },
+    {
+        "path":  "checkpoints/smoke_cifar10_ir10_simple_cnn_dense_r1_s42/best.pt",
+        "size_bytes":  783435,
+        "sha256":  "a20076ae6e9ba1ff63a7f52a7e6fb3bf3229c0c6fc7beb040d817efd3ea104b6"
+    },
+    {
+        "path":  "checkpoints/smoke_cifar10_ir10_simple_cnn_dense_r1_s42/latest.pt",
+        "size_bytes":  783513,
+        "sha256":  "d0efe3dff709cff764a4b7bd37cf151bf17bcbec36fce938897ad31dba375ae3"
+    },
+    {
+        "path":  "checkpoints/smoke_cifar10_ir10_simple_cnn_msgc_r0.1_s42/best.pt",
+        "size_bytes":  1542143,
+        "sha256":  "af79662bfcc19b72b42787bfba10c1a07cee97f12442bfb1823fd86d5c66262a"
+    },
+    {
+        "path":  "checkpoints/smoke_cifar10_ir10_simple_cnn_msgc_r0.1_s42/latest.pt",
+        "size_bytes":  1542225,
+        "sha256":  "ccad4949443d89f7cf5775fcb4c741ddf3636d87a5b15fa7a4f1e8a973fa3ff3"
+    },
+    {
+        "path":  "checkpoints/smoke_cifar10_ir10_simple_cnn_randomk_ef_r0.1_s42/best.pt",
+        "size_bytes":  1162943,
+        "sha256":  "617361202466faf19c6a2522788b6c2011205a2b5644b5ca8f0d1c980b8f699c"
+    },
+    {
+        "path":  "checkpoints/smoke_cifar10_ir10_simple_cnn_randomk_ef_r0.1_s42/latest.pt",
+        "size_bytes":  1163217,
+        "sha256":  "6e98a0d4ca7a7ae2608d8e4439a3ed9f7bd9cb88349f5455a70b45381f9a1d78"
+    },
+    {
+        "path":  "checkpoints/smoke_cifar10_ir10_simple_cnn_randomk_r0.1_s42/best.pt",
+        "size_bytes":  783813,
+        "sha256":  "9ae17cd4e1621b3e2205a496a5007a9e3cf14179c19c479e0a0774ef8b5bc3ea"
+    },
+    {
+        "path":  "checkpoints/smoke_cifar10_ir10_simple_cnn_randomk_r0.1_s42/latest.pt",
+        "size_bytes":  783893,
+        "sha256":  "95a0713dff98d7a2a4370fc0540c605edddaf23d6e81e9e17ddbe9e998ebcfbf"
+    },
+    {
+        "path":  "checkpoints/smoke_cifar10_ir10_simple_cnn_randomk_unscaled_r0.1_s42/best.pt",
+        "size_bytes":  797561,
+        "sha256":  "1f0dd5bcaca53e79b30e13a100b3d4afb6b9784a742d35ba296bdf9509f9dd9e"
+    },
+    {
+        "path":  "checkpoints/smoke_cifar10_ir10_simple_cnn_randomk_unscaled_r0.1_s42/latest.pt",
+        "size_bytes":  797645,
+        "sha256":  "b9d2666afaaf33d99b16404992e6430b6e94c71ed41f8c4a5862409345407eb4"
+    },
+    {
+        "path":  "checkpoints/smoke_cifar10_ir10_simple_cnn_topk_ef_r0.1_s42/best.pt",
+        "size_bytes":  1162757,
+        "sha256":  "39f4f338961140a0f74ed1a69d16488f08ab389a1000c3fcda650126752d1ca3"
+    },
+    {
+        "path":  "checkpoints/smoke_cifar10_ir10_simple_cnn_topk_ef_r0.1_s42/latest.pt",
+        "size_bytes":  1162837,
+        "sha256":  "4a1f3d7dd7b241cc21f4bd2e58158d1123e1431f39dead0a1ec88b3aea98498a"
+    },
+    {
+        "path":  "checkpoints/smoke_cifar10_ir10_simple_cnn_topk_r0.1_s42/best.pt",
+        "size_bytes":  783435,
+        "sha256":  "5af9b0d120a8fcc040fbf198e109f6e9c3a7b597fb03b46bed4c9e191819f7e7"
+    },
+    {
+        "path":  "checkpoints/smoke_cifar10_ir10_simple_cnn_topk_r0.1_s42/latest.pt",
+        "size_bytes":  783513,
+        "sha256":  "8f8a3502c7e971aaac324efcacef021f8b67b630177b6da2c677fafec525099e"
+    },
+    {
+        "path":  "checkpoints/stage3a_frozen_msgc_cuda/best.pt",
+        "size_bytes":  4401060,
+        "sha256":  "d1779db75c92283a6bcd482de240beb352d19650358d4d41802fce068e8afc49"
+    },
+    {
+        "path":  "checkpoints/stage3a_frozen_msgc_cuda/latest.pt",
+        "size_bytes":  4406106,
+        "sha256":  "701df2310478450626e5d3b40c5287bbb2c38f85c329bc2b65015ae48f8b4f24"
+    },
+    {
+        "path":  "checkpoints/stage3a_preflight_msgc_cuda_v1/best.pt",
+        "size_bytes":  4401060,
+        "sha256":  "e904a50a1e85afc76a89712131988b7c692fc1b94aea30e43bc75f14d0f1a9dc"
+    },
+    {
+        "path":  "checkpoints/stage3a_preflight_msgc_cuda_v1/latest.pt",
+        "size_bytes":  4406106,
+        "sha256":  "8030ce6bc57b4fd01ed22e5dee35f51b4306bfa522283b12968fca1c7eca12ff"
+    }
+]

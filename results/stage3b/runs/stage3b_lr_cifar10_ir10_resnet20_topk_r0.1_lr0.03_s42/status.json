@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "updated_at_utc": "2026-12-05T01:09:14.060714+00:00",
+  "run_id": "stage3b_lr_cifar10_ir10_resnet20_topk_r0.1_lr0.03_s42",
+  "completed_at_utc": "2026-12-05T01:09:14.060311+00:00"
+}

@@ -1,0 +1,40 @@
+{
+  "frozen_environment": {
+    "command": [
+      "D:\\Deep\\.venv\\Scripts\\python.exe",
+      "-u",
+      "-c",
+      "import sys,torch; print(sys.version); print(torch.__version__); print(torch.cuda.get_device_name(0)); print(\"threads\",torch.get_num_threads())"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 5.077773600001819
+  },
+  "frozen_pytest": {
+    "command": [
+      "D:\\Deep\\.venv\\Scripts\\python.exe",
+      "-u",
+      "-m",
+      "pytest",
+      "tests",
+      "-v",
+      "--basetemp",
+      "D:\\Deep\\logs\\stage3a\\frozen_pytest_tmp"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 27.239997299970128
+  },
+  "frozen_gpu_smoke": {
+    "command": [
+      "D:\\Deep\\.venv\\Scripts\\python.exe",
+      "-u",
+      "-m",
+      "scripts.train",
+      "--config",
+      "configs/stage3a_smoke.yaml",
+      "--run-id",
+      "stage3a_frozen_msgc_cuda"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 18.578569500008598
+  }
+}

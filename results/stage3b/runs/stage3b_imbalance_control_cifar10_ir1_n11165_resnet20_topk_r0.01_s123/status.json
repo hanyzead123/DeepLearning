@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "updated_at_utc": "2026-12-05T16:46:07.056262+00:00",
+  "run_id": "stage3b_imbalance_control_cifar10_ir1_n11165_resnet20_topk_r0.01_s123",
+  "completed_at_utc": "2026-12-05T16:46:07.054952+00:00"
+}

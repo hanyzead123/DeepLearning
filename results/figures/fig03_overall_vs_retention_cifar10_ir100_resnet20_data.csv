@@ -1,0 +1,9 @@
+method,retention_ratio,test_overall_accuracy_mean,test_overall_accuracy_std,test_tail_accuracy_mean,test_tail_accuracy_std,test_head_accuracy_mean,test_head_accuracy_std
+dense,1.0,0.4702,,0.08433333333333333,,0.86,
+msgc,0.01,0.3996,,0.0,,0.8390000000000001,
+msgc,0.1,0.4764,,0.08800000000000001,,0.8586666666666667,
+randomk,0.1,0.1197,,0.0,,0.399,
+topk,0.01,0.3265,,0.0,,0.807,
+topk,0.1,0.4518,,0.09433333333333332,,0.8489999999999999,
+topk_ef,0.01,0.4021,,0.021333333333333333,,0.8316666666666667,
+topk_ef,0.1,0.456,,0.066,,0.8546666666666667,

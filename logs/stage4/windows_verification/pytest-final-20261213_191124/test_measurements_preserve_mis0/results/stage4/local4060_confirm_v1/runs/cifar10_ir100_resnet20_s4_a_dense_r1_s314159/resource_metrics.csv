@@ -1,0 +1,2 @@
+epoch_duration_sec,peak_gpu_memory_allocated_mb,peak_gpu_memory_reserved_mb
+60,500,600

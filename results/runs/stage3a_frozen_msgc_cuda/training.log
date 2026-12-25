@@ -1,0 +1,2 @@
+2026-12-04 21:17:06 | INFO | run.stage3a_frozen_msgc_cuda | Epoch 001/002 | tr_loss=3.2773 | val_acc=10.00% | val_bal=11.00% | val_head=3.33% | val_tail=33.33% | 1.10s
+2026-12-04 21:17:07 | INFO | run.stage3a_frozen_msgc_cuda | Epoch 002/002 | tr_loss=3.2443 | val_acc=12.00% | val_bal=15.89% | val_head=6.67% | val_tail=18.52% | 0.25s

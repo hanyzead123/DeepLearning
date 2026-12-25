@@ -1,0 +1,27 @@
+experiment:
+  stage: smoke_test
+  is_smoke_test: true
+  manifest_out: results/aggregated/smoke_manifest.json
+
+dataset:
+  name: cifar10
+  imbalance_ratio: 10.0
+  subset_train_size: 512
+  subset_eval_size: 256
+
+model:
+  name: simple_cnn
+
+training:
+  epochs: 2
+  batch_size: 64
+  checkpoint_freq: 1
+  diag_freq: 1
+
+matrix:
+  datasets:
+    - {name: cifar10, imbalance_ratio: 10.0}
+  models: [simple_cnn]
+  methods: [dense, topk, randomk, randomk_unscaled, topk_ef, randomk_ef, msgc]
+  retention_ratios: [0.1]
+  seeds: [42]

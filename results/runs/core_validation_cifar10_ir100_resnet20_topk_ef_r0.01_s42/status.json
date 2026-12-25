@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "updated_at_utc": "2026-12-04T21:59:34.884470+00:00",
+  "run_id": "core_validation_cifar10_ir100_resnet20_topk_ef_r0.01_s42",
+  "completed_at_utc": "2026-12-04T21:59:34.884083+00:00"
+}

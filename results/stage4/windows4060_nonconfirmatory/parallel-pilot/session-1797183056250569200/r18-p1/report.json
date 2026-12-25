@@ -1,0 +1,17 @@
+{
+  "status": "PASSED",
+  "model": "r18",
+  "jobs": 1,
+  "epochs_per_run": 5,
+  "runs": 4,
+  "cpu_threads": 2,
+  "path": "D:\\Project\\Deep\\results\\stage4\\windows4060_nonconfirmatory\\parallel-pilot\\session-1797183056250569200\\r18-p1",
+  "nonconfirmatory": true,
+  "training_authorized": false,
+  "wall_seconds": 368.5021848000001,
+  "aggregate_epochs_per_hour": 195.38554442784942,
+  "peak_observed_vram_used_mib": 3144.0,
+  "minimum_available_ram_mib": 6010.1953125,
+  "peak_temperature_c": 83.77,
+  "mean_sampled_gpu_util_percent": 83.41011235955057
+}

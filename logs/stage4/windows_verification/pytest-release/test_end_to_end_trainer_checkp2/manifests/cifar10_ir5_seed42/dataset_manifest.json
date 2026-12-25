@@ -1,0 +1,39 @@
+{
+  "manifest_id": "cifar10_ir5_seed42",
+  "manifest_sha256": "1096ed9c0c85af62",
+  "dataset": "cifar10",
+  "num_classes": 10,
+  "imbalance_ratio": 5.0,
+  "is_balanced_control": false,
+  "is_size_matched_balanced_control": false,
+  "balanced_total_size": null,
+  "group_semantics": "frequency_ranked_groups",
+  "n_max": 17,
+  "n_min": 3,
+  "train_size": 81,
+  "val_size": 30,
+  "test_size": 30,
+  "val_per_class": 3,
+  "data_seed": 42,
+  "permute_classes": false,
+  "permute_seed": null,
+  "group_classes": {
+    "head": [
+      0,
+      1,
+      2
+    ],
+    "medium": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "tail": [
+      7,
+      8,
+      9
+    ]
+  },
+  "manifest_dir": "D:/Project/Deep/logs/stage4/windows_verification/pytest-release/test_end_to_end_trainer_checkp2/manifests/cifar10_ir5_seed42"
+}

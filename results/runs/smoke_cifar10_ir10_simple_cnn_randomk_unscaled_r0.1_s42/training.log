@@ -1,0 +1,2 @@
+2026-12-04 20:38:39 | INFO | run.smoke_cifar10_ir10_simple_cnn_randomk_unscaled_r0.1_s42 | Epoch 001/002 | tr_loss=2.2826 | val_acc=9.38% | val_bal=11.30% | val_head=4.35% | val_tail=0.00% | 3.03s
+2026-12-04 20:38:40 | INFO | run.smoke_cifar10_ir10_simple_cnn_randomk_unscaled_r0.1_s42 | Epoch 002/002 | tr_loss=2.1726 | val_acc=15.62% | val_bal=16.89% | val_head=17.22% | val_tail=6.23% | 0.60s

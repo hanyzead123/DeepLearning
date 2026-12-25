@@ -1,0 +1,17 @@
+run_id,stage,method,model,retention_ratio,num_virtual_workers,total_wall_clock_sec,mean_epoch_duration_sec,mean_step_duration_ms,mean_compression_time_ms,mean_extra_compute_time_ms,max_gpu_memory_allocated_mb,max_gpu_memory_reserved_mb
+pilot_cifar10_ir100_resnet20_dense_r1_s42,pilot,dense,resnet20,1.0,1,89.0679,3.7659,27.1607,0.2033,0.0,227.443,290.0
+pilot_cifar10_ir100_resnet20_msgc_r0.01_s42,pilot,msgc,resnet20,0.01,1,112.1049,4.9599,40.6789,1.0932,13.1869,255.11,294.0
+pilot_cifar10_ir100_resnet20_msgc_r0.1_s42,pilot,msgc,resnet20,0.1,1,111.2948,4.9154,40.211,1.0698,13.0284,255.48,294.0
+pilot_cifar10_ir100_resnet20_randomk_r0.1_s42,pilot,randomk,resnet20,0.1,1,91.9667,3.9196,28.7105,0.5889,0.0,222.95,292.0
+pilot_cifar10_ir100_resnet20_topk_ef_r0.01_s42,pilot,topk_ef,resnet20,0.01,1,120.2459,5.1736,37.8357,0.5921,0.0,223.609,292.0
+pilot_cifar10_ir100_resnet20_topk_ef_r0.1_s42,pilot,topk_ef,resnet20,0.1,1,93.1152,3.9656,29.2406,0.4816,0.0,223.979,292.0
+pilot_cifar10_ir100_resnet20_topk_r0.01_s42,pilot,topk,resnet20,0.01,1,89.87,3.8162,27.79,0.4877,0.0,221.609,292.0
+pilot_cifar10_ir100_resnet20_topk_r0.1_s42,pilot,topk,resnet20,0.1,1,91.2216,3.8786,28.3999,0.5105,0.0,221.979,292.0
+pilot_cifar10_ir10_resnet20_dense_r1_s42,pilot,dense,resnet20,1.0,1,137.5935,6.1813,27.0577,0.2014,0.0,228.713,276.0
+pilot_cifar10_ir10_resnet20_msgc_r0.01_s42,pilot,msgc,resnet20,0.01,1,178.4688,8.2631,41.6178,1.0856,13.9236,254.082,280.0
+pilot_cifar10_ir10_resnet20_msgc_r0.1_s42,pilot,msgc,resnet20,0.1,1,175.9471,8.1494,40.8557,1.0817,13.5968,254.452,280.0
+pilot_cifar10_ir10_resnet20_randomk_r0.1_s42,pilot,randomk,resnet20,0.1,1,158.9548,7.206,31.6117,0.6137,0.0,222.95,280.0
+pilot_cifar10_ir10_resnet20_topk_ef_r0.01_s42,pilot,topk_ef,resnet20,0.01,1,143.9332,6.492,29.2317,0.4797,0.0,223.609,280.0
+pilot_cifar10_ir10_resnet20_topk_ef_r0.1_s42,pilot,topk_ef,resnet20,0.1,1,144.2503,6.5134,29.4739,0.5036,0.0,223.979,276.0
+pilot_cifar10_ir10_resnet20_topk_r0.01_s42,pilot,topk,resnet20,0.01,1,162.1705,7.2558,31.6937,0.5457,0.0,222.639,280.0
+pilot_cifar10_ir10_resnet20_topk_r0.1_s42,pilot,topk,resnet20,0.1,1,141.1595,6.3637,28.2864,0.5213,0.0,223.009,280.0

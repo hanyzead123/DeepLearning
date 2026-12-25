@@ -1,0 +1,9 @@
+method,retention_ratio,mean_epoch_duration_sec,max_gpu_memory_allocated_mb,Condition
+dense,1.0,3.7659,227.443,dense (100%)
+msgc,0.01,4.9599,255.11,msgc (1%)
+msgc,0.1,4.9154,255.48,msgc (10%)
+randomk,0.1,3.9196,222.95,randomk (10%)
+topk,0.01,3.8162,221.609,topk (1%)
+topk,0.1,3.8786,221.979,topk (10%)
+topk_ef,0.01,5.1736,223.609,topk_ef (1%)
+topk_ef,0.1,3.9656,223.979,topk_ef (10%)

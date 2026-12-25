@@ -1,0 +1,43 @@
+evaluation:
+  validation_only: false
+experiment:
+  stage: test_resume
+  is_smoke_test: true
+dataset:
+  name: cifar10
+  imbalance_ratio: 5.0
+  val_per_class: 3
+  data_seed: 42
+  data_root: D:\Project\Deep\logs\stage4\windows_verification\pytest-final-20261213_191124\test_end_to_end_trainer_checkp0\raw
+  manifest_root: D:\Project\Deep\logs\stage4\windows_verification\pytest-final-20261213_191124\test_end_to_end_trainer_checkp0\manifests
+  download: false
+model:
+  name: simple_cnn
+  norm_type: batchnorm
+compression:
+  method: msgc
+  retention_ratio: 0.2
+  msgc:
+    alpha: 0.25
+    beta: 0.95
+    use_error_feedback: true
+    norm_mode: l2
+    update_freq: 1
+    variant: score
+training:
+  epochs: 4
+  batch_size: 32
+  eval_batch_size: 32
+  lr: 0.05
+  momentum: 0.9
+  weight_decay: 0.0005
+  seed: 42
+  num_workers: 0
+  device: cpu
+  deterministic: true
+  checkpoint_freq: 2
+  diag_freq: 2
+  diag_sample_steps: 2
+output:
+  results_dir: D:\Project\Deep\logs\stage4\windows_verification\pytest-final-20261213_191124\test_end_to_end_trainer_checkp0\runs
+  checkpoints_dir: D:\Project\Deep\logs\stage4\windows_verification\pytest-final-20261213_191124\test_end_to_end_trainer_checkp0\ckpts

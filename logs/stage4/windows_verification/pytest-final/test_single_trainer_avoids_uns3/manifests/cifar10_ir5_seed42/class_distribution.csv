@@ -1,0 +1,11 @@
+class_id,class_name,rank,train_count,val_count,test_count,group,is_balanced_control,group_semantics
+0,0,0,17,3,20,head,False,frequency_ranked_groups
+1,1,1,14,3,20,head,False,frequency_ranked_groups
+2,2,2,11,3,20,head,False,frequency_ranked_groups
+3,3,3,9,3,20,medium,False,frequency_ranked_groups
+4,4,4,8,3,20,medium,False,frequency_ranked_groups
+5,5,5,6,3,20,medium,False,frequency_ranked_groups
+6,6,6,5,3,20,medium,False,frequency_ranked_groups
+7,7,7,4,3,20,tail,False,frequency_ranked_groups
+8,8,8,4,3,20,tail,False,frequency_ranked_groups
+9,9,9,3,3,20,tail,False,frequency_ranked_groups

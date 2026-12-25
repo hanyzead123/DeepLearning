@@ -1,0 +1,17 @@
+run_id,stage,method,model,retention_ratio,num_virtual_workers,gradient_dim,selected_count,actual_nonzero_count,sparsity,value_representation,index_representation,metadata_bytes,dense_reference_bytes,estimated_transmitted_bytes,estimated_compression_factor,metric_scope
+pilot_cifar10_ir100_resnet20_dense_r1_s42,pilot,dense,resnet20,1.0,1,269722,269722,269722,0.0,float32,none (dense),0,1078888,1078888,1.0,estimated_communication_payload
+pilot_cifar10_ir100_resnet20_msgc_r0.01_s42,pilot,msgc,resnet20,0.009999184345363003,1,269722,2697,2697,0.990000815654637,float32,uint32,16,1078888,21592,49.967024824008895,estimated_communication_payload
+pilot_cifar10_ir100_resnet20_msgc_r0.1_s42,pilot,msgc,resnet20,0.09999925849578455,1,269722,26972,26972,0.9000007415042155,float32,uint32,16,1078888,215792,4.999666345369615,estimated_communication_payload
+pilot_cifar10_ir100_resnet20_randomk_r0.1_s42,pilot,randomk,resnet20,0.09999925849578455,1,269722,26972,7006,0.9000007415042155,float32,uint32,16,1078888,215792,4.999666345369615,estimated_communication_payload
+pilot_cifar10_ir100_resnet20_topk_ef_r0.01_s42,pilot,topk_ef,resnet20,0.009999184345363003,1,269722,2697,2697,0.990000815654637,float32,uint32,16,1078888,21592,49.967024824008895,estimated_communication_payload
+pilot_cifar10_ir100_resnet20_topk_ef_r0.1_s42,pilot,topk_ef,resnet20,0.09999925849578455,1,269722,26972,26972,0.9000007415042155,float32,uint32,16,1078888,215792,4.999666345369615,estimated_communication_payload
+pilot_cifar10_ir100_resnet20_topk_r0.01_s42,pilot,topk,resnet20,0.009999184345363003,1,269722,2697,2697,0.990000815654637,float32,uint32,16,1078888,21592,49.967024824008895,estimated_communication_payload
+pilot_cifar10_ir100_resnet20_topk_r0.1_s42,pilot,topk,resnet20,0.09999925849578455,1,269722,26972,26972,0.9000007415042155,float32,uint32,16,1078888,215792,4.999666345369615,estimated_communication_payload
+pilot_cifar10_ir10_resnet20_dense_r1_s42,pilot,dense,resnet20,1.0,1,269722,269722,269722,0.0,float32,none (dense),0,1078888,1078888,1.0,estimated_communication_payload
+pilot_cifar10_ir10_resnet20_msgc_r0.01_s42,pilot,msgc,resnet20,0.009999184345363003,1,269722,2697,2697,0.990000815654637,float32,uint32,16,1078888,21592,49.967024824008895,estimated_communication_payload
+pilot_cifar10_ir10_resnet20_msgc_r0.1_s42,pilot,msgc,resnet20,0.09999925849578455,1,269722,26972,26972,0.9000007415042155,float32,uint32,16,1078888,215792,4.999666345369615,estimated_communication_payload
+pilot_cifar10_ir10_resnet20_randomk_r0.1_s42,pilot,randomk,resnet20,0.09999925849578455,1,269722,26972,2,0.9000007415042155,float32,uint32,16,1078888,215792,4.999666345369615,estimated_communication_payload
+pilot_cifar10_ir10_resnet20_topk_ef_r0.01_s42,pilot,topk_ef,resnet20,0.009999184345363003,1,269722,2697,2697,0.990000815654637,float32,uint32,16,1078888,21592,49.967024824008895,estimated_communication_payload
+pilot_cifar10_ir10_resnet20_topk_ef_r0.1_s42,pilot,topk_ef,resnet20,0.09999925849578455,1,269722,26972,26972,0.9000007415042155,float32,uint32,16,1078888,215792,4.999666345369615,estimated_communication_payload
+pilot_cifar10_ir10_resnet20_topk_r0.01_s42,pilot,topk,resnet20,0.009999184345363003,1,269722,2697,2697,0.990000815654637,float32,uint32,16,1078888,21592,49.967024824008895,estimated_communication_payload
+pilot_cifar10_ir10_resnet20_topk_r0.1_s42,pilot,topk,resnet20,0.09999925849578455,1,269722,26972,26972,0.9000007415042155,float32,uint32,16,1078888,215792,4.999666345369615,estimated_communication_payload

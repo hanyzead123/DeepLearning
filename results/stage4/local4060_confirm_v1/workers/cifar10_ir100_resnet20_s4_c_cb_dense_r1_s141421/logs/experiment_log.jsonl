@@ -1,0 +1,2 @@
+{"timestamp_utc": "2026-12-14T10:06:52.531333+00:00", "event": "run_started", "run_id": "cifar10_ir100_resnet20_s4_c_cb_dense_r1_s141421", "seed": 141421}
+{"timestamp_utc": "2026-12-14T10:14:08.164088+00:00", "event": "run_completed", "run_id": "cifar10_ir100_resnet20_s4_c_cb_dense_r1_s141421", "val_overall_acc": 0.6122, "val_tail_acc": 0.42}

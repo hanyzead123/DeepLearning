@@ -1,0 +1,2 @@
+{"timestamp_utc": "2026-12-13T17:40:18.760925+00:00", "event": "run_started", "run_id": "NONCONFIRM_PARALLEL_cifar10_ir100_resnet18_s4_h_msgc_r0.01_s314159", "seed": 314159}
+{"timestamp_utc": "2026-12-13T17:42:40.017885+00:00", "event": "run_interrupted", "run_id": "NONCONFIRM_PARALLEL_cifar10_ir100_resnet18_s4_h_msgc_r0.01_s314159"}

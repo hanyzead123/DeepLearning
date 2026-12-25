@@ -1,0 +1,10 @@
+run_id,reference_baseline_id,delta_overall_accuracy_pp,delta_balanced_accuracy_pp,delta_macro_f1_pp,delta_worst_class_accuracy_pp,delta_head_accuracy_pp,delta_medium_accuracy_pp,delta_tail_accuracy_pp
+stage3f_final_msgc_cifar10_ir100_resnet20_msgc_periodic5_r0.01_s123,stage3f_final_msgc_cifar10_ir100_resnet20_topk_ef_matched_r0.01_s123,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+stage3f_final_msgc_cifar10_ir100_resnet20_msgc_periodic5_r0.01_s2026,stage3f_final_msgc_cifar10_ir100_resnet20_topk_ef_matched_r0.01_s2026,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+stage3f_final_msgc_cifar10_ir100_resnet20_msgc_periodic5_r0.01_s42,stage3f_final_msgc_cifar10_ir100_resnet20_topk_ef_matched_r0.01_s42,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+stage3f_final_msgc_cifar10_ir100_resnet20_msgc_shuffled_r0.01_s123,stage3f_final_msgc_cifar10_ir100_resnet20_topk_ef_matched_r0.01_s123,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+stage3f_final_msgc_cifar10_ir100_resnet20_msgc_shuffled_r0.01_s2026,stage3f_final_msgc_cifar10_ir100_resnet20_topk_ef_matched_r0.01_s2026,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+stage3f_final_msgc_cifar10_ir100_resnet20_msgc_shuffled_r0.01_s42,stage3f_final_msgc_cifar10_ir100_resnet20_topk_ef_matched_r0.01_s42,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+stage3f_final_msgc_cifar10_ir100_resnet20_msgc_standard_r0.01_s123,stage3f_final_msgc_cifar10_ir100_resnet20_topk_ef_matched_r0.01_s123,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+stage3f_final_msgc_cifar10_ir100_resnet20_msgc_standard_r0.01_s2026,stage3f_final_msgc_cifar10_ir100_resnet20_topk_ef_matched_r0.01_s2026,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+stage3f_final_msgc_cifar10_ir100_resnet20_msgc_standard_r0.01_s42,stage3f_final_msgc_cifar10_ir100_resnet20_topk_ef_matched_r0.01_s42,0.0,0.0,0.0,0.0,0.0,0.0,0.0

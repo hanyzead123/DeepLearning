@@ -1,0 +1,3 @@
+2026-12-05 02:19:36 | INFO | run.stage3b_profile_dense_w2_repeat2 | Epoch 001/003 | tr_loss=1.7322 | val_acc=26.66% | val_bal=26.66% | val_head=69.33% | val_tail=0.00% | 15.66s
+2026-12-05 02:20:02 | INFO | run.stage3b_profile_dense_w2_repeat2 | Epoch 002/003 | tr_loss=1.4219 | val_acc=32.58% | val_bal=32.58% | val_head=66.00% | val_tail=11.13% | 16.75s
+2026-12-05 02:20:27 | INFO | run.stage3b_profile_dense_w2_repeat2 | Epoch 003/003 | tr_loss=1.2747 | val_acc=34.90% | val_bal=34.90% | val_head=74.13% | val_tail=12.20% | 15.47s

@@ -1,0 +1,9 @@
+{
+  "run_id": "cifar100_ir100_resnet20_s4_g_msgc_r0.01_s173205",
+  "returncode": 0,
+  "started": 1797278515.9587688,
+  "ended": 1797279042.5370982,
+  "pid": 9688,
+  "interrupted": false,
+  "stop_requested": false
+}

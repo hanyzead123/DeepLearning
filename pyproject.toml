@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minority-gradient-compression"
+version = "0.1.0"
+description = "Empirical study of gradient compression under class imbalance and Minority-Sensitive Gradient Compression (MSGC)."
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+license = {text = "MIT"}
+dependencies = [
+    "numpy>=2.0.0",
+    "pandas>=2.2.0",
+    "scikit-learn>=1.6.0",
+    "scipy>=1.14.0",
+    "matplotlib>=3.9.0",
+    "seaborn>=0.13.2",
+    "pyyaml>=6.0.2",
+    "pillow>=11.0.0",
+    "tqdm>=4.66.0",
+    "psutil>=6.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v"

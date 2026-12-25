@@ -1,0 +1,32 @@
+{
+  "status": "PASSED",
+  "validated_runs": 145,
+  "gradient_epoch_records": 1595,
+  "core_runs": 35,
+  "core_methods": 7,
+  "seeds_per_method": 5,
+  "layer_records": 8615,
+  "paired_alignment_contrasts": 25,
+  "exploratory_associations": 56,
+  "class_specific_coordinate_counts_available": false,
+  "layerwise_retention_temporal_scope": "saved snapshot; not established as epoch average",
+  "test_evaluation_performed": false,
+  "limitations": [
+    "Fixed balanced evaluation-mode gradient probes.",
+    "Equal weighting of 11 diagnostic epochs per run.",
+    "Parameter-tensor retention, not class-specific counts.",
+    "Within-method associations based on five seeds.",
+    "Associations are exploratory and non-causal.",
+    "Confidence intervals are marginal, not multiplicity adjusted."
+  ],
+  "output_tables": [
+    "supplementary_gradient_seed_means.csv",
+    "supplementary_alignment_means.csv",
+    "supplementary_alignment_contrasts.csv",
+    "supplementary_layer_seed_metrics.csv",
+    "supplementary_layer_summary.csv",
+    "supplementary_coordinate_budgets.csv",
+    "supplementary_coordinate_budget_summary.csv",
+    "supplementary_gradient_accuracy_associations.csv"
+  ]
+}

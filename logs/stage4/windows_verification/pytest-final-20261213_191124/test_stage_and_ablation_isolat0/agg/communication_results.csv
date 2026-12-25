@@ -1,0 +1,9 @@
+run_id,stage,method,model,retention_ratio,num_virtual_workers,estimated_transmitted_bytes,cumulative_estimated_bytes,dense_reference_bytes,estimated_compression_factor
+abl_freq5,ablation,msgc,resnet20,0.01,1,21592,100000,1078888,49.97
+abl_l1,ablation,msgc,resnet20,0.01,1,21592,100000,1078888,49.97
+abl_l2,ablation,msgc,resnet20,0.01,1,21592,100000,1078888,49.97
+core_dense,core,dense,resnet20,1.0,1,1078888,100000,1078888,1.0
+core_topk,core,topk,resnet20,0.01,1,21592,100000,1078888,49.97
+core_topk_perm,core,topk,resnet20,0.01,1,21592,100000,1078888,49.97
+pilot_dense,pilot,dense,resnet20,1.0,1,1078888,100000,1078888,1.0
+pilot_topk,pilot,topk,resnet20,0.01,1,21592,100000,1078888,49.97

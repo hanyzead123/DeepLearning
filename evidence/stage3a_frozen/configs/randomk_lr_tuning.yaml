@@ -1,0 +1,34 @@
+experiment:
+  stage: lr_tuning
+  is_smoke_test: false
+  manifest_out: D:\Deep\results\aggregated\randomk_lr_tuning_manifest.json
+evaluation:
+  validation_only: true
+  selection_rule: highest_best_validation_balanced_accuracy_then_lower_lr
+training:
+  epochs: 20
+  batch_size: 128
+  checkpoint_freq: 10
+  diag_freq: 10
+matrix:
+  datasets:
+  - name: cifar10
+    imbalance_ratio: 10.0
+    data_seed: 42
+  models:
+  - resnet20
+  methods:
+  - randomk
+  - randomk_unscaled
+  - randomk_ef
+  - topk_ef
+  retention_ratios:
+  - 0.1
+  - 0.01
+  lrs:
+  - 0.1
+  - 0.03
+  - 0.01
+  - 0.003
+  seeds:
+  - 42

@@ -1,0 +1,5 @@
+2026-12-13 19:31:41 | INFO | run.NONCONFIRM_PARALLEL_cifar10_ir100_resnet20_s4_b_msgc_score_r0.01_s314159 | Epoch 001/005 | tr_loss=1.7378 | val_acc=18.70% | val_bal=18.70% | val_head=62.33% | val_tail=0.00% | 3.87s
+2026-12-13 19:31:45 | INFO | run.NONCONFIRM_PARALLEL_cifar10_ir100_resnet20_s4_b_msgc_score_r0.01_s314159 | Epoch 002/005 | tr_loss=1.2857 | val_acc=21.74% | val_bal=21.74% | val_head=72.47% | val_tail=0.00% | 3.27s
+2026-12-13 19:31:48 | INFO | run.NONCONFIRM_PARALLEL_cifar10_ir100_resnet20_s4_b_msgc_score_r0.01_s314159 | Epoch 003/005 | tr_loss=1.1581 | val_acc=22.32% | val_bal=22.32% | val_head=68.40% | val_tail=0.00% | 3.30s
+2026-12-13 19:31:52 | INFO | run.NONCONFIRM_PARALLEL_cifar10_ir100_resnet20_s4_b_msgc_score_r0.01_s314159 | Epoch 004/005 | tr_loss=1.0931 | val_acc=23.22% | val_bal=23.22% | val_head=64.13% | val_tail=0.00% | 3.30s
+2026-12-13 19:31:56 | INFO | run.NONCONFIRM_PARALLEL_cifar10_ir100_resnet20_s4_b_msgc_score_r0.01_s314159 | Epoch 005/005 | tr_loss=1.0513 | val_acc=25.26% | val_bal=25.26% | val_head=74.00% | val_tail=0.00% | 3.55s

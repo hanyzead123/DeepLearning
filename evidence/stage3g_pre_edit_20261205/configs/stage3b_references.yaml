@@ -1,0 +1,15 @@
+# UNTESTED. 2 Dense + 4 Top-K+EF + 4 MSGC alpha=.25 + 4 alpha=0 = 14 references.
+experiment: {stage: stage3b_validation, is_smoke_test: false, manifest_out: results/stage3b/manifests/references.json}
+evaluation: {validation_only: true}
+dataset: {download: false}
+training: {epochs: 100, batch_size: 128, lr: 0.1, num_workers: 0, pin_memory: true, non_blocking: true, sync_subtimers: false, deterministic: true}
+output: {results_dir: results/stage3b/runs, checkpoints_dir: checkpoints/stage3b}
+matrix:
+  datasets: [{name: cifar10, imbalance_ratio: 10.0}, {name: cifar10, imbalance_ratio: 100.0}]
+  models: [resnet20]
+  methods: [dense, topk_ef, msgc]
+  retention_ratios: [0.01, 0.1]
+  seeds: [42]
+runs:
+  - {dataset: {name: cifar10, imbalance_ratio: 10.0}, model: resnet20, methods: [msgc], retention_ratios: [0.01, 0.1], seeds: [42], msgc: {alpha: 0.0}, tag: 'msgc_a0_r{ret:g}'}
+  - {dataset: {name: cifar10, imbalance_ratio: 100.0}, model: resnet20, methods: [msgc], retention_ratios: [0.01, 0.1], seeds: [42], msgc: {alpha: 0.0}, tag: 'msgc_a0_r{ret:g}'}

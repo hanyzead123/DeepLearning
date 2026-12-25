@@ -1,0 +1,1203 @@
+{
+  "status": "SMOKE_PASSED",
+  "binding": {
+    "profile": "windows4060-v1",
+    "host": "LAPTOP-9GEV11UU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "executable": "D:\\Project\\Deep\\.venv\\Scripts\\python.exe",
+    "torch": "2.14.1+cu126",
+    "cuda": "12.6",
+    "cudnn": 91002,
+    "gpu_uuid": "GPU-62dea8e3-0b1e-758e-0e54-30f7b1a42f43",
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "driver": "621.47",
+    "gpu_memory_mib": "8188",
+    "environment_freeze_sha256": "2ee26e187b365f3501678cfa92801bc3fe839c0ffdba373a3c84ea4c6f371421"
+  },
+  "environment_sha256": "a9e4d0592f490432af29444507f247311f014f081a0f61d87fd83854fce637ad",
+  "gpu": [
+    "0",
+    "GPU-62dea8e3-0b1e-758e-0e54-30f7b1a42f43",
+    "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "621.47",
+    "8188",
+    "7956",
+    "0",
+    "44.15",
+    "14.60",
+    "[N/A]"
+  ],
+  "windows_package_manifest_sha256": "06dc825d1a276daafa4fd3c616f13498be5ac49c52c269899d228f0f2a83d91f",
+  "threads": 1,
+  "full_epoch": true,
+  "run_ids": [
+    "NONCONFIRM_cifar10_ir100_resnet18_s4_h_msgc_r0.01_s314159",
+    "NONCONFIRM_cifar10_ir100_resnet18_s4_h_dense_r1_s314159",
+    "NONCONFIRM_cifar10_ir100_resnet18_s4_h_topk_ef_r0.01_s314159",
+    "NONCONFIRM_cifar10_ir100_resnet18_s4_h_topk_r0.01_s314159",
+    "NONCONFIRM_cifar100_ir100_resnet20_s4_g_msgc_r0.01_s314159",
+    "NONCONFIRM_cifar10_ir100_perm101_resnet20_s4_f_msgc_r0.01_s314159",
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_b_msgc_periodic5_r0.01_s314159",
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_b_msgc_score_r0.01_s314159",
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_b_msgc_shuffle_r0.01_s314159",
+    "NONCONFIRM_cifar100_ir100_resnet20_s4_g_dense_r1_s314159",
+    "NONCONFIRM_cifar100_ir100_resnet20_s4_g_topk_ef_r0.01_s314159",
+    "NONCONFIRM_cifar100_ir100_resnet20_s4_g_topk_r0.01_s314159",
+    "NONCONFIRM_cifar10_ir100_perm101_resnet20_s4_f_dense_r1_s314159",
+    "NONCONFIRM_cifar10_ir100_perm101_resnet20_s4_f_topk_ef_r0.01_s314159",
+    "NONCONFIRM_cifar10_ir100_perm101_resnet20_s4_f_topk_r0.01_s314159",
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_a_dense_r1_s314159",
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_a_topk_ef_r0.01_s314159",
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_a_topk_r0.01_s314159",
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_b_randomk_unscaled_r0.01_s314159",
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_c_cb_dense_r1_s314159",
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_c_cb_topk_ef_r0.01_s314159",
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_e_topk_ef_r0.1_s314159",
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_e_topk_r0.1_s314159",
+    "NONCONFIRM_cifar10_ir10_resnet20_s4_d_dense_r1_s314159",
+    "NONCONFIRM_cifar10_ir10_resnet20_s4_d_topk_ef_r0.01_s314159",
+    "NONCONFIRM_cifar10_ir10_resnet20_s4_d_topk_r0.01_s314159",
+    "NONCONFIRM_cifar10_ir1_n11165_resnet20_s4_a_bal_dense_r1_s314159",
+    "NONCONFIRM_cifar10_ir1_n11165_resnet20_s4_a_bal_topk_ef_r0.01_s314159",
+    "NONCONFIRM_cifar10_ir1_n11165_resnet20_s4_a_bal_topk_r0.01_s314159"
+  ],
+  "nonconfirmatory": true,
+  "started": 1797180059.9182024,
+  "approval": null,
+  "ended": 1797180270.905113,
+  "measurements": {
+    "NONCONFIRM_cifar10_ir100_resnet18_s4_h_msgc_r0.01_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 23.8389,
+        "maximum": 23.8389,
+        "mean": 23.8389
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 1788.568,
+        "maximum": 1788.568,
+        "mean": 1788.568
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 2744.0,
+        "maximum": 2744.0,
+        "mean": 2744.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 19,
+        "minimum": 0.0,
+        "maximum": 99.0,
+        "mean": 57.473684210526315
+      },
+      "temperature_c": {
+        "samples": 19,
+        "minimum": 42.52,
+        "maximum": 68.76,
+        "mean": 56.864210526315794
+      },
+      "power_w": {
+        "samples": 19,
+        "minimum": 11.51,
+        "maximum": 91.62,
+        "mean": 60.731578947368426
+      },
+      "training_epochs_per_hour": 151.01367932245196
+    },
+    "NONCONFIRM_cifar10_ir100_resnet18_s4_h_dense_r1_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 13.7388,
+        "maximum": 13.7388,
+        "mean": 13.7388
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 1827.239,
+        "maximum": 1827.239,
+        "mean": 1827.239
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 2166.0,
+        "maximum": 2166.0,
+        "mean": 2166.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 13,
+        "minimum": 0.0,
+        "maximum": 100.0,
+        "mean": 53.92307692307692
+      },
+      "temperature_c": {
+        "samples": 13,
+        "minimum": 53.19,
+        "maximum": 70.48,
+        "mean": 62.26615384615385
+      },
+      "power_w": {
+        "samples": 13,
+        "minimum": 12.01,
+        "maximum": 100.16,
+        "mean": 62.08615384615385
+      },
+      "training_epochs_per_hour": 262.0316184819635
+    },
+    "NONCONFIRM_cifar10_ir100_resnet18_s4_h_topk_ef_r0.01_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 14.1031,
+        "maximum": 14.1031,
+        "mean": 14.1031
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 1700.067,
+        "maximum": 1700.067,
+        "mean": 1700.067
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 2168.0,
+        "maximum": 2168.0,
+        "mean": 2168.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 13,
+        "minimum": 0.0,
+        "maximum": 100.0,
+        "mean": 62.23076923076923
+      },
+      "temperature_c": {
+        "samples": 13,
+        "minimum": 54.39,
+        "maximum": 70.94,
+        "mean": 64.8876923076923
+      },
+      "power_w": {
+        "samples": 13,
+        "minimum": 11.29,
+        "maximum": 88.41,
+        "mean": 62.16692307692308
+      },
+      "training_epochs_per_hour": 255.26302727769072
+    },
+    "NONCONFIRM_cifar10_ir100_resnet18_s4_h_topk_r0.01_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 13.8454,
+        "maximum": 13.8454,
+        "mean": 13.8454
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 1657.819,
+        "maximum": 1657.819,
+        "mean": 1657.819
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 2168.0,
+        "maximum": 2168.0,
+        "mean": 2168.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 13,
+        "minimum": 0.0,
+        "maximum": 100.0,
+        "mean": 61.15384615384615
+      },
+      "temperature_c": {
+        "samples": 13,
+        "minimum": 55.14,
+        "maximum": 71.52,
+        "mean": 65.19692307692307
+      },
+      "power_w": {
+        "samples": 13,
+        "minimum": 12.03,
+        "maximum": 94.44,
+        "mean": 65.62692307692308
+      },
+      "training_epochs_per_hour": 260.01415632628886
+    },
+    "NONCONFIRM_cifar100_ir100_resnet20_s4_g_msgc_r0.01_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 3.843,
+        "maximum": 3.843,
+        "mean": 3.843
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 314.314,
+        "maximum": 314.314,
+        "mean": 314.314
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 362.0,
+        "maximum": 362.0,
+        "mean": 362.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 7,
+        "minimum": 0.0,
+        "maximum": 72.0,
+        "mean": 22.857142857142858
+      },
+      "temperature_c": {
+        "samples": 7,
+        "minimum": 56.2,
+        "maximum": 65.26,
+        "mean": 59.332857142857144
+      },
+      "power_w": {
+        "samples": 7,
+        "minimum": 12.26,
+        "maximum": 68.36,
+        "mean": 35.60142857142857
+      },
+      "training_epochs_per_hour": 936.768149882904
+    },
+    "NONCONFIRM_cifar10_ir100_perm101_resnet20_s4_f_msgc_r0.01_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 4.0521,
+        "maximum": 4.0521,
+        "mean": 4.0521
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 304.854,
+        "maximum": 304.854,
+        "mean": 304.854
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 364.0,
+        "maximum": 364.0,
+        "mean": 364.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 7,
+        "minimum": 0.0,
+        "maximum": 69.0,
+        "mean": 24.714285714285715
+      },
+      "temperature_c": {
+        "samples": 7,
+        "minimum": 54.77,
+        "maximum": 63.66,
+        "mean": 58.465714285714284
+      },
+      "power_w": {
+        "samples": 7,
+        "minimum": 12.17,
+        "maximum": 65.77,
+        "mean": 34.41857142857143
+      },
+      "training_epochs_per_hour": 888.4282224031983
+    },
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_b_msgc_periodic5_r0.01_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 3.1834,
+        "maximum": 3.1834,
+        "mean": 3.1834
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 304.795,
+        "maximum": 304.795,
+        "mean": 304.795
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 360.0,
+        "maximum": 360.0,
+        "mean": 360.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 6,
+        "minimum": 0.0,
+        "maximum": 77.0,
+        "mean": 23.833333333333332
+      },
+      "temperature_c": {
+        "samples": 6,
+        "minimum": 53.9,
+        "maximum": 63.05,
+        "mean": 57.718333333333334
+      },
+      "power_w": {
+        "samples": 6,
+        "minimum": 12.26,
+        "maximum": 62.72,
+        "mean": 29.956666666666667
+      },
+      "training_epochs_per_hour": 1130.8663692906955
+    },
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_b_msgc_score_r0.01_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 4.0276,
+        "maximum": 4.0276,
+        "mean": 4.0276
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 304.854,
+        "maximum": 304.854,
+        "mean": 304.854
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 364.0,
+        "maximum": 364.0,
+        "mean": 364.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 7,
+        "minimum": 0.0,
+        "maximum": 67.0,
+        "mean": 23.571428571428573
+      },
+      "temperature_c": {
+        "samples": 7,
+        "minimum": 53.21,
+        "maximum": 62.62,
+        "mean": 57.11857142857143
+      },
+      "power_w": {
+        "samples": 7,
+        "minimum": 12.1,
+        "maximum": 65.42,
+        "mean": 32.05142857142857
+      },
+      "training_epochs_per_hour": 893.8325553679612
+    },
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_b_msgc_shuffle_r0.01_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 4.0639,
+        "maximum": 4.0639,
+        "mean": 4.0639
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 307.883,
+        "maximum": 307.883,
+        "mean": 307.883
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 364.0,
+        "maximum": 364.0,
+        "mean": 364.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 7,
+        "minimum": 0.0,
+        "maximum": 64.0,
+        "mean": 23.571428571428573
+      },
+      "temperature_c": {
+        "samples": 7,
+        "minimum": 53.13,
+        "maximum": 63.54,
+        "mean": 57.348571428571425
+      },
+      "power_w": {
+        "samples": 7,
+        "minimum": 11.82,
+        "maximum": 63.98,
+        "mean": 32.05428571428571
+      },
+      "training_epochs_per_hour": 885.8485691084918
+    },
+    "NONCONFIRM_cifar100_ir100_resnet20_s4_g_dense_r1_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 2.6681,
+        "maximum": 2.6681,
+        "mean": 2.6681
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 312.732,
+        "maximum": 312.732,
+        "mean": 312.732
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 362.0,
+        "maximum": 362.0,
+        "mean": 362.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 6,
+        "minimum": 0.0,
+        "maximum": 56.0,
+        "mean": 13.0
+      },
+      "temperature_c": {
+        "samples": 6,
+        "minimum": 53.1,
+        "maximum": 60.76,
+        "mean": 55.995000000000005
+      },
+      "power_w": {
+        "samples": 6,
+        "minimum": 11.78,
+        "maximum": 48.84,
+        "mean": 23.098333333333333
+      },
+      "training_epochs_per_hour": 1349.2747648139125
+    },
+    "NONCONFIRM_cifar100_ir100_resnet20_s4_g_topk_ef_r0.01_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 2.6823,
+        "maximum": 2.6823,
+        "mean": 2.6823
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 308.57,
+        "maximum": 308.57,
+        "mean": 308.57
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 362.0,
+        "maximum": 362.0,
+        "mean": 362.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 6,
+        "minimum": 0.0,
+        "maximum": 69.0,
+        "mean": 15.666666666666666
+      },
+      "temperature_c": {
+        "samples": 6,
+        "minimum": 52.87,
+        "maximum": 61.68,
+        "mean": 55.949999999999996
+      },
+      "power_w": {
+        "samples": 6,
+        "minimum": 11.97,
+        "maximum": 62.97,
+        "mean": 26.978333333333335
+      },
+      "training_epochs_per_hour": 1342.1317526003802
+    },
+    "NONCONFIRM_cifar100_ir100_resnet20_s4_g_topk_r0.01_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 2.7496,
+        "maximum": 2.7496,
+        "mean": 2.7496
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 308.58,
+        "maximum": 308.58,
+        "mean": 308.58
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 324.0,
+        "maximum": 324.0,
+        "mean": 324.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 6,
+        "minimum": 0.0,
+        "maximum": 67.0,
+        "mean": 17.166666666666668
+      },
+      "temperature_c": {
+        "samples": 6,
+        "minimum": 52.73,
+        "maximum": 61.05,
+        "mean": 55.849999999999994
+      },
+      "power_w": {
+        "samples": 6,
+        "minimum": 11.77,
+        "maximum": 57.95,
+        "mean": 26.858333333333334
+      },
+      "training_epochs_per_hour": 1309.2813500145476
+    },
+    "NONCONFIRM_cifar10_ir100_perm101_resnet20_s4_f_dense_r1_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 2.9021,
+        "maximum": 2.9021,
+        "mean": 2.9021
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 298.395,
+        "maximum": 298.395,
+        "mean": 298.395
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 360.0,
+        "maximum": 360.0,
+        "mean": 360.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 6,
+        "minimum": 0.0,
+        "maximum": 59.0,
+        "mean": 19.166666666666668
+      },
+      "temperature_c": {
+        "samples": 6,
+        "minimum": 52.64,
+        "maximum": 60.93,
+        "mean": 55.44333333333333
+      },
+      "power_w": {
+        "samples": 6,
+        "minimum": 12.11,
+        "maximum": 59.31,
+        "mean": 29.97
+      },
+      "training_epochs_per_hour": 1240.481030977568
+    },
+    "NONCONFIRM_cifar10_ir100_perm101_resnet20_s4_f_topk_ef_r0.01_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 2.9354,
+        "maximum": 2.9354,
+        "mean": 2.9354
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 297.276,
+        "maximum": 297.276,
+        "mean": 297.276
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 324.0,
+        "maximum": 324.0,
+        "mean": 324.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 6,
+        "minimum": 0.0,
+        "maximum": 69.0,
+        "mean": 18.333333333333332
+      },
+      "temperature_c": {
+        "samples": 6,
+        "minimum": 52.44,
+        "maximum": 60.73,
+        "mean": 55.43666666666667
+      },
+      "power_w": {
+        "samples": 6,
+        "minimum": 11.95,
+        "maximum": 58.55,
+        "mean": 28.786666666666665
+      },
+      "training_epochs_per_hour": 1226.408666621244
+    },
+    "NONCONFIRM_cifar10_ir100_perm101_resnet20_s4_f_topk_r0.01_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 3.0896,
+        "maximum": 3.0896,
+        "mean": 3.0896
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 295.276,
+        "maximum": 295.276,
+        "mean": 295.276
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 324.0,
+        "maximum": 324.0,
+        "mean": 324.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 6,
+        "minimum": 0.0,
+        "maximum": 59.0,
+        "mean": 18.0
+      },
+      "temperature_c": {
+        "samples": 6,
+        "minimum": 52.55,
+        "maximum": 60.56,
+        "mean": 55.44166666666666
+      },
+      "power_w": {
+        "samples": 6,
+        "minimum": 11.91,
+        "maximum": 59.65,
+        "mean": 26.888333333333335
+      },
+      "training_epochs_per_hour": 1165.1993785603315
+    },
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_a_dense_r1_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 5.0935,
+        "maximum": 5.0935,
+        "mean": 5.0935
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 298.395,
+        "maximum": 298.395,
+        "mean": 298.395
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 360.0,
+        "maximum": 360.0,
+        "mean": 360.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 8,
+        "minimum": 0.0,
+        "maximum": 35.0,
+        "mean": 13.625
+      },
+      "temperature_c": {
+        "samples": 8,
+        "minimum": 52.53,
+        "maximum": 56.23,
+        "mean": 54.5925
+      },
+      "power_w": {
+        "samples": 8,
+        "minimum": 11.98,
+        "maximum": 36.95,
+        "mean": 21.945
+      },
+      "training_epochs_per_hour": 706.7831550014726
+    },
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_a_topk_ef_r0.01_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 5.4483,
+        "maximum": 5.4483,
+        "mean": 5.4483
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 297.276,
+        "maximum": 297.276,
+        "mean": 297.276
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 324.0,
+        "maximum": 324.0,
+        "mean": 324.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 10,
+        "minimum": 0.0,
+        "maximum": 32.0,
+        "mean": 8.1
+      },
+      "temperature_c": {
+        "samples": 10,
+        "minimum": 52.73,
+        "maximum": 56.91,
+        "mean": 54.330999999999996
+      },
+      "power_w": {
+        "samples": 10,
+        "minimum": 11.84,
+        "maximum": 39.07,
+        "mean": 20.823
+      },
+      "training_epochs_per_hour": 660.7565662683774
+    },
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_a_topk_r0.01_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 5.3825,
+        "maximum": 5.3825,
+        "mean": 5.3825
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 295.276,
+        "maximum": 295.276,
+        "mean": 295.276
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 324.0,
+        "maximum": 324.0,
+        "mean": 324.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 8,
+        "minimum": 0.0,
+        "maximum": 47.0,
+        "mean": 17.125
+      },
+      "temperature_c": {
+        "samples": 8,
+        "minimum": 52.7,
+        "maximum": 59.7,
+        "mean": 55.2125
+      },
+      "power_w": {
+        "samples": 8,
+        "minimum": 12.04,
+        "maximum": 39.1,
+        "mean": 24.313750000000002
+      },
+      "training_epochs_per_hour": 668.8341848583372
+    },
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_b_randomk_unscaled_r0.01_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 3.7993,
+        "maximum": 3.7993,
+        "mean": 3.7993
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 296.247,
+        "maximum": 296.247,
+        "mean": 296.247
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 324.0,
+        "maximum": 324.0,
+        "mean": 324.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 7,
+        "minimum": 0.0,
+        "maximum": 36.0,
+        "mean": 10.0
+      },
+      "temperature_c": {
+        "samples": 7,
+        "minimum": 52.18,
+        "maximum": 59.55,
+        "mean": 54.18142857142857
+      },
+      "power_w": {
+        "samples": 7,
+        "minimum": 11.45,
+        "maximum": 590.01,
+        "mean": 185.3857142857143
+      },
+      "training_epochs_per_hour": 947.542968441555
+    },
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_c_cb_dense_r1_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 2.8776,
+        "maximum": 2.8776,
+        "mean": 2.8776
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 298.395,
+        "maximum": 298.395,
+        "mean": 298.395
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 360.0,
+        "maximum": 360.0,
+        "mean": 360.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 6,
+        "minimum": 0.0,
+        "maximum": 59.0,
+        "mean": 15.5
+      },
+      "temperature_c": {
+        "samples": 6,
+        "minimum": 52.84,
+        "maximum": 59.79,
+        "mean": 55.458333333333336
+      },
+      "power_w": {
+        "samples": 6,
+        "minimum": 11.79,
+        "maximum": 61.29,
+        "mean": 27.343333333333334
+      },
+      "training_epochs_per_hour": 1251.0425354462052
+    },
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_c_cb_topk_ef_r0.01_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 2.9481,
+        "maximum": 2.9481,
+        "mean": 2.9481
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 297.276,
+        "maximum": 297.276,
+        "mean": 297.276
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 324.0,
+        "maximum": 324.0,
+        "mean": 324.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 6,
+        "minimum": 0.0,
+        "maximum": 59.0,
+        "mean": 16.666666666666668
+      },
+      "temperature_c": {
+        "samples": 6,
+        "minimum": 53.02,
+        "maximum": 60.5,
+        "mean": 55.85333333333333
+      },
+      "power_w": {
+        "samples": 6,
+        "minimum": 12.0,
+        "maximum": 56.41,
+        "mean": 27.745
+      },
+      "training_epochs_per_hour": 1221.1254706421084
+    },
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_e_topk_ef_r0.1_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 8.885,
+        "maximum": 8.885,
+        "mean": 8.885
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 297.461,
+        "maximum": 297.461,
+        "mean": 297.461
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 326.0,
+        "maximum": 326.0,
+        "mean": 326.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 13,
+        "minimum": 0.0,
+        "maximum": 32.0,
+        "mean": 9.076923076923077
+      },
+      "temperature_c": {
+        "samples": 13,
+        "minimum": 45.07,
+        "maximum": 49.34,
+        "mean": 46.96923076923077
+      },
+      "power_w": {
+        "samples": 13,
+        "minimum": 10.37,
+        "maximum": 26.19,
+        "mean": 17.503846153846155
+      },
+      "training_epochs_per_hour": 405.17726505346087
+    },
+    "NONCONFIRM_cifar10_ir100_resnet20_s4_e_topk_r0.1_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 7.6847,
+        "maximum": 7.6847,
+        "mean": 7.6847
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 295.461,
+        "maximum": 295.461,
+        "mean": 295.461
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 326.0,
+        "maximum": 326.0,
+        "mean": 326.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 12,
+        "minimum": 0.0,
+        "maximum": 32.0,
+        "mean": 9.666666666666666
+      },
+      "temperature_c": {
+        "samples": 12,
+        "minimum": 45.87,
+        "maximum": 48.16,
+        "mean": 46.9675
+      },
+      "power_w": {
+        "samples": 12,
+        "minimum": 6.93,
+        "maximum": 26.68,
+        "mean": 17.848333333333333
+      },
+      "training_epochs_per_hour": 468.46331021380144
+    },
+    "NONCONFIRM_cifar10_ir10_resnet20_s4_d_dense_r1_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 11.2869,
+        "maximum": 11.2869,
+        "mean": 11.2869
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 298.395,
+        "maximum": 298.395,
+        "mean": 298.395
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 348.0,
+        "maximum": 348.0,
+        "mean": 348.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 14,
+        "minimum": 0.0,
+        "maximum": 31.0,
+        "mean": 11.857142857142858
+      },
+      "temperature_c": {
+        "samples": 14,
+        "minimum": 45.47,
+        "maximum": 48.37,
+        "mean": 46.67
+      },
+      "power_w": {
+        "samples": 14,
+        "minimum": 8.01,
+        "maximum": 27.44,
+        "mean": 18.147142857142857
+      },
+      "training_epochs_per_hour": 318.95383143290013
+    },
+    "NONCONFIRM_cifar10_ir10_resnet20_s4_d_topk_ef_r0.01_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 20.1255,
+        "maximum": 20.1255,
+        "mean": 20.1255
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 297.276,
+        "maximum": 297.276,
+        "mean": 297.276
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 312.0,
+        "maximum": 312.0,
+        "mean": 312.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 18,
+        "minimum": 0.0,
+        "maximum": 26.0,
+        "mean": 7.888888888888889
+      },
+      "temperature_c": {
+        "samples": 18,
+        "minimum": 45.15,
+        "maximum": 49.23,
+        "mean": 46.27055555555555
+      },
+      "power_w": {
+        "samples": 18,
+        "minimum": 5.66,
+        "maximum": 47.33,
+        "mean": 15.900555555555554
+      },
+      "training_epochs_per_hour": 178.87754341507045
+    },
+    "NONCONFIRM_cifar10_ir10_resnet20_s4_d_topk_r0.01_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 9.1342,
+        "maximum": 9.1342,
+        "mean": 9.1342
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 295.276,
+        "maximum": 295.276,
+        "mean": 295.276
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 312.0,
+        "maximum": 312.0,
+        "mean": 312.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 16,
+        "minimum": 0.0,
+        "maximum": 56.0,
+        "mean": 12.3125
+      },
+      "temperature_c": {
+        "samples": 16,
+        "minimum": 45.59,
+        "maximum": 55.34,
+        "mean": 48.015625
+      },
+      "power_w": {
+        "samples": 16,
+        "minimum": 6.92,
+        "maximum": 54.13,
+        "mean": 19.04125
+      },
+      "training_epochs_per_hour": 394.1231853911673
+    },
+    "NONCONFIRM_cifar10_ir1_n11165_resnet20_s4_a_bal_dense_r1_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 3.0381,
+        "maximum": 3.0381,
+        "mean": 3.0381
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 298.395,
+        "maximum": 298.395,
+        "mean": 298.395
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 360.0,
+        "maximum": 360.0,
+        "mean": 360.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 7,
+        "minimum": 0.0,
+        "maximum": 59.0,
+        "mean": 15.142857142857142
+      },
+      "temperature_c": {
+        "samples": 7,
+        "minimum": 46.13,
+        "maximum": 54.16,
+        "mean": 48.56285714285714
+      },
+      "power_w": {
+        "samples": 7,
+        "minimum": 12.77,
+        "maximum": 54.36,
+        "mean": 24.55857142857143
+      },
+      "training_epochs_per_hour": 1184.9511207662683
+    },
+    "NONCONFIRM_cifar10_ir1_n11165_resnet20_s4_a_bal_topk_ef_r0.01_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 3.1141,
+        "maximum": 3.1141,
+        "mean": 3.1141
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 297.276,
+        "maximum": 297.276,
+        "mean": 297.276
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 324.0,
+        "maximum": 324.0,
+        "mean": 324.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 7,
+        "minimum": 0.0,
+        "maximum": 53.0,
+        "mean": 12.571428571428571
+      },
+      "temperature_c": {
+        "samples": 7,
+        "minimum": 47.82,
+        "maximum": 56.91,
+        "mean": 50.315714285714286
+      },
+      "power_w": {
+        "samples": 7,
+        "minimum": 13.85,
+        "maximum": 54.86,
+        "mean": 25.405714285714286
+      },
+      "training_epochs_per_hour": 1156.032240454706
+    },
+    "NONCONFIRM_cifar10_ir1_n11165_resnet20_s4_a_bal_topk_r0.01_s314159": {
+      "epoch_duration_sec": {
+        "samples": 1,
+        "minimum": 3.0835,
+        "maximum": 3.0835,
+        "mean": 3.0835
+      },
+      "peak_gpu_memory_allocated_mb": {
+        "samples": 1,
+        "minimum": 295.276,
+        "maximum": 295.276,
+        "mean": 295.276
+      },
+      "peak_gpu_memory_reserved_mb": {
+        "samples": 1,
+        "minimum": 324.0,
+        "maximum": 324.0,
+        "mean": 324.0
+      },
+      "gpu_utilization_percent": {
+        "samples": 7,
+        "minimum": 0.0,
+        "maximum": 51.0,
+        "mean": 14.428571428571429
+      },
+      "temperature_c": {
+        "samples": 7,
+        "minimum": 48.45,
+        "maximum": 55.88,
+        "mean": 50.791428571428575
+      },
+      "power_w": {
+        "samples": 7,
+        "minimum": 13.32,
+        "maximum": 56.15,
+        "mean": 26.175714285714285
+      },
+      "training_epochs_per_hour": 1167.5044592184206
+    }
+  },
+  "measurement_scope": "Trainer training intervals; telemetry spans all attempts including startup, diagnostics and validation. Not a sustained thermal certification."
+}

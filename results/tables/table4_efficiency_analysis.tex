@@ -1,0 +1,22 @@
+\begin{tabular}{llrrllrrrrrr}
+\toprule
+stage & dataset & imbalance\_ratio & epochs & method & model & retention\_ratio & n\_runs & estimated\_transmitted\_bytes\_mean & estimated\_compression\_factor\_mean & total\_wall\_clock\_sec\_mean & max\_gpu\_memory\_allocated\_mb\_mean \\
+\midrule
+pilot & cifar10 & 10.0000 & 20 & dense & resnet20 & 1.0000 & 1 & 1078888.0000 & 1.0000 & 137.5935 & 228.7130 \\
+pilot & cifar10 & 10.0000 & 20 & msgc & resnet20 & 0.0100 & 1 & 21592.0000 & 49.9670 & 178.4688 & 254.0820 \\
+pilot & cifar10 & 10.0000 & 20 & msgc & resnet20 & 0.1000 & 1 & 215792.0000 & 4.9997 & 175.9471 & 254.4520 \\
+pilot & cifar10 & 10.0000 & 20 & randomk & resnet20 & 0.1000 & 1 & 215792.0000 & 4.9997 & 158.9548 & 222.9500 \\
+pilot & cifar10 & 10.0000 & 20 & topk & resnet20 & 0.0100 & 1 & 21592.0000 & 49.9670 & 162.1705 & 222.6390 \\
+pilot & cifar10 & 10.0000 & 20 & topk & resnet20 & 0.1000 & 1 & 215792.0000 & 4.9997 & 141.1595 & 223.0090 \\
+pilot & cifar10 & 10.0000 & 20 & topk\_ef & resnet20 & 0.0100 & 1 & 21592.0000 & 49.9670 & 143.9332 & 223.6090 \\
+pilot & cifar10 & 10.0000 & 20 & topk\_ef & resnet20 & 0.1000 & 1 & 215792.0000 & 4.9997 & 144.2503 & 223.9790 \\
+pilot & cifar10 & 100.0000 & 20 & dense & resnet20 & 1.0000 & 1 & 1078888.0000 & 1.0000 & 89.0679 & 227.4430 \\
+pilot & cifar10 & 100.0000 & 20 & msgc & resnet20 & 0.0100 & 1 & 21592.0000 & 49.9670 & 112.1049 & 255.1100 \\
+pilot & cifar10 & 100.0000 & 20 & msgc & resnet20 & 0.1000 & 1 & 215792.0000 & 4.9997 & 111.2948 & 255.4800 \\
+pilot & cifar10 & 100.0000 & 20 & randomk & resnet20 & 0.1000 & 1 & 215792.0000 & 4.9997 & 91.9667 & 222.9500 \\
+pilot & cifar10 & 100.0000 & 20 & topk & resnet20 & 0.0100 & 1 & 21592.0000 & 49.9670 & 89.8700 & 221.6090 \\
+pilot & cifar10 & 100.0000 & 20 & topk & resnet20 & 0.1000 & 1 & 215792.0000 & 4.9997 & 91.2216 & 221.9790 \\
+pilot & cifar10 & 100.0000 & 20 & topk\_ef & resnet20 & 0.0100 & 1 & 21592.0000 & 49.9670 & 120.2459 & 223.6090 \\
+pilot & cifar10 & 100.0000 & 20 & topk\_ef & resnet20 & 0.1000 & 1 & 215792.0000 & 4.9997 & 93.1152 & 223.9790 \\
+\bottomrule
+\end{tabular}

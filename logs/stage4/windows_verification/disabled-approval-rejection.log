@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "D:\Project\Deep\deployment\stage4\windows.py", line 581, in <module>
+    main()
+    ~~~~^^
+  File "D:\Project\Deep\deployment\stage4\windows.py", line 566, in main
+    launch(args, smoke=args.command == "smoke")
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\Deep\deployment\stage4\windows.py", line 462, in launch
+    approved(approval, e, args.threads)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\Deep\deployment\stage4\windows.py", line 221, in approved
+    raise ValueError("No matching explicit Windows review approval; training remains disabled")
+ValueError: No matching explicit Windows review approval; training remains disabled

@@ -1,0 +1,145 @@
+{
+  "stage": "Stage 3G",
+  "status": "edit-only; untested; no runtime measurements",
+  "previous_source_sha256": "406eb48fce038d10e3d7d8876effa709ba01db88f0017c919ab30d3faa77bbe1",
+  "delivered_source_sha256": "717070920cc0e6f7fce3e9e4f70cc79dc13b3ea7cc079062ef51949c9490a10e",
+  "files": [
+    {
+      "path": "MANUAL_RUN_STAGE3G.md",
+      "change": "added",
+      "sha256": "481d0a7536bf73ade6d81f0764b3011df38f5b7fd3e5e9f88930291e405f6ba5",
+      "size_bytes": 13715
+    },
+    {
+      "path": "PROJECT_LOG.md",
+      "change": "modified",
+      "sha256": "b4902ace96699e3afbde0041bad1c8e25523b7a4f9e0d38f1cabaddda3e300df",
+      "size_bytes": 25200
+    },
+    {
+      "path": "README.md",
+      "change": "modified",
+      "sha256": "1bfd62aef26ac499f3aea703390beeda7c88f326f22bd92e7dce9b32d08f369a",
+      "size_bytes": 22128
+    },
+    {
+      "path": "STAGE3G_IMPLEMENTATION_REPORT.md",
+      "change": "added",
+      "sha256": "42a2c77e22c12ac71b9771b8a51593a0e2f1c9b860ad87bb69ee43c95c8b2a14",
+      "size_bytes": 14040
+    },
+    {
+      "path": "configs/stage3g_verification_optimized.yaml",
+      "change": "added",
+      "sha256": "ed54bda24df8816caf5240fcc020ea462062c69143963d61f55db77b5fb1fff3",
+      "size_bytes": 1110
+    },
+    {
+      "path": "configs/stage3g_verification_reference.yaml",
+      "change": "added",
+      "sha256": "cea4f190409a082d9fd130a68b38fb0979b907ea3ab6e91d6b69a4ebb55a4f1d",
+      "size_bytes": 1110
+    },
+    {
+      "path": "scripts/benchmark_stage3g.py",
+      "change": "added",
+      "sha256": "8e56a2a4d4ef78f5cf1ce6c05bb02c6f4b008e7aeeae664ba63e69565835cef3",
+      "size_bytes": 12724
+    },
+    {
+      "path": "scripts/run_experiments.py",
+      "change": "modified",
+      "sha256": "7b2f2f7f2227d1c3f839862d825826910bc2efc357d5601a27201476fd12e471",
+      "size_bytes": 11528,
+      "previous_sha256": "92ca8bddd71d37e051c531e10eaea645724712e7ad76b8dff4d1f0c3e0d03011"
+    },
+    {
+      "path": "scripts/verify_stage3g.py",
+      "change": "added",
+      "sha256": "0a70bfe136b0c4f609e7edac676c52f0a2a0d8f12cad0270176b95f637fcbf47",
+      "size_bytes": 8220
+    },
+    {
+      "path": "src/analysis/aggregation.py",
+      "change": "modified",
+      "sha256": "78b69e4e8812415b55a475c38936bdf435e22257c54a46205fb88bad8fe90a4d",
+      "size_bytes": 24694,
+      "previous_sha256": "e0d86017c9608dadcbb2d52ed5e77cc05de2452eecd16f65a20d2bb193d1962f"
+    },
+    {
+      "path": "src/analysis/identity.py",
+      "change": "modified",
+      "sha256": "fea46edca50c3f8c85f9c3f62db3a86049c23958147417df792c8afcd56de08c",
+      "size_bytes": 1260,
+      "previous_sha256": "751e1cbbdb11040e0be50b7965275482426ddc72950b2a163738bda6faefe49d"
+    },
+    {
+      "path": "src/compression/base.py",
+      "change": "modified",
+      "sha256": "f1d4166d77d830104479a87449127091fde154fe15df66701662af10eb8add6d",
+      "size_bytes": 4443,
+      "previous_sha256": "b95a54875b7be46814db9e1a989b726690e581ed50d78ecb07c4cfb4707b8b12"
+    },
+    {
+      "path": "src/compression/dense.py",
+      "change": "modified",
+      "sha256": "18c25818a1c7b14c7796be0c629ba95dbd6709dcc7ea1fe51e188c7541e0c315",
+      "size_bytes": 1284,
+      "previous_sha256": "d6df06e258ad318d2b61e7dcb06aa93e088dec87edd9ffa7268c67ad4be305b3"
+    },
+    {
+      "path": "src/compression/error_feedback.py",
+      "change": "modified",
+      "sha256": "8b885b1e38627ecd4540f5e8d5ab788d829071697b839f77234d04d2975bf1d4",
+      "size_bytes": 2591,
+      "previous_sha256": "b30fd2fc37704003b08790c1b5e60cb9806c0e6eb2421c521e5acf44fc4c7758"
+    },
+    {
+      "path": "src/compression/msgc.py",
+      "change": "modified",
+      "sha256": "510ac95d0455c535d76f50a96c1829ebcc1b1ce16056ffa19ac81e24871ba0f0",
+      "size_bytes": 15244,
+      "previous_sha256": "258e15f64b2ff2a87fc8bd7190e7750aa0c98b38b4a38f99ecbc555e8a25f24f"
+    },
+    {
+      "path": "src/compression/topk.py",
+      "change": "modified",
+      "sha256": "60ddce6d12139e1218ba89f5e990c17c9a71c56c4caf77a7d7d8e37cf9b0bd6e",
+      "size_bytes": 2160,
+      "previous_sha256": "ef78f2b17603ece5e716b4aa28a3f0a26abdfe9590a3f5fb132a35069a995607"
+    },
+    {
+      "path": "src/training/performance.py",
+      "change": "added",
+      "sha256": "5b6791ab74b4a3dba6884d5658c0efd1216e412a89014860a2091ace6f2f4265",
+      "size_bytes": 3059
+    },
+    {
+      "path": "src/training/trainer.py",
+      "change": "modified",
+      "sha256": "a0c6f854ffe09fd41856ba4314fa20a6c754208aa1c9a3f767a8ebba7f37bfa7",
+      "size_bytes": 51140,
+      "previous_sha256": "d1e96ed6493fdddc96b9d5a4adc10e6f80d26bfc38927b75c0fd7e7142665904"
+    },
+    {
+      "path": "src/training/verification.py",
+      "change": "added",
+      "sha256": "a191962b6fa11a0cc4f20f6cc8c1c5283694631266760a88a8ba3c8eab9a3fa3",
+      "size_bytes": 1351
+    },
+    {
+      "path": "tests/test_stage3g.py",
+      "change": "added",
+      "sha256": "3c18b9ddfe31fae1a7d22bd4da99c30ea46c27ed023a313e46ef5d5f8cf97c05",
+      "size_bytes": 10811
+    }
+  ],
+  "preservation_manifest": "evidence/stage3g_pre_edit_20261205/SOURCE_MANIFEST.json",
+  "preserved_file_count": 90,
+  "preservation_file_hash_mismatches": [],
+  "stage3f_checkpoint_retry_module_unchanged": true,
+  "verification": "Filesystem-only source/archive read-back and SHA256 comparison. No terminal command, test, benchmark, training, installation or project import executed.",
+  "planned_verification_runs": 6,
+  "compact_export": "Prepared via python -m scripts.verify_stage3g --export <new.zip>; raw results must be generated manually before exporting.",
+  "manifest_self_hash": "Not embedded to avoid recursive self-hashing."
+}

@@ -1,0 +1,66 @@
+{
+  "status": "STATIC_CHECKS_PASSED_NOT_RUNTIME_VERIFIED",
+  "source_sha256": "717070920cc0e6f7fce3e9e4f70cc79dc13b3ea7cc079062ef51949c9490a10e",
+  "source_files": 60,
+  "tiers": {
+    "a_core": 30,
+    "b_msgc_controls": 20,
+    "c_class_balanced": 10,
+    "d_ir10": 15,
+    "e_retention": 10,
+    "f_permutation": 20,
+    "g_cifar100": 20,
+    "h_resnet18": 20
+  },
+  "runs": 145,
+  "epochs": 14500,
+  "seeds": [
+    314159,
+    271828,
+    161803,
+    141421,
+    173205
+  ],
+  "splits": [
+    {
+      "name": "cifar10_ir100_seed42",
+      "hash": "f692c42afc4c37db",
+      "train": 11165,
+      "validation": 5000
+    },
+    {
+      "name": "cifar10_ir1_seed42_n11165",
+      "hash": "8f1d1b1bf37f1a2e",
+      "train": 11165,
+      "validation": 5000
+    },
+    {
+      "name": "cifar10_ir10_seed42",
+      "hash": "a224504e9666c0ad",
+      "train": 18388,
+      "validation": 5000
+    },
+    {
+      "name": "cifar10_ir100_seed42_perm101",
+      "hash": "8d3b4e1aa0e4b79e",
+      "train": 11165,
+      "validation": 5000
+    },
+    {
+      "name": "cifar100_ir100_seed42",
+      "hash": "6088906e59bb63ca",
+      "train": 9754,
+      "validation": 5000
+    }
+  ],
+  "changed_prior_package_files": [
+    "MANUAL_RUN_STAGE4.md",
+    "SERVER_DEPLOYMENT.md",
+    "deployment/stage4/approval.template.json",
+    "deployment/stage4/manage.py",
+    "deployment/stage4/requirements-linux.txt",
+    "deployment/stage4/setup_linux.sh",
+    "deployment/stage4/test_manage.py"
+  ],
+  "note": "Node inventory enumeration is independent of Python expansion. Python tests and Linux execution are NOT certified by this receipt."
+}

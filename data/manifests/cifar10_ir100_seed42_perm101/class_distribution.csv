@@ -1,0 +1,11 @@
+class_id,class_name,rank,train_count,val_count,test_count,group,is_balanced_control,group_semantics
+0,airplane,2,1617,500,1000,head,False,frequency_ranked_groups
+1,automobile,3,969,500,1000,medium,False,frequency_ranked_groups
+2,bird,9,45,500,1000,tail,False,frequency_ranked_groups
+3,cat,7,125,500,1000,tail,False,frequency_ranked_groups
+4,deer,4,581,500,1000,medium,False,frequency_ranked_groups
+5,dog,0,4500,500,1000,head,False,frequency_ranked_groups
+6,frog,8,75,500,1000,tail,False,frequency_ranked_groups
+7,horse,1,2697,500,1000,head,False,frequency_ranked_groups
+8,ship,6,208,500,1000,medium,False,frequency_ranked_groups
+9,truck,5,348,500,1000,medium,False,frequency_ranked_groups

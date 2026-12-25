@@ -1,0 +1,1801 @@
+{
+  "status": "PROPOSED_NOT_AUTHORIZED",
+  "note": "Node inventory enumeration is independent of Python expansion. Python tests and Linux execution are NOT certified by this receipt.",
+  "runs": [
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir100_resnet20_s4_a_dense_r1_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 314159
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir100_resnet20_s4_a_dense_r1_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 271828
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir100_resnet20_s4_a_dense_r1_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 161803
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir100_resnet20_s4_a_dense_r1_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 141421
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir100_resnet20_s4_a_dense_r1_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 173205
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir100_resnet20_s4_a_topk_r0.01_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 314159
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir100_resnet20_s4_a_topk_r0.01_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 271828
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir100_resnet20_s4_a_topk_r0.01_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 161803
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir100_resnet20_s4_a_topk_r0.01_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 141421
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir100_resnet20_s4_a_topk_r0.01_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 173205
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir100_resnet20_s4_a_topk_ef_r0.01_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 314159
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir100_resnet20_s4_a_topk_ef_r0.01_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 271828
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir100_resnet20_s4_a_topk_ef_r0.01_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 161803
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir100_resnet20_s4_a_topk_ef_r0.01_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 141421
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir100_resnet20_s4_a_topk_ef_r0.01_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 173205
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir1_n11165_resnet20_s4_a_bal_dense_r1_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 1,
+        "balanced_total_size": 11165
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 314159
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir1_n11165_resnet20_s4_a_bal_dense_r1_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 1,
+        "balanced_total_size": 11165
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 271828
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir1_n11165_resnet20_s4_a_bal_dense_r1_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 1,
+        "balanced_total_size": 11165
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 161803
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir1_n11165_resnet20_s4_a_bal_dense_r1_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 1,
+        "balanced_total_size": 11165
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 141421
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir1_n11165_resnet20_s4_a_bal_dense_r1_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 1,
+        "balanced_total_size": 11165
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 173205
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir1_n11165_resnet20_s4_a_bal_topk_r0.01_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 1,
+        "balanced_total_size": 11165
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 314159
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir1_n11165_resnet20_s4_a_bal_topk_r0.01_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 1,
+        "balanced_total_size": 11165
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 271828
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir1_n11165_resnet20_s4_a_bal_topk_r0.01_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 1,
+        "balanced_total_size": 11165
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 161803
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir1_n11165_resnet20_s4_a_bal_topk_r0.01_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 1,
+        "balanced_total_size": 11165
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 141421
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir1_n11165_resnet20_s4_a_bal_topk_r0.01_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 1,
+        "balanced_total_size": 11165
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 173205
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir1_n11165_resnet20_s4_a_bal_topk_ef_r0.01_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 1,
+        "balanced_total_size": 11165
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 314159
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir1_n11165_resnet20_s4_a_bal_topk_ef_r0.01_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 1,
+        "balanced_total_size": 11165
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 271828
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir1_n11165_resnet20_s4_a_bal_topk_ef_r0.01_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 1,
+        "balanced_total_size": 11165
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 161803
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir1_n11165_resnet20_s4_a_bal_topk_ef_r0.01_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 1,
+        "balanced_total_size": 11165
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 141421
+    },
+    {
+      "tier": "a_core",
+      "run_id": "cifar10_ir1_n11165_resnet20_s4_a_bal_topk_ef_r0.01_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 1,
+        "balanced_total_size": 11165
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 173205
+    },
+    {
+      "tier": "b_msgc_controls",
+      "run_id": "cifar10_ir100_resnet20_s4_b_msgc_score_r0.01_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 314159
+    },
+    {
+      "tier": "b_msgc_controls",
+      "run_id": "cifar10_ir100_resnet20_s4_b_msgc_score_r0.01_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 271828
+    },
+    {
+      "tier": "b_msgc_controls",
+      "run_id": "cifar10_ir100_resnet20_s4_b_msgc_score_r0.01_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 161803
+    },
+    {
+      "tier": "b_msgc_controls",
+      "run_id": "cifar10_ir100_resnet20_s4_b_msgc_score_r0.01_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 141421
+    },
+    {
+      "tier": "b_msgc_controls",
+      "run_id": "cifar10_ir100_resnet20_s4_b_msgc_score_r0.01_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 173205
+    },
+    {
+      "tier": "b_msgc_controls",
+      "run_id": "cifar10_ir100_resnet20_s4_b_msgc_shuffle_r0.01_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 314159
+    },
+    {
+      "tier": "b_msgc_controls",
+      "run_id": "cifar10_ir100_resnet20_s4_b_msgc_shuffle_r0.01_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 271828
+    },
+    {
+      "tier": "b_msgc_controls",
+      "run_id": "cifar10_ir100_resnet20_s4_b_msgc_shuffle_r0.01_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 161803
+    },
+    {
+      "tier": "b_msgc_controls",
+      "run_id": "cifar10_ir100_resnet20_s4_b_msgc_shuffle_r0.01_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 141421
+    },
+    {
+      "tier": "b_msgc_controls",
+      "run_id": "cifar10_ir100_resnet20_s4_b_msgc_shuffle_r0.01_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 173205
+    },
+    {
+      "tier": "b_msgc_controls",
+      "run_id": "cifar10_ir100_resnet20_s4_b_msgc_periodic5_r0.01_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 314159
+    },
+    {
+      "tier": "b_msgc_controls",
+      "run_id": "cifar10_ir100_resnet20_s4_b_msgc_periodic5_r0.01_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 271828
+    },
+    {
+      "tier": "b_msgc_controls",
+      "run_id": "cifar10_ir100_resnet20_s4_b_msgc_periodic5_r0.01_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 161803
+    },
+    {
+      "tier": "b_msgc_controls",
+      "run_id": "cifar10_ir100_resnet20_s4_b_msgc_periodic5_r0.01_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 141421
+    },
+    {
+      "tier": "b_msgc_controls",
+      "run_id": "cifar10_ir100_resnet20_s4_b_msgc_periodic5_r0.01_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 173205
+    },
+    {
+      "tier": "b_msgc_controls",
+      "run_id": "cifar10_ir100_resnet20_s4_b_randomk_unscaled_r0.01_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "randomk_unscaled",
+      "retention": 0.01,
+      "seed": 314159
+    },
+    {
+      "tier": "b_msgc_controls",
+      "run_id": "cifar10_ir100_resnet20_s4_b_randomk_unscaled_r0.01_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "randomk_unscaled",
+      "retention": 0.01,
+      "seed": 271828
+    },
+    {
+      "tier": "b_msgc_controls",
+      "run_id": "cifar10_ir100_resnet20_s4_b_randomk_unscaled_r0.01_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "randomk_unscaled",
+      "retention": 0.01,
+      "seed": 161803
+    },
+    {
+      "tier": "b_msgc_controls",
+      "run_id": "cifar10_ir100_resnet20_s4_b_randomk_unscaled_r0.01_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "randomk_unscaled",
+      "retention": 0.01,
+      "seed": 141421
+    },
+    {
+      "tier": "b_msgc_controls",
+      "run_id": "cifar10_ir100_resnet20_s4_b_randomk_unscaled_r0.01_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "randomk_unscaled",
+      "retention": 0.01,
+      "seed": 173205
+    },
+    {
+      "tier": "c_class_balanced",
+      "run_id": "cifar10_ir100_resnet20_s4_c_cb_dense_r1_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 314159
+    },
+    {
+      "tier": "c_class_balanced",
+      "run_id": "cifar10_ir100_resnet20_s4_c_cb_dense_r1_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 271828
+    },
+    {
+      "tier": "c_class_balanced",
+      "run_id": "cifar10_ir100_resnet20_s4_c_cb_dense_r1_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 161803
+    },
+    {
+      "tier": "c_class_balanced",
+      "run_id": "cifar10_ir100_resnet20_s4_c_cb_dense_r1_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 141421
+    },
+    {
+      "tier": "c_class_balanced",
+      "run_id": "cifar10_ir100_resnet20_s4_c_cb_dense_r1_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 173205
+    },
+    {
+      "tier": "c_class_balanced",
+      "run_id": "cifar10_ir100_resnet20_s4_c_cb_topk_ef_r0.01_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 314159
+    },
+    {
+      "tier": "c_class_balanced",
+      "run_id": "cifar10_ir100_resnet20_s4_c_cb_topk_ef_r0.01_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 271828
+    },
+    {
+      "tier": "c_class_balanced",
+      "run_id": "cifar10_ir100_resnet20_s4_c_cb_topk_ef_r0.01_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 161803
+    },
+    {
+      "tier": "c_class_balanced",
+      "run_id": "cifar10_ir100_resnet20_s4_c_cb_topk_ef_r0.01_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 141421
+    },
+    {
+      "tier": "c_class_balanced",
+      "run_id": "cifar10_ir100_resnet20_s4_c_cb_topk_ef_r0.01_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 173205
+    },
+    {
+      "tier": "d_ir10",
+      "run_id": "cifar10_ir10_resnet20_s4_d_dense_r1_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 10
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 314159
+    },
+    {
+      "tier": "d_ir10",
+      "run_id": "cifar10_ir10_resnet20_s4_d_dense_r1_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 10
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 271828
+    },
+    {
+      "tier": "d_ir10",
+      "run_id": "cifar10_ir10_resnet20_s4_d_dense_r1_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 10
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 161803
+    },
+    {
+      "tier": "d_ir10",
+      "run_id": "cifar10_ir10_resnet20_s4_d_dense_r1_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 10
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 141421
+    },
+    {
+      "tier": "d_ir10",
+      "run_id": "cifar10_ir10_resnet20_s4_d_dense_r1_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 10
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 173205
+    },
+    {
+      "tier": "d_ir10",
+      "run_id": "cifar10_ir10_resnet20_s4_d_topk_r0.01_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 10
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 314159
+    },
+    {
+      "tier": "d_ir10",
+      "run_id": "cifar10_ir10_resnet20_s4_d_topk_r0.01_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 10
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 271828
+    },
+    {
+      "tier": "d_ir10",
+      "run_id": "cifar10_ir10_resnet20_s4_d_topk_r0.01_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 10
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 161803
+    },
+    {
+      "tier": "d_ir10",
+      "run_id": "cifar10_ir10_resnet20_s4_d_topk_r0.01_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 10
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 141421
+    },
+    {
+      "tier": "d_ir10",
+      "run_id": "cifar10_ir10_resnet20_s4_d_topk_r0.01_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 10
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 173205
+    },
+    {
+      "tier": "d_ir10",
+      "run_id": "cifar10_ir10_resnet20_s4_d_topk_ef_r0.01_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 10
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 314159
+    },
+    {
+      "tier": "d_ir10",
+      "run_id": "cifar10_ir10_resnet20_s4_d_topk_ef_r0.01_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 10
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 271828
+    },
+    {
+      "tier": "d_ir10",
+      "run_id": "cifar10_ir10_resnet20_s4_d_topk_ef_r0.01_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 10
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 161803
+    },
+    {
+      "tier": "d_ir10",
+      "run_id": "cifar10_ir10_resnet20_s4_d_topk_ef_r0.01_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 10
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 141421
+    },
+    {
+      "tier": "d_ir10",
+      "run_id": "cifar10_ir10_resnet20_s4_d_topk_ef_r0.01_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 10
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 173205
+    },
+    {
+      "tier": "e_retention",
+      "run_id": "cifar10_ir100_resnet20_s4_e_topk_r0.1_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.1,
+      "seed": 314159
+    },
+    {
+      "tier": "e_retention",
+      "run_id": "cifar10_ir100_resnet20_s4_e_topk_r0.1_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.1,
+      "seed": 271828
+    },
+    {
+      "tier": "e_retention",
+      "run_id": "cifar10_ir100_resnet20_s4_e_topk_r0.1_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.1,
+      "seed": 161803
+    },
+    {
+      "tier": "e_retention",
+      "run_id": "cifar10_ir100_resnet20_s4_e_topk_r0.1_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.1,
+      "seed": 141421
+    },
+    {
+      "tier": "e_retention",
+      "run_id": "cifar10_ir100_resnet20_s4_e_topk_r0.1_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.1,
+      "seed": 173205
+    },
+    {
+      "tier": "e_retention",
+      "run_id": "cifar10_ir100_resnet20_s4_e_topk_ef_r0.1_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.1,
+      "seed": 314159
+    },
+    {
+      "tier": "e_retention",
+      "run_id": "cifar10_ir100_resnet20_s4_e_topk_ef_r0.1_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.1,
+      "seed": 271828
+    },
+    {
+      "tier": "e_retention",
+      "run_id": "cifar10_ir100_resnet20_s4_e_topk_ef_r0.1_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.1,
+      "seed": 161803
+    },
+    {
+      "tier": "e_retention",
+      "run_id": "cifar10_ir100_resnet20_s4_e_topk_ef_r0.1_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.1,
+      "seed": 141421
+    },
+    {
+      "tier": "e_retention",
+      "run_id": "cifar10_ir100_resnet20_s4_e_topk_ef_r0.1_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.1,
+      "seed": 173205
+    },
+    {
+      "tier": "f_permutation",
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_dense_r1_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "permute_classes": true,
+        "permute_seed": 101
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 314159
+    },
+    {
+      "tier": "f_permutation",
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_dense_r1_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "permute_classes": true,
+        "permute_seed": 101
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 271828
+    },
+    {
+      "tier": "f_permutation",
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_dense_r1_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "permute_classes": true,
+        "permute_seed": 101
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 161803
+    },
+    {
+      "tier": "f_permutation",
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_dense_r1_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "permute_classes": true,
+        "permute_seed": 101
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 141421
+    },
+    {
+      "tier": "f_permutation",
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_dense_r1_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "permute_classes": true,
+        "permute_seed": 101
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 173205
+    },
+    {
+      "tier": "f_permutation",
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_topk_r0.01_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "permute_classes": true,
+        "permute_seed": 101
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 314159
+    },
+    {
+      "tier": "f_permutation",
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_topk_r0.01_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "permute_classes": true,
+        "permute_seed": 101
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 271828
+    },
+    {
+      "tier": "f_permutation",
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_topk_r0.01_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "permute_classes": true,
+        "permute_seed": 101
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 161803
+    },
+    {
+      "tier": "f_permutation",
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_topk_r0.01_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "permute_classes": true,
+        "permute_seed": 101
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 141421
+    },
+    {
+      "tier": "f_permutation",
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_topk_r0.01_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "permute_classes": true,
+        "permute_seed": 101
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 173205
+    },
+    {
+      "tier": "f_permutation",
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_topk_ef_r0.01_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "permute_classes": true,
+        "permute_seed": 101
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 314159
+    },
+    {
+      "tier": "f_permutation",
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_topk_ef_r0.01_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "permute_classes": true,
+        "permute_seed": 101
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 271828
+    },
+    {
+      "tier": "f_permutation",
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_topk_ef_r0.01_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "permute_classes": true,
+        "permute_seed": 101
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 161803
+    },
+    {
+      "tier": "f_permutation",
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_topk_ef_r0.01_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "permute_classes": true,
+        "permute_seed": 101
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 141421
+    },
+    {
+      "tier": "f_permutation",
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_topk_ef_r0.01_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "permute_classes": true,
+        "permute_seed": 101
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 173205
+    },
+    {
+      "tier": "f_permutation",
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_msgc_r0.01_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "permute_classes": true,
+        "permute_seed": 101
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 314159
+    },
+    {
+      "tier": "f_permutation",
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_msgc_r0.01_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "permute_classes": true,
+        "permute_seed": 101
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 271828
+    },
+    {
+      "tier": "f_permutation",
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_msgc_r0.01_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "permute_classes": true,
+        "permute_seed": 101
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 161803
+    },
+    {
+      "tier": "f_permutation",
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_msgc_r0.01_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "permute_classes": true,
+        "permute_seed": 101
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 141421
+    },
+    {
+      "tier": "f_permutation",
+      "run_id": "cifar10_ir100_perm101_resnet20_s4_f_msgc_r0.01_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100,
+        "permute_classes": true,
+        "permute_seed": 101
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 173205
+    },
+    {
+      "tier": "g_cifar100",
+      "run_id": "cifar100_ir100_resnet20_s4_g_dense_r1_s314159",
+      "dataset": {
+        "name": "cifar100",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 314159
+    },
+    {
+      "tier": "g_cifar100",
+      "run_id": "cifar100_ir100_resnet20_s4_g_dense_r1_s271828",
+      "dataset": {
+        "name": "cifar100",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 271828
+    },
+    {
+      "tier": "g_cifar100",
+      "run_id": "cifar100_ir100_resnet20_s4_g_dense_r1_s161803",
+      "dataset": {
+        "name": "cifar100",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 161803
+    },
+    {
+      "tier": "g_cifar100",
+      "run_id": "cifar100_ir100_resnet20_s4_g_dense_r1_s141421",
+      "dataset": {
+        "name": "cifar100",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 141421
+    },
+    {
+      "tier": "g_cifar100",
+      "run_id": "cifar100_ir100_resnet20_s4_g_dense_r1_s173205",
+      "dataset": {
+        "name": "cifar100",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "dense",
+      "retention": 1,
+      "seed": 173205
+    },
+    {
+      "tier": "g_cifar100",
+      "run_id": "cifar100_ir100_resnet20_s4_g_topk_r0.01_s314159",
+      "dataset": {
+        "name": "cifar100",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 314159
+    },
+    {
+      "tier": "g_cifar100",
+      "run_id": "cifar100_ir100_resnet20_s4_g_topk_r0.01_s271828",
+      "dataset": {
+        "name": "cifar100",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 271828
+    },
+    {
+      "tier": "g_cifar100",
+      "run_id": "cifar100_ir100_resnet20_s4_g_topk_r0.01_s161803",
+      "dataset": {
+        "name": "cifar100",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 161803
+    },
+    {
+      "tier": "g_cifar100",
+      "run_id": "cifar100_ir100_resnet20_s4_g_topk_r0.01_s141421",
+      "dataset": {
+        "name": "cifar100",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 141421
+    },
+    {
+      "tier": "g_cifar100",
+      "run_id": "cifar100_ir100_resnet20_s4_g_topk_r0.01_s173205",
+      "dataset": {
+        "name": "cifar100",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 173205
+    },
+    {
+      "tier": "g_cifar100",
+      "run_id": "cifar100_ir100_resnet20_s4_g_topk_ef_r0.01_s314159",
+      "dataset": {
+        "name": "cifar100",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 314159
+    },
+    {
+      "tier": "g_cifar100",
+      "run_id": "cifar100_ir100_resnet20_s4_g_topk_ef_r0.01_s271828",
+      "dataset": {
+        "name": "cifar100",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 271828
+    },
+    {
+      "tier": "g_cifar100",
+      "run_id": "cifar100_ir100_resnet20_s4_g_topk_ef_r0.01_s161803",
+      "dataset": {
+        "name": "cifar100",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 161803
+    },
+    {
+      "tier": "g_cifar100",
+      "run_id": "cifar100_ir100_resnet20_s4_g_topk_ef_r0.01_s141421",
+      "dataset": {
+        "name": "cifar100",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 141421
+    },
+    {
+      "tier": "g_cifar100",
+      "run_id": "cifar100_ir100_resnet20_s4_g_topk_ef_r0.01_s173205",
+      "dataset": {
+        "name": "cifar100",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 173205
+    },
+    {
+      "tier": "g_cifar100",
+      "run_id": "cifar100_ir100_resnet20_s4_g_msgc_r0.01_s314159",
+      "dataset": {
+        "name": "cifar100",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 314159
+    },
+    {
+      "tier": "g_cifar100",
+      "run_id": "cifar100_ir100_resnet20_s4_g_msgc_r0.01_s271828",
+      "dataset": {
+        "name": "cifar100",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 271828
+    },
+    {
+      "tier": "g_cifar100",
+      "run_id": "cifar100_ir100_resnet20_s4_g_msgc_r0.01_s161803",
+      "dataset": {
+        "name": "cifar100",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 161803
+    },
+    {
+      "tier": "g_cifar100",
+      "run_id": "cifar100_ir100_resnet20_s4_g_msgc_r0.01_s141421",
+      "dataset": {
+        "name": "cifar100",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 141421
+    },
+    {
+      "tier": "g_cifar100",
+      "run_id": "cifar100_ir100_resnet20_s4_g_msgc_r0.01_s173205",
+      "dataset": {
+        "name": "cifar100",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet20",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 173205
+    },
+    {
+      "tier": "h_resnet18",
+      "run_id": "cifar10_ir100_resnet18_s4_h_dense_r1_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet18",
+      "method": "dense",
+      "retention": 1,
+      "seed": 314159
+    },
+    {
+      "tier": "h_resnet18",
+      "run_id": "cifar10_ir100_resnet18_s4_h_dense_r1_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet18",
+      "method": "dense",
+      "retention": 1,
+      "seed": 271828
+    },
+    {
+      "tier": "h_resnet18",
+      "run_id": "cifar10_ir100_resnet18_s4_h_dense_r1_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet18",
+      "method": "dense",
+      "retention": 1,
+      "seed": 161803
+    },
+    {
+      "tier": "h_resnet18",
+      "run_id": "cifar10_ir100_resnet18_s4_h_dense_r1_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet18",
+      "method": "dense",
+      "retention": 1,
+      "seed": 141421
+    },
+    {
+      "tier": "h_resnet18",
+      "run_id": "cifar10_ir100_resnet18_s4_h_dense_r1_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet18",
+      "method": "dense",
+      "retention": 1,
+      "seed": 173205
+    },
+    {
+      "tier": "h_resnet18",
+      "run_id": "cifar10_ir100_resnet18_s4_h_topk_r0.01_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet18",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 314159
+    },
+    {
+      "tier": "h_resnet18",
+      "run_id": "cifar10_ir100_resnet18_s4_h_topk_r0.01_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet18",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 271828
+    },
+    {
+      "tier": "h_resnet18",
+      "run_id": "cifar10_ir100_resnet18_s4_h_topk_r0.01_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet18",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 161803
+    },
+    {
+      "tier": "h_resnet18",
+      "run_id": "cifar10_ir100_resnet18_s4_h_topk_r0.01_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet18",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 141421
+    },
+    {
+      "tier": "h_resnet18",
+      "run_id": "cifar10_ir100_resnet18_s4_h_topk_r0.01_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet18",
+      "method": "topk",
+      "retention": 0.01,
+      "seed": 173205
+    },
+    {
+      "tier": "h_resnet18",
+      "run_id": "cifar10_ir100_resnet18_s4_h_topk_ef_r0.01_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet18",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 314159
+    },
+    {
+      "tier": "h_resnet18",
+      "run_id": "cifar10_ir100_resnet18_s4_h_topk_ef_r0.01_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet18",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 271828
+    },
+    {
+      "tier": "h_resnet18",
+      "run_id": "cifar10_ir100_resnet18_s4_h_topk_ef_r0.01_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet18",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 161803
+    },
+    {
+      "tier": "h_resnet18",
+      "run_id": "cifar10_ir100_resnet18_s4_h_topk_ef_r0.01_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet18",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 141421
+    },
+    {
+      "tier": "h_resnet18",
+      "run_id": "cifar10_ir100_resnet18_s4_h_topk_ef_r0.01_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet18",
+      "method": "topk_ef",
+      "retention": 0.01,
+      "seed": 173205
+    },
+    {
+      "tier": "h_resnet18",
+      "run_id": "cifar10_ir100_resnet18_s4_h_msgc_r0.01_s314159",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet18",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 314159
+    },
+    {
+      "tier": "h_resnet18",
+      "run_id": "cifar10_ir100_resnet18_s4_h_msgc_r0.01_s271828",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet18",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 271828
+    },
+    {
+      "tier": "h_resnet18",
+      "run_id": "cifar10_ir100_resnet18_s4_h_msgc_r0.01_s161803",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet18",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 161803
+    },
+    {
+      "tier": "h_resnet18",
+      "run_id": "cifar10_ir100_resnet18_s4_h_msgc_r0.01_s141421",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet18",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 141421
+    },
+    {
+      "tier": "h_resnet18",
+      "run_id": "cifar10_ir100_resnet18_s4_h_msgc_r0.01_s173205",
+      "dataset": {
+        "name": "cifar10",
+        "imbalance_ratio": 100
+      },
+      "model": "resnet18",
+      "method": "msgc",
+      "retention": 0.01,
+      "seed": 173205
+    }
+  ]
+}

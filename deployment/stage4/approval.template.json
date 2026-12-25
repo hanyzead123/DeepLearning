@@ -1,0 +1,17 @@
+{
+  "approved": false,
+  "environment_freeze_sha256": "FILL_FROM_LINUX_PREFLIGHT_AFTER_TESTS",
+  "review_id": "",
+  "source_sha256": "717070920cc0e6f7fce3e9e4f70cc79dc13b3ea7cc079062ef51949c9490a10e",
+  "package_manifest_sha256": "FILL_AFTER_REVIEW",
+  "cohort": "server_confirm_v1",
+  "training_seeds": [
+    314159,
+    271828,
+    161803,
+    141421,
+    173205
+  ],
+  "approved_tiers": [],
+  "held_out_test_authorized": false
+}

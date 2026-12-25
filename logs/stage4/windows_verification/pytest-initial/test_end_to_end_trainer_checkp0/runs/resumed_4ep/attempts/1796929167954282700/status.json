@@ -1,0 +1,6 @@
+{
+  "status": "interrupted",
+  "updated_at_utc": "2026-12-10T18:59:27.921690+00:00",
+  "run_id": "resumed_4ep",
+  "error": "Simulated interrupt after epoch 2"
+}

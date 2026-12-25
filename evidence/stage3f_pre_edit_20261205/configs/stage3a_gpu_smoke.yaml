@@ -1,0 +1,36 @@
+experiment:
+  stage: stage3a_gpu_smoke
+  is_smoke_test: true
+
+evaluation:
+  validation_only: true
+
+dataset:
+  name: cifar10
+  imbalance_ratio: 10.0
+  data_seed: 42
+  subset_train_size: 256
+  subset_eval_size: 128
+
+model:
+  name: resnet20
+  norm_type: batchnorm
+
+training:
+  epochs: 2
+  batch_size: 128
+  lr: 0.1
+  device: cuda
+  diag_freq: 1
+  diag_sample_steps: 2
+
+compression:
+  method: msgc
+  retention_ratio: 0.01
+  msgc:
+    alpha: 0.25
+    beta: 0.95
+    norm_mode: l2
+    use_error_feedback: true
+    update_freq: 1
+    variant: score

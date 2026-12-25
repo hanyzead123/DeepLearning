@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "updated_at_utc": "2026-12-04T17:47:20.388948+00:00",
+  "run_id": "pilot_cifar10_ir100_resnet20_randomk_r0.01_s42",
+  "error": "FloatingPointError('Non-finite values detected in model gradients before compression.')",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\Deep\\src\\training\\trainer.py\", line 480, in run_single_experiment\n    flat_grad = flatten_gradients(model)\n  File \"D:\\Deep\\src\\compression\\gradient_utils.py\", line 40, in flatten_gradients\n    raise FloatingPointError(\"Non-finite values detected in model gradients before compression.\")\nFloatingPointError: Non-finite values detected in model gradients before compression.\n"
+}

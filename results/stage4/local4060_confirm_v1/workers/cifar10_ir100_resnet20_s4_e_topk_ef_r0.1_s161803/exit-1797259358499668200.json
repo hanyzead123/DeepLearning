@@ -1,0 +1,9 @@
+{
+  "run_id": "cifar10_ir100_resnet20_s4_e_topk_ef_r0.1_s161803",
+  "returncode": 0,
+  "started": 1797259358.500624,
+  "ended": 1797259812.0669062,
+  "pid": 1880,
+  "interrupted": false,
+  "stop_requested": false
+}

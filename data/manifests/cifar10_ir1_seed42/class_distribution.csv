@@ -1,0 +1,11 @@
+class_id,class_name,rank,train_count,val_count,test_count,group,is_balanced_control,group_semantics
+0,airplane,0,4500,500,1000,head,True,arbitrary_reference_groups
+1,automobile,1,4500,500,1000,head,True,arbitrary_reference_groups
+2,bird,2,4500,500,1000,head,True,arbitrary_reference_groups
+3,cat,3,4500,500,1000,medium,True,arbitrary_reference_groups
+4,deer,4,4500,500,1000,medium,True,arbitrary_reference_groups
+5,dog,5,4500,500,1000,medium,True,arbitrary_reference_groups
+6,frog,6,4500,500,1000,medium,True,arbitrary_reference_groups
+7,horse,7,4500,500,1000,tail,True,arbitrary_reference_groups
+8,ship,8,4500,500,1000,tail,True,arbitrary_reference_groups
+9,truck,9,4500,500,1000,tail,True,arbitrary_reference_groups

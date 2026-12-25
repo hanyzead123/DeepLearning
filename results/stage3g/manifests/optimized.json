@@ -1,0 +1,66 @@
+{
+  "config_path": "configs/stage3g_verification_optimized.yaml",
+  "code_version": "0.4.0-stage3b-untested",
+  "generated_at_utc": "2026-12-05T22:09:29.361821+00:00",
+  "total_runs": 3,
+  "runs": [
+    {
+      "run_id": "stage3g_verification_optimized_cifar10_ir100_resnet20_dense_r1_s42",
+      "code_version": "0.4.0-stage3b-untested",
+      "config_hash": "0faceb733041",
+      "source_sha256": "717070920cc0e6f7fce3e9e4f70cc79dc13b3ea7cc079062ef51949c9490a10e",
+      "dataset": "cifar10",
+      "imbalance_ratio": 100.0,
+      "model": "resnet20",
+      "method": "dense",
+      "execution_path": "optimized",
+      "msgc_config": null,
+      "retention_ratio": 1.0,
+      "lr": 0.1,
+      "epochs": 3,
+      "seed": 42,
+      "status": "completed"
+    },
+    {
+      "run_id": "stage3g_verification_optimized_cifar10_ir100_resnet20_topk_ef_r0.01_s42",
+      "code_version": "0.4.0-stage3b-untested",
+      "config_hash": "6a15ebbc588b",
+      "source_sha256": "717070920cc0e6f7fce3e9e4f70cc79dc13b3ea7cc079062ef51949c9490a10e",
+      "dataset": "cifar10",
+      "imbalance_ratio": 100.0,
+      "model": "resnet20",
+      "method": "topk_ef",
+      "execution_path": "optimized",
+      "msgc_config": null,
+      "retention_ratio": 0.01,
+      "lr": 0.1,
+      "epochs": 3,
+      "seed": 42,
+      "status": "completed"
+    },
+    {
+      "run_id": "stage3g_verification_optimized_cifar10_ir100_resnet20_msgc_r0.01_s42",
+      "code_version": "0.4.0-stage3b-untested",
+      "config_hash": "007db91cc3cc",
+      "source_sha256": "717070920cc0e6f7fce3e9e4f70cc79dc13b3ea7cc079062ef51949c9490a10e",
+      "dataset": "cifar10",
+      "imbalance_ratio": 100.0,
+      "model": "resnet20",
+      "method": "msgc",
+      "execution_path": "optimized",
+      "msgc_config": {
+        "alpha": 0.25,
+        "beta": 0.95,
+        "use_error_feedback": true,
+        "norm_mode": "l2",
+        "update_freq": 1,
+        "variant": "score"
+      },
+      "retention_ratio": 0.01,
+      "lr": 0.1,
+      "epochs": 3,
+      "seed": 42,
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+2026-12-04 19:17:02 | INFO | run.smoke_cifar10_ir10_simple_cnn_topk_ef_r0.1_s42 | Epoch 001/002 | tr_loss=2.2317 | val_acc=15.62% | val_bal=15.64% | val_head=3.85% | val_tail=42.96% | 0.61s
+2026-12-04 19:17:03 | INFO | run.smoke_cifar10_ir10_simple_cnn_topk_ef_r0.1_s42 | Epoch 002/002 | tr_loss=2.0448 | val_acc=22.27% | val_bal=21.27% | val_head=12.88% | val_tail=19.54% | 0.47s

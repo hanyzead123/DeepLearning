@@ -1,0 +1,112 @@
+[
+  {
+    "class_id": 0,
+    "class_name": "airplane",
+    "rank": 0,
+    "train_count": 1839,
+    "val_count": 500,
+    "test_count": 1000,
+    "group": "head",
+    "is_balanced_control": true,
+    "group_semantics": "arbitrary_reference_groups"
+  },
+  {
+    "class_id": 1,
+    "class_name": "automobile",
+    "rank": 1,
+    "train_count": 1839,
+    "val_count": 500,
+    "test_count": 1000,
+    "group": "head",
+    "is_balanced_control": true,
+    "group_semantics": "arbitrary_reference_groups"
+  },
+  {
+    "class_id": 2,
+    "class_name": "bird",
+    "rank": 2,
+    "train_count": 1839,
+    "val_count": 500,
+    "test_count": 1000,
+    "group": "head",
+    "is_balanced_control": true,
+    "group_semantics": "arbitrary_reference_groups"
+  },
+  {
+    "class_id": 3,
+    "class_name": "cat",
+    "rank": 3,
+    "train_count": 1839,
+    "val_count": 500,
+    "test_count": 1000,
+    "group": "medium",
+    "is_balanced_control": true,
+    "group_semantics": "arbitrary_reference_groups"
+  },
+  {
+    "class_id": 4,
+    "class_name": "deer",
+    "rank": 4,
+    "train_count": 1839,
+    "val_count": 500,
+    "test_count": 1000,
+    "group": "medium",
+    "is_balanced_control": true,
+    "group_semantics": "arbitrary_reference_groups"
+  },
+  {
+    "class_id": 5,
+    "class_name": "dog",
+    "rank": 5,
+    "train_count": 1839,
+    "val_count": 500,
+    "test_count": 1000,
+    "group": "medium",
+    "is_balanced_control": true,
+    "group_semantics": "arbitrary_reference_groups"
+  },
+  {
+    "class_id": 6,
+    "class_name": "frog",
+    "rank": 6,
+    "train_count": 1839,
+    "val_count": 500,
+    "test_count": 1000,
+    "group": "medium",
+    "is_balanced_control": true,
+    "group_semantics": "arbitrary_reference_groups"
+  },
+  {
+    "class_id": 7,
+    "class_name": "horse",
+    "rank": 7,
+    "train_count": 1839,
+    "val_count": 500,
+    "test_count": 1000,
+    "group": "tail",
+    "is_balanced_control": true,
+    "group_semantics": "arbitrary_reference_groups"
+  },
+  {
+    "class_id": 8,
+    "class_name": "ship",
+    "rank": 8,
+    "train_count": 1838,
+    "val_count": 500,
+    "test_count": 1000,
+    "group": "tail",
+    "is_balanced_control": true,
+    "group_semantics": "arbitrary_reference_groups"
+  },
+  {
+    "class_id": 9,
+    "class_name": "truck",
+    "rank": 9,
+    "train_count": 1838,
+    "val_count": 500,
+    "test_count": 1000,
+    "group": "tail",
+    "is_balanced_control": true,
+    "group_semantics": "arbitrary_reference_groups"
+  }
+]

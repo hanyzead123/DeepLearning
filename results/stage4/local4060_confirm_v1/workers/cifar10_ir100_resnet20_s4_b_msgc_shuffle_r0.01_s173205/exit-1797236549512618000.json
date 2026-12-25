@@ -1,0 +1,9 @@
+{
+  "run_id": "cifar10_ir100_resnet20_s4_b_msgc_shuffle_r0.01_s173205",
+  "returncode": 0,
+  "started": 1797236549.5140216,
+  "ended": 1797237116.7432082,
+  "pid": 13112,
+  "interrupted": false,
+  "stop_requested": false
+}

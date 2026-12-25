@@ -1,0 +1,51 @@
+experiment:
+  stage: stage3b_validation
+  is_smoke_test: false
+  manifest_out: results/stage3b/manifests/references.json
+dataset:
+  name: cifar10
+  imbalance_ratio: 100.0
+  data_seed: 42
+  permute_classes: false
+  data_root: data/raw
+  manifest_root: data/manifests
+  download: false
+model:
+  name: resnet20
+  norm_type: batchnorm
+compression:
+  method: dense
+  retention_ratio: 1.0
+  msgc:
+    alpha: 0.25
+    beta: 0.95
+    use_error_feedback: true
+    norm_mode: l2
+    update_freq: 1
+    variant: score
+training:
+  epochs: 100
+  batch_size: 128
+  eval_batch_size: 256
+  lr: 0.1
+  momentum: 0.9
+  weight_decay: 0.0005
+  loss_type: cross_entropy
+  loss_weight_power: 1.0
+  seed: 42
+  num_workers: 0
+  device: cuda
+  deterministic: true
+  checkpoint_freq: 10
+  diag_freq: 10
+  pin_memory: true
+  non_blocking: true
+  sync_subtimers: false
+distributed:
+  num_workers: 1
+  bn_mode: freeze
+output:
+  results_dir: results/stage3b/runs
+  checkpoints_dir: checkpoints/stage3b
+evaluation:
+  validation_only: true
